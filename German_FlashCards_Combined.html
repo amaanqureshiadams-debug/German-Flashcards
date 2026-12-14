@@ -1,0 +1,4706 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GCSE German Revision</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f4ef;--card:#fff;--tx:#1d1d1f;--mu:#6b6b70;--ac:#c8102e;--ok:#1f8a4c;--bd:#e2ded5}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16161a;--card:#222228;--tx:#f2f2f4;--mu:#9a9aa3;--ac:#ff5a6e;--ok:#4cc382;--bd:#33333b}}
+:root[data-theme="dark"]{--bg:#16161a;--card:#222228;--tx:#f2f2f4;--mu:#9a9aa3;--ac:#ff5a6e;--ok:#4cc382;--bd:#33333b}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.4}
+#secs button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid var(--bd);background:var(--card);border-radius:10px;cursor:pointer}
+#secs button.on{border-color:var(--ac)}#secs small{color:var(--mu)}#secs .bar{margin:6px 0 0;height:4px}
+#secs h3{font-size:.8rem;color:var(--mu);margin:14px 0 4px;text-transform:uppercase;letter-spacing:.05em}
+[hidden]{display:none!important}
+.mbtn{display:block;width:100%;text-align:left;margin:12px 0;padding:22px 18px;border:1px solid var(--bd);background:var(--card);border-radius:16px;cursor:pointer;font-size:1.25rem;font-weight:700}
+.mbtn small{display:block;font-weight:400;font-size:.85rem;color:var(--mu);margin-top:4px}
+.back{margin-bottom:8px;flex:none;width:auto;padding:8px 14px}
+#gbody details{background:var(--card);border:1px solid var(--bd);border-radius:10px;margin:6px 0;padding:10px 12px;color:var(--tx)}
+#gbody summary{font-weight:600;cursor:pointer}#gbody ul{margin:8px 0 2px;padding-left:20px}#gbody li{margin:5px 0}
+#gbody h3{font-size:.8rem;color:var(--ac);margin:18px 0 4px;text-transform:uppercase;letter-spacing:.05em}
+.kid{background:var(--bg);border:1px dashed var(--ac);border-radius:10px;padding:8px 10px;margin:8px 0;font-size:.92rem}
+.wt{line-height:1.8;font-size:1.02rem;margin:8px 0}.vw{border-bottom:1.5px dotted var(--ac);cursor:pointer}.vw.on{background:var(--ac);color:#fff;border-radius:3px}
+.tag{display:inline-block;margin:2px 4px 2px 0;padding:1px 8px;border-radius:99px;font-size:.72rem;border:1px solid hsl(var(--h) 60% 50%);background:hsl(var(--h) 70% 50%/.15)}
+.dg{margin:10px 0}.drow{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.chip{display:inline-flex;flex-direction:column;align-items:center;padding:5px 10px;border-radius:10px;border:1.5px solid hsl(var(--h) 60% 50%);background:hsl(var(--h) 70% 50%/.15)}.chip b{font-size:.95rem}.chip i{font-style:normal;font-size:.68rem;color:var(--mu)}.cap{font-size:.8rem;color:var(--mu);margin:4px 0 2px}.ex{margin:6px 0;padding:6px 10px;border-left:3px solid var(--ac);background:var(--bg);border-radius:6px}.ex b{display:block}.ex span{color:var(--mu);font-size:.88rem}
+em{color:var(--ac);font-style:normal;font-weight:600}.src{font-size:.8rem;color:var(--mu);margin-top:18px}.src a{color:var(--ac)}
+main{max-width:560px;margin:0 auto;padding:16px}
+h1{font-size:1.3rem;margin:4px 0 12px}
+select,input,textarea,button{font:inherit;color:var(--tx)}
+select,input,textarea{width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--card)}
+.row{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.tab,.btn{flex:1;padding:10px;border:1px solid var(--bd);background:var(--card);border-radius:10px;cursor:pointer;text-align:center}
+.tab.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.btn.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px 16px;min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:1.6rem;cursor:pointer;margin:10px 0}
+.card small{color:var(--mu);font-size:.8rem;margin-top:8px}
+.bar{height:6px;background:var(--bd);border-radius:3px;overflow:hidden;margin:6px 0 12px}
+.bar i{display:block;height:100%;background:var(--ok)}
+.meta{color:var(--mu);font-size:.85rem;display:flex;justify-content:space-between}
+.opt{display:block;width:100%;margin:8px 0;padding:12px;border:1px solid var(--bd);background:var(--card);border-radius:10px;text-align:left;cursor:pointer}
+.opt.right{background:var(--ok);color:#fff}.opt.wrong{background:var(--ac);color:#fff}
+.msg{min-height:1.4em;margin:8px 0;font-weight:600}
+details{margin-top:18px;color:var(--mu)}
+
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes slidein{from{opacity:0;transform:translateX(30px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes flipin{from{transform:rotateY(-90deg)}to{transform:none}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.07)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes fall{to{transform:translate(var(--dx),105vh) rotate(var(--r));opacity:.9}}
+@keyframes toast{0%{opacity:0;transform:translate(-50%,20px)}12%,85%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-10px)}}
+@keyframes wig{0%,100%{transform:none}25%{transform:rotate(-12deg) scale(1.15)}75%{transform:rotate(12deg) scale(1.15)}}
+section:not([hidden]){animation:rise .35s ease both}
+.mbtn{animation:rise .5s both;transition:transform .18s,box-shadow .18s,border-color .18s}
+.mbtn:nth-of-type(2){animation-delay:.07s}.mbtn:nth-of-type(3){animation-delay:.14s}.mbtn:nth-of-type(4){animation-delay:.21s}
+.mbtn:hover{transform:translateY(-3px);border-color:var(--ac);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.mbtn:hover .em{display:inline-block;animation:wig .5s}
+.mbtn:active,.btn:active,.tab:active,.opt:active,.card:active{transform:scale(.97)}
+.btn,.tab,.opt,.card,#secs button{transition:transform .15s,background .2s,border-color .2s,box-shadow .2s}
+.btn:hover,.tab:hover,#secs button:hover{border-color:var(--ac)}
+.card{perspective:600px}.card.slidein{animation:slidein .3s ease}.card.flipin{animation:flipin .16s ease-out}.card.fl{transform:rotateY(90deg)}
+.bar i{transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.opt{animation:rise .3s both}.opt:nth-child(3){animation-delay:.05s}.opt:nth-child(4){animation-delay:.1s}.opt:nth-child(5){animation-delay:.15s}
+.opt.right{animation:pop .4s}.opt.wrong{animation:shake .4s}.msg.pop{animation:pop .4s}.msg.shk{animation:shake .4s}
+details[open]>*:not(summary){animation:rise .3s both}
+details summary{transition:color .2s}details summary:hover{color:var(--ac)}
+.cf{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;z-index:99;pointer-events:none;animation:fall 2.2s ease-in forwards}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));background:var(--ac);color:#fff;padding:10px 18px;border-radius:99px;font-weight:700;z-index:99;animation:toast 2.4s both;pointer-events:none}
+.pc{margin:8px 0}.pc summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap;list-style:none}.pc summary::-webkit-details-marker{display:none}
+.pc .pill{margin-left:auto;font-size:.75rem;padding:2px 9px;border-radius:99px;background:var(--ac);color:#fff}
+.seg{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:10px 0 6px;transform-origin:left;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
+.seg i{display:flex;align-items:center;justify-content:center;font-size:.72rem;font-style:normal;color:#fff;font-weight:700;background:hsl(var(--h) 55% 42%);min-width:0}
+.mk{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:.85rem}.mk span:first-child{width:78px;flex:none;color:var(--mu)}
+.mk div{flex:1;background:var(--bd);border-radius:6px;overflow:hidden}.mk div i{display:block;height:18px;background:var(--ac);transform-origin:left;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#gear{float:right;width:40px;height:40px;padding:0;border:1px solid var(--bd);background:var(--card);border-radius:50%;cursor:pointer;font-size:1.1rem;transition:transform .4s,border-color .2s}
+#gear.on{transform:rotate(90deg);border-color:var(--ac)}
+#setp{clear:both;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin:8px 0;animation:rise .3s both}
+.swg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.sw{display:flex;align-items:center;gap:6px;padding:6px 12px 6px 7px;border:1.5px solid var(--bd);background:var(--bg);border-radius:99px;cursor:pointer;transition:transform .15s,border-color .2s}
+.sw:hover{transform:translateY(-2px)}.sw:active{transform:scale(.95)}
+.sw i{width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);border:1px solid rgba(0,0,0,.25)}
+.sw.on{border-color:var(--ac);font-weight:700}
+:root[data-theme="ocean"]{--bg:#eaf4fb;--card:#fff;--tx:#10283a;--mu:#5a7388;--ac:#0a74c9;--ok:#1f8a4c;--bd:#cfe0ee}
+:root[data-theme="forest"]{--bg:#eef5ee;--card:#fff;--tx:#17281c;--mu:#5f7766;--ac:#1f7a45;--ok:#2e9e5b;--bd:#d3e3d5}
+:root[data-theme="sunset"]{--bg:#fff3ea;--card:#fff;--tx:#2e1d12;--mu:#85674f;--ac:#e8590c;--ok:#2f9e44;--bd:#f2dccb}
+:root[data-theme="grape"]{--bg:#f4effb;--card:#fff;--tx:#241638;--mu:#74648c;--ac:#7b3fe4;--ok:#2f9e44;--bd:#e0d4f2}
+:root[data-theme="midnight"]{color-scheme:dark;--bg:#0b1020;--card:#151b30;--tx:#eaf0ff;--mu:#8f9bbd;--ac:#5b8def;--ok:#4cc382;--bd:#26304f}
+:root[data-theme="dark"]{color-scheme:dark}
+.mbtn,.opt{animation-fill-mode:backwards}
+[data-theme=ocean] main{max-width:720px}
+[data-theme=ocean] #menu{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+[data-theme=ocean] :is(#menu>h1,#setp,#gear){grid-column:1/-1}
+[data-theme=ocean] #gear{justify-self:end}
+[data-theme=ocean] #menu>h1{text-align:center;font-size:1.6rem}
+[data-theme=ocean] .mbtn{margin:0;text-align:center;padding:22px 10px;min-height:170px;border-radius:26px;font-size:1rem;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(10,116,201,.14)}
+[data-theme=ocean] .mbtn .em{font-size:2.6rem;margin-bottom:6px}
+[data-theme=ocean] .mbtn small{font-size:.75rem}
+[data-theme=ocean] .card{border-radius:30px;min-height:230px;box-shadow:0 12px 30px rgba(10,116,201,.16)}
+[data-theme=ocean] :is(.btn,.tab,.opt,select,input){border-radius:99px}
+[data-theme=forest] body{font-family:Georgia,"Times New Roman",serif}
+[data-theme=forest] main{max-width:640px}
+[data-theme=forest] h1{font-size:1.7rem;text-align:center;border-bottom:2px solid var(--ac);padding-bottom:10px;margin-bottom:16px}
+[data-theme=forest] #menu{counter-reset:m}
+[data-theme=forest] .mbtn{counter-increment:m;border:none;border-left:6px solid var(--ac);border-radius:0 14px 14px 0;margin:10px 0;padding:14px 18px;font-size:1.1rem}
+[data-theme=forest] .mbtn::before{content:counter(m,decimal-leading-zero);display:block;font-size:.75rem;letter-spacing:.25em;color:var(--ac)}
+[data-theme=forest] .card{border-radius:4px;font-size:1.7rem;background:repeating-linear-gradient(var(--card) 0 31px,var(--bd) 31px 32px)}
+[data-theme=forest] :is(.btn,.tab,.opt,select,input,textarea){border-radius:3px}
+[data-theme=sunset] h1{text-transform:uppercase;font-weight:900;font-size:1.6rem;letter-spacing:.02em}
+[data-theme=sunset] :is(.mbtn,.card,.btn,.tab,.opt,select,input,textarea){border:2.5px solid var(--tx);border-radius:6px;box-shadow:5px 5px 0 var(--tx)}
+[data-theme=sunset] :is(.btn,.tab,.opt,select,input){box-shadow:3px 3px 0 var(--tx)}
+[data-theme=sunset] .mbtn{text-transform:uppercase;letter-spacing:.03em;font-weight:900}
+[data-theme=sunset] .mbtn small{text-transform:none;letter-spacing:0;font-weight:500}
+[data-theme=sunset] .mbtn:nth-of-type(odd){transform:rotate(-.6deg)}
+[data-theme=sunset] .mbtn:nth-of-type(even){transform:rotate(.6deg)}
+[data-theme=sunset] :is(.mbtn,.btn,.tab):hover{transform:translate(-2px,-2px)}
+[data-theme=sunset] :is(.mbtn,.btn,.tab,.opt):active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--tx)}
+[data-theme=sunset] details{border-color:var(--tx)}
+[data-theme=grape] body{background:radial-gradient(circle at 15% 0,var(--bd),var(--bg) 55%) fixed}
+[data-theme=grape] h1{text-align:center;font-size:1.6rem;background:linear-gradient(90deg,var(--ac),#e24fa0);-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-theme=grape] .mbtn{width:calc(100% - 24px);border:none;border-radius:30px;padding:26px 22px;background:linear-gradient(135deg,var(--card),var(--bd));box-shadow:0 10px 26px rgba(123,63,228,.18)}
+[data-theme=grape] .mbtn:nth-of-type(even){margin-left:auto}
+[data-theme=grape] .card{border:none;border-radius:40px;min-height:240px;background:linear-gradient(160deg,var(--card),var(--bd));box-shadow:0 14px 34px rgba(123,63,228,.2)}
+[data-theme=grape] :is(.btn,.tab,.opt,select,input){border:none;border-radius:99px;padding-left:16px;box-shadow:0 3px 10px rgba(123,63,228,.14)}
+[data-theme=midnight] main{padding-bottom:96px}
+[data-theme=midnight] h1{font-size:1.5rem}
+[data-theme=midnight] .mbtn{display:grid;grid-template-columns:54px 1fr;column-gap:14px;align-items:center;padding:14px;border-radius:20px;font-size:1.05rem;margin:10px 0}
+[data-theme=midnight] .mbtn .em{grid-column:1;grid-row:1/3;width:54px;height:54px;border-radius:16px;background:var(--bd);display:flex;align-items:center;justify-content:center;font-size:1.7rem}
+[data-theme=midnight] .mbtn small{grid-column:2;margin-top:2px}
+[data-theme=midnight] .back{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;border:none;border-radius:99px;background:var(--ac);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+[data-theme=midnight] .card{border:none;border-radius:24px;background:linear-gradient(160deg,var(--card),#1d2745)}
+:root[data-theme="rose"]{--bg:#fdeef2;--card:#fff;--tx:#2e1520;--mu:#8a5a6b;--ac:#d6336c;--ok:#2f9e44;--bd:#f3d0dc}
+:root[data-theme="mint"]{--bg:#e9faf5;--card:#fff;--tx:#0f2a24;--mu:#52776c;--ac:#0b8f68;--ok:#2f9e44;--bd:#c5ebe0}
+:root[data-theme="sand"]{--bg:#f5ede0;--card:#fffaf2;--tx:#2b2014;--mu:#7d6a52;--ac:#9c6b30;--ok:#4f8a3a;--bd:#e5d6bf}
+:root[data-theme="lemon"]{--bg:#fffbe0;--card:#fff;--tx:#2b2600;--mu:#7a7240;--ac:#b07d00;--ok:#2f9e44;--bd:#f0e7a8}
+:root[data-theme="slate"]{--bg:#eceff3;--card:#fff;--tx:#1e293b;--mu:#64748b;--ac:#475569;--ok:#2f9e44;--bd:#d5dbe3}
+:root[data-theme="dracula"]{color-scheme:dark;--bg:#282a36;--card:#343746;--tx:#f8f8f2;--mu:#9aa0c0;--ac:#9a6bf0;--ok:#50c878;--bd:#44475a}
+:root[data-theme="nord"]{color-scheme:dark;--bg:#2e3440;--card:#3b4252;--tx:#eceff4;--mu:#a0aabf;--ac:#5e81ac;--ok:#8fb573;--bd:#4c566a}
+:root[data-theme="amoled"]{color-scheme:dark;--bg:#000;--card:#111;--tx:#fff;--mu:#8a8a8a;--ac:#e0284a;--ok:#22a06b;--bd:#262626}
+:root[data-theme="cyber"]{color-scheme:dark;--bg:#0d0221;--card:#1a0b3a;--tx:#e9e6ff;--mu:#9a8cc9;--ac:#e0157f;--ok:#00c982;--bd:#3a1c71}
+:root[data-theme="candy"]{--bg:#fff0fb;--card:#fff;--tx:#2a1030;--mu:#8a5f93;--ac:#0090b0;--ok:#2f9e44;--bd:#f5cdee}
+</style></head><body><main>
+<section id="menu"><button id="gear" aria-label="Settings">⚙️</button><h1>🇩🇪 GCSE German Revision</h1>
+<div id="setp" hidden></div>
+<button class="mbtn" id="goEx"><span class="em">🎓</span> How the AQA exam works<small>4 papers, timings, marks &amp; what each one asks of you</small></button>
+<button class="mbtn" id="goFcS"><span class="em">🏫</span> Flashcards (School)<small>Your school vocab list, by theme</small></button>
+<button class="mbtn" id="goFcC"><span class="em">📇</span> Flashcards (CGP)<small>CGP Higher vocab list, by section</small></button>
+<button class="mbtn" id="goGm"><span class="em">📝</span> Grammar notes<small>Foundation &amp; Higher notes from the AQA spec</small></button>
+<button class="mbtn" id="goWr"><span class="em">✍️</span> Writing<small>90 &amp; 150-word model answers for every AQA theme</small></button></section>
+<section id="fc" hidden><button class="btn back" data-go="menu">← Menu</button>
+<h1 id="fch">🇩🇪 GCSE German Vocab</h1>
+<div class="row"><select id="topic"></select></div>
+<div class="row"><button class="tab" data-m="cards">Flashcards</button><button class="tab" data-m="quiz">Quiz</button><button class="tab" data-m="type">Type it</button></div>
+<div class="row"><button class="btn" id="dir"></button><button class="btn" id="hide"></button><button class="btn" id="exam"></button></div>
+<div class="row"><button class="btn" id="restart">↻ Restart deck</button><button class="btn" id="rsec"></button></div>
+<div class="meta"><span id="prog"></span><span id="cnt"></span></div>
+<div class="bar"><i id="barf"></i></div>
+<div id="view"></div>
+<h2 style="font-size:1.05rem;margin:22px 0 8px">Sections</h2><div id="secs"></div>
+<details><summary>Add your own words / reset</summary>
+<p>One per line: <b>German - English</b>. They go in "My words".</p>
+<textarea id="add" rows="4" placeholder="Fernseher (m) - television"></textarea>
+<div class="row" style="margin-top:8px"><button class="btn" id="addb">Add words</button><button class="btn" id="reset">Reset progress</button></div>
+</details></section>
+<section id="ex" hidden><button class="btn back" data-go="menu">← Menu</button>
+<h1>🎓 How the AQA GCSE German exam works</h1>
+<div class="kid">You sit <b>4 papers</b> in Listening, Speaking, Reading and Writing. Each is worth <b>25%</b> of your GCSE (200 marks in total). They are all taken at the <b>end of the course</b>, all at the same tier: <b>Foundation</b> (grades 1–5) or <b>Higher</b> (grades 4–9). Everything is set around 3 themes: People and lifestyle, Popular culture, and Communication and the world around us.</div>
+<div class="row" id="etabs"></div>
+<h3 style="font-size:.8rem;color:var(--ac);margin:14px 0 4px;text-transform:uppercase;letter-spacing:.05em">Raw marks per paper (each scaled to 25%)</h3><div id="emap"></div>
+<h3 style="font-size:.8rem;color:var(--ac);margin:14px 0 4px;text-transform:uppercase;letter-spacing:.05em">Tap a paper to open it</h3><div id="ebody"></div>
+<p class="src">Source: <a href="https://www.aqa.org.uk/subjects/german/gcse/german-8662/specification/specification-at-a-glance" target="_blank" rel="noopener">AQA GCSE German 8662 – Specification at a glance</a>. Speaking is teacher-conducted and recorded for marking. Tips are study suggestions, not AQA rules. Check with your teacher for exact dates.</p></section>
+<section id="gm" hidden><button class="btn back" data-go="menu">← Menu</button>
+<h1>📝 Grammar notes</h1>
+<div class="row" id="gtabs"></div><div class="row"><button class="btn" id="gall">Open / close all</button></div>
+<div id="gbody"></div>
+<p class="src">Source: <a href="https://www.aqa.org.uk/subjects/german/gcse/german-8662/specification/subject-content/grammar" target="_blank" rel="noopener">AQA GCSE German 8662 – 3.2 Grammar</a>. Higher tier students must know all Foundation grammar too. Coloured words are taken from the spec; the example sentences are written to show each rule.</p></section>
+<section id="wr" hidden><button class="btn back" data-go="menu">← Menu</button>
+<h1>✍️ Writing models</h1>
+<div class="row" id="wtabs"></div>
+<div class="kid" id="wtip">Tap a <u>dotted word</u> to see its meaning from your flashcard vocab.</div>
+<div id="wbody"></div>
+<p class="src">Themes and topics follow <a href="https://www.aqa.org.uk/subjects/german/gcse/german-8662/specification/subject-content/themes" target="_blank" rel="noopener">AQA 8662 – 3.1 Themes</a>. Structures are named as on your grid. Not included: pluperfect, passive and <em>weder … noch</em> (not in the AQA grammar list or vocab; the spec uses <em>man</em> + verb instead of the passive).</p></section>
+</main>
+<script>
+const RAW_S=`#Theme 1 · Introductory
+aber|but
+Aktivität (f)|activity
+als|than, also when, as
+also|so, therefore
+alt|old
+älter als|older than
+Arbeit (f)|work
+ärgerlich|annoying
+Arzt (m), Ärztin (f)|doctor
+Augen (pl)|eye
+auskommen mit|to get on with
+sich aussehen|to look like
+Autor (m), Autorin (f)|author
+Bauer (m), Bäuerin (f)|farmer
+beide|both
+bekannt|known, famous
+am besten|(the) best
+bezahlen|to pay
+Beziehung (f)|relationship
+bleiben|to stay
+böse|bad, mad, naughty, angry
+braun|brown
+Brille (f)|glasses
+Bruder (m)|brother
+Chef (m)|boss
+denken|to think
+der Vorteil (m)|advantage
+dein(e)|your
+Deutsch|German
+dort|there
+Erdkunde (f)|geography
+ermüdend*|tiring
+essen|to eat
+Familie (f)|family
+Frau (f)|woman, wife
+furchtbar*|terrible
+Fußball spielen|to play football
+geduldig|patient, patiently
+gefährlich|dangerous
+gehen|to go
+Geige* (f)|violin
+gemeinsam|in common
+Gemüse (nt)|vegetables
+geschieden|divorced
+gesund|healthy
+Gesundheit (f)|health
+glücklich|happy
+groß|tall, big
+Grüß dich!*|Greetings! Hello!
+gut|good, well
+Gute (nt)|the good thing
+Haare (pl)|hair
+Haus (nt)|house
+Hausaufgaben (pl)|homework
+helfen|to help
+hilfsbereit|helpful
+im Freien|in the open air
+sich interessieren für|to be interested in
+joggen|to jog
+jung|young
+Junge (m)|boy
+jünger als|younger than
+Keks* (m)|biscuit
+Kellner (m), Kellnerin (f)|waiter, waitress
+Klasse (f)|class
+Klavier *|piano
+klein|small
+Klima (nt)|climate
+Kontakt (m)|contact
+Kuchen (m)|cake
+Kunst (f)|art
+kurz|short
+lang|long
+Lehrer (m), Lehrerin (f)|teacher
+lesen|to read
+lieb|kind
+lieben|to love
+links|left, on the left
+lustig|funny, enjoyable
+machen|to make, to do
+malen|to paint
+man|one, you, people in general
+Mann (m)|man, husband
+Mathe (f)|maths
+Mensch (m)|person, human being
+mitkommen*|to come with
+Musik (f)|music
+Nachmittag (m)|afternoon
+Natur (f)|nature
+nett|nice
+Noten (pl)|marks/grades
+Obst (nt)|fruit
+Oma (f)|grandma
+Onkel (m)|uncle
+Opa (m)|grandpa
+Park (m)|park
+Polizist (m), Polizistin (f)|police officer
+Problem (nt)|problem
+Punkt (m)|dot, point, full stop
+rechts|right, on the right
+Roman (m)|novel
+ruhig|calm, quiet
+Schauspieler (m), Schauspielerin (f)|actor
+schlank|slim, thin
+schmecken|to taste
+schreiben|to write
+Schule (f)|school
+Schwester (f)|sister
+schwierig|difficult
+schwimmen|to swim
+sein|to be
+Sohn (m)|son
+spannend|exciting
+spielen|to play
+Sport (m)|sport, PE
+sportlich|sporty
+stief-|step-
+streng|strict
+Studium (nt)|study, studies
+Stunde (f)|hour, lesson
+Tag (m)|day
+Tante (f)|aunt
+tanzen|to dance
+Tochter (f)|daughter
+tragen|to wear
+Tschüß!*|Bye!
+und|and
+Uni (f)|uni, university
+unterrichten|to teach
+verdienen|to earn
+vergessen|to forget
+verheiratet|married
+Wasser (nt)|water
+Welt (f)|world
+wichtig|important
+wieder|again
+witzig|funny
+Woche (f)|week
+wohnen|to live
+Zeit (f)|time
+ziemlich|quite
+zu Hause|at home
+Zukunft (f)|future
+Zwillinge*(pl)|twins
+#Theme 1 · 1.1F Familie/Freunde
+... Jahre alt|... years old
+bei uns|with us, at our house
+Cousin (m), Cousine (f)|cousin
+Einzelkind (nt)|only child
+Eltern (pl)|parents
+es gibt|there is, there are
+fahren|to go, to drive
+Film (m)|film
+Freund (m)|friend, boyfriend
+Freundin (f)|friend, girlfriend
+fünfzehn|fifteen
+Geschwister (pl)|siblings, brothers and sisters
+heißen|to be called
+Katze (f)|cat
+kein|no, not any
+Kind (nt)|child
+Kino (nt)|cinema
+manchmal|sometimes
+mein|my
+mit dem Auto|by car
+mit dem Bus|by bus
+Mutter (f)|mother
+Name (m)|name
+nicht weit von|not far from
+niedlich*|cute
+oft|often
+Paar (nt)|pair, couple
+Partner (m), Partnerin (f)|partner
+sechzehn|sixteen
+sehen|to see
+sehr|very
+siebzehn|seventeen
+sprechen|to speak
+treiben|to do (e.g. sport), to drive, to pursue
+Vater (m)|father
+vierzig|forty
+weit|far
+zusammen|together
+#Theme 1 · 1.1H Meine Leute und ich
+arbeiten|to work
+auf dem Land|in the countryside
+beginnen|to begin
+berliner|(of) Berlin
+blau|blue
+britisch|British
+Bürger (m)|citizen
+die Schweiz|Switzerland
+draußen|outside
+dunkel|dark
+dünn|thin
+Erinnerung (f)|memory, reminder
+Farbe (f)|colour
+Ferien (pl)|holidays, school break
+frech|cheeky, naughty
+freundlich|friendly
+genießen|to enjoy
+grau|grey
+großzügig|generous
+hässlich|ugly, hideous
+Haut (f)|skin
+hoffen|to hope
+hübsch|pretty, cute, lovely
+im Moment|at the moment
+immer|always
+Kleidung (f)|clothes, clothing
+Klettern (nt)|climbing
+König (m)|king
+Konzert (nt)|concert
+Land (nt)|country, countryside
+lernen|to learn
+Lesen (nt)|reading
+Mädchen (nt)|girl
+mir|to me, me (indirect obj)
+musikalisch|musical
+österreichisch|Austrian
+rot|red
+schlafen|to sleep
+schön|beautiful
+schwarz|black
+Schweizer|Swiss
+Schwimmen (nt)|swimming
+stammen aus|to come from
+stolz|proud
+Tätowierung (f)|tattoo, tattooing
+türkisch|Turkish
+verbinden|to connect, link, unite
+verbringen|to spend (time)
+versuchen|to try
+Volk (nt)|people
+vorstellen|to introduce
+sich vorstellen|to imagine
+Wochenende (nt)|weekend
+zwölf|twelve
+#Theme 1 · 1.2F Lebensweisen und Lebensbeziehungen
+sich amüsieren|to enjoy oneself
+ausgehen|to go out
+denn|because
+dich|you, yourself (familiar singular, direct object pronoun)
+sich duschen*|to shower
+erkennen*|to recognise, admit, realise
+euch|you, yourself (familiar plural, direct object pronoun)
+faul|lazy
+Freund*in (nt), Freund*innen* (pl)|friend, friends (gender neutral)
+sich freuen auf|to look forward to
+gemein|mean
+getrennt|separated
+heiraten|to marry
+Hochzeit (f)|wedding
+Jahr (nt)|year
+jedes Wochenende|every weekend
+jetzt|now
+kennen|to know (people)
+langweilig|boring
+Lebenspartnerschaft* (f), zivile Partnerschaft (f)|civil partnership
+ledig|single
+meistens|mostly
+mich|me, myself (direct object pronoun)
+mit wem|with whom
+Mutti* (f)|Mum, Mummy
+nächstes Jahr|next year
+neunzehn|nineteen
+nie|never
+Partnerschaft (f)|partnership
+sich|himself / herself / yourself (formal) / themselves (direct object pronoun)
+streiten|to quarrel, to argue
+trennen|to separate
+ungeduldig|impatient
+uns|us, ourselves (direct object pronoun)
+Vati* (m)|Dad, Daddy
+verlobt*|engaged
+Verlobte* (m or f)|fiancé(e)
+Verständnis* (nt)|understanding, sympathy
+verstehen|to understand
+sich verstehen mit|to get on with
+vertrauen|to trust
+warum|why
+sich waschen*|to wash (oneself)
+wer|who
+wie|how
+#Theme 1 · 1.2H Wichtige Beziehungen
+ab und zu|now and again
+aktiv|active
+allein|alone
+alles|everything
+ankommen|to arrive
+anrufen|to phone, to ring
+sich beschäftigen (mit)|to be busy (with), to be dealing (with)
+beschreiben|to describe
+Ehe (f)|marriage
+ehrlich|honest
+einander|each other
+einige|a few, some
+einkaufen|to shop
+sich entspannen|to relax
+erlauben|to allow
+etwas|something
+etwas Positives|something positive
+Freiheit (f)|freedom
+Geburt (f)|birth
+Generation (f)|generation
+Gruppe (f)|group
+heute|today
+Interesse (f)|interest
+jemand|someone
+kaum|hardly
+Kleinigkeit* (f)|minor thing, trivial matter
+Konflikt* (m)|conflict, dispute
+kritisieren|To criticise
+sich kümmern um|to take care of, to concern ourselves about
+leben|to live
+Leben (nt)|life
+miteinander|with each other
+Monat (m)|month
+morgen|tomorrow
+natürlich|natural, naturally, of course
+neu|new
+normalerweise|normally, usually
+nötig|necessary
+Person (f)|person
+positiv|positive
+Restaurant (nt)|restaurant
+schenken|to give (as a present)
+schlecht|bad
+seit|since, for
+seit … Jahren|for … years
+selten|rare, rarely
+spät|late
+Tod (m)|death
+toll|great
+traurig|sad
+trinken|to drink
+Kaffee (m)|coffee
+über|about, above, over
+verantwortlich|responsible
+Verantwortung (f)|responsibility
+wenn|if, when, whenever
+wunderbar|wonderful
+zum Beispiel|for example
+zurück|back
+#Theme 1 · 2.1F Wir essen gern! Gesundheit II
+abends|in the evening
+Apfel* (m)|apple
+benutzen|to use
+Brot (nt)|bread
+Cola (f)|cola
+dreimal*|three times, thrice
+Ei (nt)|egg
+Ernährung (f)|food, diet
+Essen (nt)|food, meal
+Fastfood (nt)|fast food
+finden|to find
+Fisch (m)|fish
+Fleisch (nt)|meat
+frisch|fresh
+Frühstück (nt)|breakfast
+genug|enough
+gestern|yesterday
+Glas (m)|glas
+Hähnchen (nt)|chicken
+heute Morgen|this morning
+Information (f)|information
+Joghurt* (m or n)|yoghurt
+Kartoffeln* (pl)|potatoes
+Käse (m)|cheese
+Käsebrot* (nt)|bread and cheese
+kochen|to cook
+Lebensmittel* (pl)|food, foodstuffs, groceries
+lieblings-|favourite
+Liter* (m or nt)|litre
+Milch (f)|milk
+mindestens|at least
+Morgen (m)|morning
+nützlich|useful
+österreichisch|Austrian
+Österreich|Austria
+Pizza* (f)|pizza
+Pommes (pl)|chips, fries
+Portion* (f)|portion
+Pyramide* (f)|pyramid
+Reis (m)|rice
+Salat* (m)|salad
+Tasse* (f)|cup
+Tee* (m)|tea
+Wurst (f)|sausage
+zweimal|two times, twice
+#Theme 1 · 2.1H Ein gesundes Leben : Gesundheit III
+an der frischen Luft|in the open air
+andere|other
+sich aufstehen|to get up
+ausprobieren|to try out
+Banane (f)|banana
+besser|better
+Club (m)|club
+Computer (m)|computer
+das erste Mal|the first time
+eines Tages|one day
+Energie (f)|energy
+erklären|to explain
+sich ernähren|to feed yourself
+Fanatiker (m)|fanatic
+faszinierend|fascinating
+Frage (f)|question
+Freiwasserschwimmen (nt)|wild swimming
+Gefühl (nt)|feeling
+hoffentlich|hopefully
+in der Nähe|near, in the vicinity
+interessant|interesting
+Internet (nt)|internet
+jeden Tag|every day
+Jugend (f)|youth
+Jugendliche (f)|young person, adolescent
+Juni (m)|June
+kalt|cold
+krank|ill
+Lebensstil* (m)|lifestyle
+Mahlzeit*(f)|meal
+Meer (nt)|sea, ocean
+mehr|more
+Mitglied (nt)|member
+müde|tired
+nächst-|next
+Rauchen (nt)|smoking
+sagen|to say
+Schock* (nt)|shock
+Schokolade* (f)|chocolate
+sofort|immediately, straight away
+später|later
+Spiel (nt)|game, match
+suchen|to seek, to look for
+surfen*|to surf
+Toastbrot* (nt)|toast
+Vegetarier (m), Vegetarierin (f)|vegetarian
+verbessern|to improve
+vor einem Jahr|a year ago
+Weg (m)|path, way
+#Theme 1 · 2.2F Glück und Gesundheit
+Aktivität (f)|activity
+Aspekt (m)|aspect
+auch|also
+auch nicht …|not … either
+bekommen|to receive, to get
+Bewegung (f)|movement
+Buch (nt)|book
+dann|then
+deshalb|therefore
+einfach|simple, simply
+einladen|to invite
+erleben|to experience
+ernst nehmen|to take seriously
+erstens, zweitens, drittens*|first(ly), second(ly), third(ly)
+Erwachsene (m or f)|adult
+fast|almost
+fliegen|to fly
+Freitag|Friday
+Freizeit (f)|free time
+ganz|whole, all the, quite
+gar nicht|not at all
+geben|to give
+genau|exact, exactly
+hören|to hear, to listen to
+kaufen|to buy
+lachen|to laugh
+laufen|to run
+leider|unfortunately
+letzt-(er, e, es)|last
+letzte Woche|last week
+lösen|to solve, to loosen
+meiner Meinung nach|in my opinion
+möglich|possible
+müssen|must, to have to
+nicht der Fall|not the case
+Regel (f)|rule
+regelmäßig|regular, regularly
+richtig|right, correct
+Schlaf (m)|sleep
+schließlich|finally, eventually
+Schularbeit* (f)|schoolwork
+sitzen|to sit
+Stress* (m)|stress
+Stundenlang*|for hours
+teilen|to share
+um … Uhr|at … o’clock
+unmöglich*|impossible
+viele|a lot, many
+wohl|well, probably, arguably
+werden|to become
+Zimmer (nt)|room
+zuletzt*|in the end
+#Theme 1 · 2.2H Pass gut auf dich auf!
+Alltag (m)|daily routine, everyday life
+Änderung*(f)|change
+Anfänger (m)|beginner
+aufpassen (auf)|to pay attention (to), to take care (of)
+bestimmt|certain, definite, certainly, definitely
+dass|that
+doch|however, but
+eifersüchtig|jealous, envious
+ein bisschen|a bit
+empfehlen|to recommend
+erreichen|to reach, to achieve
+fernsehen|to watch TV
+sich fühlen|to feel
+funktionieren|to function, to work
+für|for
+halten|to stop, to hold
+hier|here
+in letzter Zeit|recently
+informieren|to inform
+Intensität* (f)|intensity
+klingen|to sound
+können|can, to be able to
+Kopf (m)|head
+Kraft (f)|strength, power
+langfristig|long-term
+Lebensweise* (f)|way of life
+lecker|delicious
+leicht|light, easy
+mental*|mental
+Methode (f)|method
+Minute (f)|minute
+mittel (mittlere)|medium
+pro|per
+Rad fahren|to cycle, to go by bike
+schon|already
+schrecklich|terrible
+Schritt* (m)|step
+sondern|(but) rather
+sonnig|sunny
+spazieren gehen|to go for a walk
+steigen|to rise, to increase, to climb
+Treppe*(f)|flight of stairs
+unterhalten|to entertain
+sich unterhalten|to amuse oneself, chat
+Vorteil (m)|advantage
+wandern|to go for a walk, to hike
+warm|warm
+wenig|little
+weniger als|less than
+Wetter (nt)|weather
+Wirkung* (f)|effect
+Ziel (nt)|goal
+zu Fuß gehen|to go on foot, to walk
+zuerst|first of all
+#Theme 1 · 3.1F Eine gute Ausbildung
+am Ende|at the end
+besuchen|to visit, to go to
+Biologie (f)|biology
+danach|afterwards, after
+Deutsch (nt)|German
+dienstags|on Tuesdays
+Doppelstunde* (f)|double lesson
+Englisch (nt)|English
+etwa|about, approximately
+Fach (nt)|subject
+Französisch (nt)|French
+freitags|on Fridays
+Gesamtschule* (f)|comprehensive school
+Geschichte (f)|history
+Grundschule (f)|primary school
+gut|good
+Gymnasium (nt)|grammar school
+Hauptschule* (f)|secondary school
+Kantine (f)|canteen
+Lieblingsfach* (nt)|favourite subject
+Mittagspause* (f)|lunch break
+nach Hause gehen|to go home
+nachmittags|in the afternoons
+Pause (f)|break
+Physik (f)|physics
+Religion (f)|relignion, religious studies
+Schüler (m), Schülerin (f)|student, pupil
+Schultag* (m)|school day
+Stadt (f)|town
+Stundenplan* (m)|timetable
+Unterricht (m)|lessons, classes, teaching
+Wirtschaft (f)|economics, economy
+zu Ende|finished, at the end
+zwischen|between
+#Theme 1 · 3.1H Nun heißt’s lernen!
+Adresse (f)|address
+aufnehmen|to take (photos), to record (videos), to pick up
+ausreichend|satisfactory
+befriedigend|fair
+direkt|direct, directly
+enttäuschend|disappointing
+erlaubt|allowed
+Fahrrad (nt)|bicycle
+Foto (nt)|photo, photograph
+Gebäude (nt)|building, buildings
+gesamt|whole, entire
+Handy (nt)|mobile phone
+Idee (f)|idea
+in Ordnung|in order, all right
+Kaugummi* (m or nt)|chewing gum
+mangelhaft*|poor
+Naturwissenschaften* (pl)|natural sciences
+Prüfung (f)|exam
+pünktlich|punctual, in/on time
+regnen|to rain
+schicken|to send
+schlimm|terrible
+schnell|fast, quick, quickly
+Schulgelände* (nt)|school grounds
+ungenügend*|inadequate, unsatisfactory
+Verkehr (m)|traffic
+verlassen|to leave
+Video (nt)|video
+während|during
+#Theme 1 · 3.2F Jetzt geht’s an die Arbeit!
+Beruf (m)|job, career
+berühmt|famous
+Büro (nt)|office
+Busfahrer* (m), Busfahrerin* (f)|bus driver
+Café (nt)|café
+Druck (m)|pressure, stress
+erfolgreich|successful
+Firma (f)|firm
+Flughafen (m)|airport
+frei|free
+Geld (nt)|money
+gerecht|just, fair
+Geschäft (nt)|business, shop
+Gesellschaft (f)|society, company
+glauben|to believe
+gut bezahlt|well paid
+Hotel (nt)|hotel
+Informatiker* (m), Informatikerin* (f)|computer scientist
+Job (m)|job
+Journalismus* (m)|journalism
+Journalist (m), Journalistin (f)|journalist
+Jura* (m)|law
+Kellner* (m), Kellnerin* (f)|waiter, waitress
+Kollege (m), Kollegin (f)|colleague
+Krankenhaus (nt)|hospital
+kreativ|creative
+Medien (pl)|(the) media
+Mode (f)|fashion
+Nebenjob* (m)|extra job, side job
+Oberschule* (f)|grammar school
+Paket* (nt)|package
+pflegen|to care, cultivate, nurse
+Post (f)|post, mail, post office
+Regierung (f)|rule, government
+reich|rich
+studieren|to study
+Tagung* (f)|conference, session
+Technologie (f)|technology
+Termin (m)|appointment, date, meeting
+Theater (nt)|theatre
+Vielfalt* (f)|variety
+vollzeit*|full time
+weil|because
+willkommen|welcome
+wissenschaftlich|scientific
+Zusteller* (m), Zustellerin* (f)|delivery agent
+#Theme 1 · 3.2H Ein schönes Stück Arbeit
+Abendschule* (f)|evening/night school
+Arbeitsplatz (m)|workplace, place of work
+Ausbildung (f)|training, education, development
+Auto (nt)|car
+Bibliothek* (f)|library
+Bildung* (f)|education, learning, creation, formation
+Charakter (m)|character
+dauern|to last
+eigen|own
+Eigenschaft (f)|quality
+Erfahrung (f)|experience
+Fähigkeit (f)|ability
+fleißig*|hardworking, diligent
+Fremdsprachen* (pl)|foreign languages
+Industrie (f)|industry
+international|international
+inzwischen|in the meantime
+Kenntnis (f)|knowledge
+Kunde (m), Kundin (f)|customer
+Kurs (m)|course
+Kutur* (f)|culture
+Land (nt)|country, land, state
+Lust (f)|desire
+Polizei (fI|police
+Reise (f)|journey, trip
+Reisebüro* (nt)|travel agency
+Rezeption* (f)|reception
+schaffen|to create
+Sommer (m)|summer
+Stelle (f)|place, job
+Tourismus* (m)|tourism
+Traum (m)|dream
+um … zu …|in order to …
+vielleicht|perhaps
+Vorstellungsgespräch (nt)|job interview
+Zufriedenheit* (f)|contentment
+#Theme 1 · Kultur
+Abitur (nt)|school leaving exams, A level equivalent
+Alpen* (pl)|the Alps
+Art (f)|type, kind
+Ausrüstung* (f)|equipment
+Ball (m)|ball
+bauen|to build
+damals|then, at that time
+einzig|only, single
+Entwicklung (f)|development
+sich entwickeln|to develop
+Fan (m)|fan, supporter
+fördern|to promote
+früher|earlier
+geboren|born
+genannt|called
+heutig*|current
+Kapitän* (m)|captain
+Linie (f)|line, route (e.g. bus)
+Mannschaft (f)|team
+Ort (m)|place, town, location
+Pfleger* (m), Pflegerin* (f)|carer, keeper
+privat|private
+Privatleben (nt)|private life
+Profi-*|professional
+sanft*|gentle
+Schwarzwald* (m)|Black Forest
+Spaß machen|to be fun
+Spieler (m), Spielerin (f)|player
+Strand (m)|beach
+Tier (nt)|animal
+Tor (nt)|goal, gate, gateway
+traditionell|traditional, traditionally
+umweltfreundlich*|environmentally friendly
+Verband (m)|association
+Wasserfall* (m)|waterfall
+Wettbewerb (m)|competition
+#Theme 2 · Introductory
+aber|but
+ab und zu|now and again
+allein|alone
+abends|in the evening
+Abonnent (m), Abonnentin (f)*|subscriber
+Actionfilm (m)*|action film
+andere|other
+sich anschließen*|to join
+April|April
+arbeiten|to work
+auch|also
+August|August
+ausgehen|to go out
+sich aussehen|to look like
+Band (f)|band, group (music)
+beide|both
+bekannt|known, famous
+bekommen|to receive, to get
+berühmt|famous
+beschreiben|to describe
+blöd|silly
+brauchen|to need
+Chor (m)*|choir
+cool*|cool
+dann|then
+das macht nichts|that doesn’t matter
+denn|because
+Dezember|December
+die Dokumentarsendung (f)*|documentary programme
+die Sportsendung (f)*|sports programme
+dienstags|on Tuesdays
+dort|there
+donnerstags|on Thursdays
+Einheit (f)*|unity
+einfach|simple, simply
+einzig|only, single
+elektronisch*|electronic
+entspannend|relaxing
+etwa|about, approximately
+etwas|something
+Fantasiefilm (m)*|fantasy film
+Februar|February
+Feiertag (m)*|holiday, celebration day
+Fest (nt)|festival, celebration
+Film (m)|film
+finden|to find
+freitags|on Fridays
+freundlich|friendly
+früh|early
+früher|earlier
+führen|to lead
+für|for
+ganz|whole, all the, quite
+gehen|to go
+genau|exact, exactly
+genug|enough
+gestern|yesterday
+glauben|to believe
+glücklich|glücklich
+groß|big, tall
+gruselig*|scary
+gut|good, well
+heißen|to be called
+helfen|to help
+heute|today
+Hintergrund (m)|background
+hoch|high
+hoffen|to hope
+höher|higher, taller
+Hobby (nt)*|hobby
+Horrorfilm (m)*|horror film
+intelligent*|intelligent
+interessant|interesting
+Januar|January
+jeden Tag|every day
+jedes Wochenende|every weekend
+jemand|someone
+Juli|July
+Juni|June
+kalt|cold
+Karneval (m)|Carnival
+Karriere (f)|career
+kaum|hardly
+kein|no, not any
+klassisch|classical
+klein|small, short
+Komödie (f)|comedy
+Konzert (nt)|concert
+Krimi (m)|crime drama
+langweilig|boring
+Liebesfilm (m)*|romance film
+Lokal (nt)*|inn, restaurant, bar, meeting place
+lustig|fun
+Mai|May
+März|March
+mehr|more
+mein|my
+meiste|most
+am meisten|(the) most
+meistens|mostly
+mit|with
+mittags|at midday
+mittwochs|on Wednesdays
+montags|on Mondays
+morgen|tomorrow
+Morgen (m)|morning
+morgens|in the morning
+Musik (f)|music
+Nachmittag (m)|afternoon
+nachmittags|in the afternoons
+nett|nice
+neu|new
+November|November
+oft|often
+Oktober|October
+Oktoberfest (nt)*|Munich beer festival
+Orchester (nt)*|orchestra
+Politik (f)*|politics
+Pullover (m)*|pullover
+Rock (m)|skirt, rock music
+ruhig|calm, quiet
+samstags|on Saturdays
+schlecht|bad
+schließlich|finally, eventually
+schlimm|terrible
+schön|beautiful
+schreiben|to write
+sehen|to see
+Sendung (f)|programme
+September|September
+schicken|to send
+schnell|fast, quick, quickly
+sehr|very
+sein|to be
+selten|rare, rarely
+Silvester (m or nt)|New Year’s Eve
+singen|to sing
+sitzen|to sit
+sofort|immediately, straight away
+sonntags|on Sundays
+spannend|exciting
+sprechen|to speak
+stark|strong, strongly
+Tag (m)|day
+tanzen|to dance
+teilen|to share
+Text (m)|text, lyric
+toll|great
+tragen|to wear
+traurig|sad
+üben|to practise
+über|about, above, over
+Universität (f)|university
+Valentinstag (m)*|Valentine’s Day
+verbessern|to improve
+verbringen|to spend (time)
+verlassen|to leave
+versuchen|to try
+viele|a lot, many
+vollziehen *|to complete
+Weihnachten (nt)|Christmas
+weil|because
+wenig|little
+Wiedervereinigung (f)*|reunification
+Zeichentrickfilm (m)*|cartoon
+zum Beispiel|for example
+zusammen|together
+#Theme 2 · 4.1F Sportstars der Zukunft
+Amerika|America
+Apartment (nt)*|flat, apartment
+Basketball (m)|basketball
+Chance (f)|chance, opportunity
+ein bisschen|a bit
+einmalig*|unique
+sich freuen auf|to look forward to
+Freundschaft (f)*|friendship
+Fußball (m)|football
+gern(e)|gladly, (with a verb) like to
+hoffentlich|hopefully
+international|international
+leicht|easy, easily
+leisten|to perform, to achieve
+lieber|more gladly, rather
+Mannschaft (f)|team
+Medaille (f)*|medal
+nervös*|nervous
+schießen|to shoot
+Spanien|Spain
+Spiel (nt)|game, match
+spielen|to play
+talentiert*|talented
+Team (nt)|team
+Technik (f)|technology, technique
+teilnehmen|to take part
+Tennis (nt)|tennis
+Tor (nt)|goal, gate, gateway
+Trainer (m)|trainer
+trainieren*|to train
+Training (nt)|training
+Trainingslager (nt)*|training camp
+treffen|to meet
+Verein (m)|association, club
+werden|to become
+Woche (f)|week
+wohnen|to live
+Zukunft (f)|future
+zuschauen*|to watch
+zwischen|between
+#Theme 2 · 4.1H Extremsportarten für alle
+Angst (f)|fear
+Arm (m)|arm
+aufgeben|to give up
+Bein (nt)|leg
+Beste (nt)|(the) best
+brechen|to break
+Bungeesprigen (nt)*|bungee jumping
+egoistisch*|selfish
+sich entspannen|to relax
+Eis (nt)|ice, ice cream
+explodieren*|to explode
+Fitness-Studio (nt)|gym
+Frage (f)|question
+frei|free
+sich fühlen|to feel
+Geburtstag (m)|birthday
+gefährlich|dangerous
+Geschwindigkeit (f)|speed
+gewinnen|to win
+Gymnastik (f)*|gymnastics
+Helm (m)*|helmet
+Herausforferung (f)*|challenge
+Herz (nt)|heart
+jetzt|now
+Kind (nt)|child
+klettern|to climb
+Konzentration (f)*|concentration
+kosten|to cost
+Meinung (f)|opinion
+Minute (f)|minute
+nerven*|to annoy, to irritate
+nichts|nothing
+Problem (nt)|problem
+riskant*|risky
+Schlimmste (nt)|(the) worst
+schwimmen|to swim
+Skateboarden (nt)*|skateboarding
+Snowboarden (nt)*|snowboarding
+Sorge (f)|worry, care
+später|later
+Sport (m)|sport, PE
+springen|to jump
+Stadtmitte (f)*|town centre
+tauchen|to dive
+teuer|expensive
+tief|deep
+Tieftauchen (nt)|deep diving
+überwinden|to overcome
+unvergesslich*|unforgettable
+vergessen|to forget
+verletzen|to injure
+wandern|to go for a walk, to hike
+wissen|to know
+Wochenende (nt)|weekend
+Zeit (f)|time
+Zuschauer (m)|viewer, spectator
+#Theme 2 · 4.2F Auf geht’s zum Konzert!
+am liebsten|best of all
+billig|cheap
+dorthin*|to there
+Eintrittskarte (f)|entrance ticket
+Farbe (f)|colour
+gelb|yellow
+grün|green
+ich möchte|I would like
+Karte (f)|ticket, card
+klassisch|classical
+Konzert (nt)|concert
+Künstler (m), Künstlerin (f)|artist
+Lied (nt)|song
+lila*|purple
+mitsingen*|to sing along
+mögen|to like
+obwohl|although
+Popmusik (f)*|pop music
+Publikum (nt)|audience, the public
+Rap (m)*|rap (music)
+rot|red
+Sänger (m), Sängerin (f)|singer
+total|total, totally, completely
+wann|when
+warum|why
+was|what
+wer|who
+wie|how
+wo|where
+wollen|to want
+#Theme 2 · 4.2H Filme, die man sehen muss
+(jdn) zum Lachen bringen|to make (sb) laugh
+albern*|silly
+Alptraum (m)*|nightmare
+anschauen|to watch
+Atmosphäre (f)*|atmosphere
+beeindrückend*|impressive
+bequem|comfortable
+dies-(er, e, es)|this, that
+doof*|stupid
+Effekt (m)|effect
+empfehlen|to recommend
+erzählen|to tell, to narrate
+fantastisch*|fantastic
+genießen|to enjoy
+Geschichte (f)|story, history
+gute / schlechte Laune haben|(to) be in a good / bad mood | being in a good / bad mood
+gute Laune machen|to put in a good mood
+insgesamt|in all, altogether, in total
+kindisch*|childish
+Kino (nt)|cinema
+Kostüm (nt)*|costume
+Kritik (f)|criticism, review
+Kultur (f)|culture
+leiden|to suffer, to stand, to bear
+lieben|to love
+Preis (m)|price, prize
+Qualität (f)*|quality
+Romanze (f)*|romance
+seitdem|since then, since
+Sieg (m)*|victory
+sogar|even
+sonst|otherwise, else
+Soundtrack (m)*|soundtrack
+Spannung (f)|tension
+Spezialeffekt (m)*|special effects
+talentiert*|talented
+Ton (m)|sound, tone
+Traum (m)|dream
+überzeugend|convincing
+um … zu …|in order to …
+und|and
+wichtig|important
+ziemlich|quite
+zuerst|first of all
+#Theme 2 · 5.1F Alles Gute zum Geburtstag!
+ärgern*|to irritate, to annoy
+alles|everything
+Ausland (nt)|foreign countries, abroad
+dekorieren*|to decorate
+dürfen|(to) be allowed to, may
+einladen|to invite
+feiern|to celebrate
+Feuerwerk (nt)|firework
+Gast (m)|guest
+Geld (nt)|money
+Geschenk (nt)|present
+griechisch*|Greek
+Hochzeit (f)|wedding
+immer|always
+können|can, to be able to
+Kuchen (m)|cake
+laut|loud
+leider|unfortunately
+Licht (nt)|light
+mir ist schlecht|I feel sick
+Mitternacht (f)*|midnight
+Nachbar (m), Nachbarin (f)|neighbour
+organisieren|to organise
+Party (f)|party
+schenken|to give as a present
+Schiff (nt)|ship, boat
+stundenlang*|for hours
+tausend|a thousand
+traditionell|traditional, traditionally
+überglücklich*|delighted, beyond happy
+übernachten*|to spend the night
+überraschen|to surprise
+ungefähr|about, approximately
+vorbereiten|to prepare
+#Theme 2 · 5.1H Festessen und Traditionen
+anfangen|to start, to begin
+Begleitung (f)*|accompaniment
+bis bald|bye for now, see you soon
+bitten|to request
+bleiben|to stay
+brennen|to burn
+einpacken*|to wrap (up)
+einsam*|lonely
+Erde (f)|Earth, ground, soil
+es schneit|it’s snowing
+Essen (nt)|food, meal
+fertig*|ready, finished
+Fisch (m)|fish
+Gans (f)*|goose
+gar nicht|not at all
+Gedicht (nt)*|poem
+heilig*|holy
+himmlisch*|heavenly
+hold*|dear, sweet, fair
+Honig (m)*|honey
+Jahr (nt)|year
+Kartoffeln (pl)*|potatoes
+Kirche (f)|church
+Knabe (m)*|boy
+lecker|delicious
+Lehrer (m), Lehrerin (f)|teacher
+Lied (nt)|song
+lockig*|curly
+Melodie (f)*|melody
+Mensch (m)|human being, person
+Nacht (f)|night
+Nachtisch (m)*|pudding, dessert
+nieder*|down,
+Nuss (f)*|nut
+Paar (nt)|pair, couple
+Pfarrer (m), Pfarrerin (f)*|vicar
+Rotkohl (m)*|red cabbage
+Ruhe (f)|peace, calm
+schlafen|to sleep
+Schnee (m)|snow
+schneien|to snow
+Sprache (f)|language
+stehen|to stand
+Titel (m)|title
+Tür (f)|door
+wachen*|to wake
+Weg (m)|way, path
+weihnachtlich*|festive
+Weihnachtsmarkt (m)|Christmas market
+weit|far
+wieder|again
+Wolke (f)*|cloud
+Zutaten (pl)*|ingredients
+#Theme 2 · 5.2F Schöne und seltsame Traditionen
+am ersten Mal|the first time
+Angst machen|to frighten
+Arbeit (f)|work
+Bart (m)*|beard
+besondere|special
+Bier (nt)|beer
+denken|to think
+Deutschland|Germany
+die Schweiz|Switzerland
+durch|through
+gefallen|to please
+Hexe (f)*|witch
+jedoch|however
+leben|to live
+Liste (f)|list
+müssen|must, to have to
+Mütze (f)*|hat
+Neujahr (nt)*|New Year
+nie|never
+normalerweise|normally, usually
+nur|only
+Österreich|Austria
+sagen|to say
+Schokolade (f)*|chocolate
+schrecklich|terrible
+sollen|should
+sondern|(but) rather
+stellen|to place, to put
+Stiefel (m)*|boot
+Straße (f)|street
+Süßigkeit (f)*|sweet
+Tradition (f)|tradition
+Umzug (m)*|procession, parade
+sich verkleiden*|to dress up, to wear fancy dress
+ziehen|to move, to pull
+#Theme 2 · 5.2H Wenn ich reich wäre …
+Anfang (m)|start
+beginnen|to begin
+beten*|to pray
+Böse (nt)|evil
+bunt|colourful, multicoloured
+chinesisch*|Chinese
+dauern|to last
+Drache (m)*|dragon
+Erfahrung (f)|experience
+Feuer (nt)|fire
+Frühling (m)|Spring
+Glück (nt)|luck, good fortune, happiness
+Haus (nt)|house
+Indien*|India
+je nach|depending on
+Kalender (m)*|calendar
+kurz vor|shortly before
+mitmachen*|to join in
+Mitte (f)|middle
+Mond (m)*|moon
+natürlich|natural, naturally, of course
+Pulver (nt)*|powder
+Puppe (f)*|doll
+putzen*|to clean
+Reise (f)|journey, trip
+Spektakel (nt)*|spectacle
+stammen aus|to come from
+stattfinden|to take place
+Umschlag (m)*|envelope
+Welt (f)|world
+wenn|if, when, whenever
+#Theme 2 · 6.1F Alt und cool
+Abenteuer (nt)*|adventure
+abenteuerlustig*|adventurous
+Algerien*|Algeria
+alt|old
+arm|poor
+bewundern*|to admire
+Charakter (m)|character
+Fan (m)|fan, supporter
+Flasche (f)|bottle
+großzügig|generous
+Hilfe (f)|help
+Italien|Italy
+Krieg (m)|war
+Leistung (f)|achievement
+Medaille (f)*|medal
+Meisterschaft (f)*|championship
+mutig*|courageous
+national|national
+Olympiade (f)*|Olympics
+Partei (f)*|(political) party
+Preis (m)|price, prize
+Rassismus (m)*|racism
+Sauerstoff (m)*|oxygen
+Soldat (m)*|soldier
+Stern (m)|star
+sympathisch*|kind
+unterhalten|to entertain
+Vorbild (nt)|role model
+Wissenschaftler (m), Wissenschaftlerin (f)|scientist
+Wüste (f)*|desert
+Zimmer (nt)|room
+zurück|back
+Zweck (m)|purpose
+#Theme 2 · 6.1H Berühmt und beliebt?
+Amt (nt)*|post, position
+Armut (f)*|poverty
+ausgeben|to spend
+beliebt|beloved
+Bundesrepublik, BRD (f)|Federal Republic (of Germany)
+Deutsche Demokratische Republic (DDR) (f)*|German Democratic Republic*
+sich einsetzen für|to fight for
+sich engagieren für|to be committed to
+sich entscheiden|to decide
+erfolgreich|successful
+geboren|born
+Gleichberechtigung (f)*|equal rights
+kämpfen|to fight, to struggle
+Kanzler (m), Kanzlerin (f)*|chancellor
+nahe|close to
+nichts Besonderes|nothing special, nothing particular
+nützlich|useful
+Politiker (m), Politikerin (f)*|politician*
+Recht (nt)|right, law
+Rolle (f)|role
+Schutz (m)|protection
+spenden*|to donate
+Tier (nt)|animal
+Umwelt (f)|environment
+umziehen*|to move (house, location)
+Ungerechtigkeit (f)*|injustice
+verantwortlich|responsible
+verdienen|to earn
+zurücktreten*|to resign, to step back
+#Theme 2 · 6.2F Superstars
+Blatt (nt)|sheet, leaf
+danach|afterwards, after
+diszipliniert*|disciplined
+hart|hard
+Haustier (nt)*|pet
+in den 80er Jahren|in the eighties
+Luftballon (m)*|balloon
+miterleben*|to experience, to live through
+Rollstuhl (m)*|wheelchair
+schon|already
+Sportler (m), Sportlerin (f)*|sportsperson
+Stuhl (m)|chair
+Unfall (m)|accident
+weiter|further
+#Theme 2 · 6.2H Es ist nicht alles Gold was glänzt
+(in der) Öffentlichkeit (f)|(in) public
+Ahnung (f)|idea
+Alkohol (m)|alcohol
+benutzen|to use
+Droge (f)|drug
+Enttäuschung (f)*|disappointment
+Erfolg (m)|success
+es gefällt mir|I like, it pleases me
+Fall (m)|case
+fast|almost
+Foto (nt)|photo, photograph
+Fotograf (m), Fotografin (f)*|photographer
+glänzen*|to shine, to glitter
+jeder|everyone
+kaputt|broken, ruined
+Leben (nt)|life
+sich leisten|to perform, to achieve
+Marke (f)*|brand
+Nachteil (m)|disadvantage
+öffentlich|public, publicly
+perfekt|perfect
+populär*|popular
+Privatleben (nt)*|private life
+Realität (f)*|reality
+Ruhm (m)*|fame
+schwierig|difficult
+stressig*|stressful
+verlieren|to lose
+verrückt|mad
+verstehen|to understand
+sich vorstellen|to imagine
+#Theme 2 · Kultur
+arabisch*|Arabic
+aufwachsen*|to grow up
+außerdem|in addition, furthermore
+Autogramm (nt)*|autograph
+Automobilrennfahrer (m), Automobilrennfahrerin (f)*|racing driver
+Bevölkerung (f)|population
+deshalb|therefore
+Figur (f)*|figure
+fließend*|fluent, fluently
+gehören zu|to belong to
+Generation (f)|generation
+globalisiert*|globalised
+Grund (m)|reason
+Huntergrund (m)|background
+immer mehr|more and more
+kulturell|cultural
+mehrsprachig*|multilingual
+Mehrsprachigkeit (f)*|multilingualism
+meistgesprochen*|most spoken
+Migrant (m), Migrantin (f)*|migrant
+Migration (f)*|migration
+polnisch*|Polish
+Projekt (nt)|project
+Regisseur (m), Regisseurin (f)*|director
+rumänisch*|Romanian
+russisch*|Russian
+Staffel (f)*|season, series
+Teilnehmer (m), Teilnehmerin (f)|participant
+trotz|despite
+türkisch|Turkish
+unglaublich|unbelievable, unbelievably
+veröffentlichen*|to publish, to release
+Vorteil (m)|advantage
+während|during
+weiterhin*|furthermore, on top of that
+zeigen|to show
+ziehen nach|to move to
+#Theme 3 · Introductory
+aber|but
+ähnlich|similar, similarly
+allein|alone
+alle|everyone, everybody
+alles|everything
+alt|old
+am ersten Mal|the first time
+am liebsten|best of all
+andere|other
+anfangen|to start, to begin
+App (f or nt)|app
+arbeiten|to work
+auch|also
+ausgehen|to go out
+sich aussehen|to look like
+beginnen|to begin
+beide|both
+bekommen|to receive, to get
+Berg (m)|mountain
+beschreiben|to describe
+bestellen|to order
+Brücke (f)|bridge
+Büro (nt)|office
+danach|afterwards, after
+dann|then
+denken|to think
+denn|because
+Dorf (nt)|village
+dürfen|(to) be allowed to, may
+ein bisschen|a bit
+einfach|simple, simply
+Erde (f)|earth
+etwa|about, approximately
+etwas|something
+fahren|to go, to drive
+fast|almost
+Feld (nt)|field
+finden|to find
+Fluss (m)|river
+Frage (f)|question
+früher|earlier
+ganz|whole, all the, quite
+gar nicht|not at all
+gegenüber|opposite
+gehen|to go
+genau|exact, exactly
+genießen|to enjoy
+Geschäft (nt)|business, shop
+gestern|yesterday
+glauben|to believe
+glücklich|glücklich
+groß|big, tall
+gut|good, well
+Handy (nt)|mobile phone
+Haus (nt)|house
+heißen|to be called
+helfen|to help
+heute|today
+hinter|behind
+hoffen|to hope
+hoffentlich|hopefully
+hübsch|pretty
+ich möchte|I would like
+immer|always
+insgesamt|in all, altogether, in total
+interessant|interesting
+Jahr (nt)|year
+je nach|depending on
+jeden Tag|every day
+jeder|everyone
+jedes Wochenende|every weekend
+jetzt|now
+Kamera (f)|camera
+kein|no, not any
+Kino (nt)|cinema
+Kirche (f)|church
+klein|small, short
+können|can, to be able to
+Krankenhaus (nt)|hospital
+Krimi (m)|crime drama, thriller
+Laptop (m)|laptop
+leben|to live
+lesen|to read
+leicht|light, easy, easily
+leider|unfortunately
+lieben|to love
+lustig|fun, funny, enjoyable
+Luft (f)|air
+Markplatz (m)*|market square
+Medien (pl)|media
+Meer (nt)|sea, ocean
+mehr|more
+mein|my
+meistens|mostly
+mit dem Auto|by car
+mit dem Bus|by bus
+mit dem Flugzeug|by plane
+mit dem Zug|by train
+mit der Straßenbahn|by tram
+mit der U-Bahn|by underground
+mittags|at midday
+mögen|to like
+möglich|possible
+morgen|tomorrow
+Morgen (m)|morning
+morgens|in the morning
+Moschee (f)|mosque
+Museum (nt)|museum
+müssen|must, to have to
+Nachbar (m), Nachbarin (f)|neighbour
+Nachmittag (m)|afternoon
+nachmittags|in the afternoons
+Nähe (f)|vicinity
+natürlich|natural, naturally, of course
+neben|next to
+neu|new
+nichts|nothing
+nie|never
+normalerweise|normally, usually
+nur|only
+nützlich|useful
+obwohl|although
+oft|often
+Papier (nt)|paper
+recyceln|to recycle
+Roman (m)|novel
+ruhig|calm, quiet
+sagen|to say
+schicken|to send
+schlecht|bad
+Schloss (nt)|castle
+schon|already
+schön|beautiful
+schrecklich|terrible
+schützen|to protect
+schwierig|difficult
+sehen|to see
+sehr|very
+sein|to be
+sitzen|to sit
+sogar|even
+sollen|should
+sondern|(but) rather
+sonst|otherwise, else
+sozial*|social
+spannend|exciting
+sparen|to save
+später|later
+spielen|play
+sprechen|to speak
+Stadt (f)|town
+stehen|to stand
+Supermarkt (m)|supermarket
+Synagogue (f)*|synagogue
+Tag (m)|day
+teilnehmen|to take part
+teuer|expensive
+toll|great
+traurig|sad
+treffen|to meet
+über|about, above, over
+um … zu …|in order to …
+und|and
+verbessern|to improve
+verbringen|to spend (time)
+Verkehr (m)|traffic
+verschmutzen|to pollute
+Viertel (nt)|quarter
+vor|in front of
+während|during
+wann|when
+warum|why
+was|what
+weil|because
+weit|far
+weiter|further
+wenig|little
+wenn|if, when, whenever
+wer|who
+werden|to become
+wichtig|important
+wie|how
+wissen|to know
+wo|where
+Woche (f)|week
+Wochenende (nt)|weekend
+wohnen|to live
+Wohnung (f)|flat, appartment
+wollen|to want
+Zentrum (nt)|centre
+zerstören|to destroy
+ziemlich|quite
+zuerst|first of all
+zum Beispiel|for example
+zurück|back
+zusammen|together
+zwischen|between
+#Theme 3 · 7.1F Was machst du gern in Urlaub?
+ab und zu|now and again
+Alltag (m)|daily routine, everyday life
+Ausflug (m)|excursion, trip
+Bahnhof (m)|train station
+Blick (m)|view
+Campingplatz (m)*|campsite
+Ferien (pl)|holidays, school break
+Gast (m)|guest
+Gebäude (nt)|building, buildings
+Hotel (nt)|hotel
+jemand|someone
+kosten|to cost
+Küste (f)|coast
+liegen|to lie
+neben|next to
+niemand|no one
+Pension (f)*|guest house
+Preis (m)|price, prize
+Rechnung (f)|bill
+regnen|to rain
+scharf|spicy, sharp, hot
+Schiffahrt (f)*|boat trip
+See (m or f)|sea if feminine, lake if masculine
+Sehenswürdigkeit (f)*|sights, things worth seeing
+Speisekarte (f)|menu
+Stadtmitte (f)*|town centre
+stehlen|to steal
+Strand (m)|beach
+Straße (f)|street
+Tasche (f)|pocket, bag
+übernachten*|to spend the night
+Urlaub (m)|holiday
+verlieren|to lose
+verstehen|to understand
+versuchen|to try
+Vogel (m)|bird
+Wald (m)|forest, wood
+#Theme 3 · 7.1H Was hast du in den Ferien gemacht?
+Altstadt (f)*|old town
+Aufenthalt (m)|stay
+bald|soon
+Baum (m)|tree
+bequem|comfortable
+bestimmt|certain, definite, certainly, definitely
+Blume (f)*|flower
+danken|to thank
+deshalb|therefore
+einladen|to invite
+Flug (m)|flight
+sich freuen auf|to look forward to
+sich fühlen|to feel
+geduldig|patient, patiently
+gefährlich|dangerous
+Geld (nt)|money
+günstig|cheap, favourable
+Hauptstadt (f)|capital city
+Herbst|autumn
+historisch|historic
+Landschaft (f)|landscape
+langsam|slow, slowly
+Region (f)|region
+schade|a shame
+schließlich|finally, eventually
+schlimm|terrible
+Schlüssel (m)|key
+schmutzig|dirty
+schnell|fast, quick, quickly
+Schuld (f)|blame, fault
+selten|rare, rarely
+umsteigen*|to change (transport)
+Unfall (m)|accident
+Verspätung (f)*|delay
+Wahrheit (f)|truth
+warten auf|to wait for
+Wetter (nt)|weather
+WLAN (nt)|wifi
+Wort (nt)|word
+#Theme 3 · 7.2F Was kann man hier machen?
+besuchen|to visit, to go to
+bleiben|to stay
+Bootsfahrt (f)*|boat trip
+E-Mail (f)|email
+entweder ... oder ...|either ... or ...
+faulenzen*|to laze about
+in Form bleiben*|to keep fit
+ihm*|(to) him, (to) it (m, nt)
+ihn*|him, it (m)
+Ihnen|(to) you (formal)
+ihnen|(to) them
+Insel (f)|island
+joggen|to jog
+#Theme 3 · 7.2H Reiseziele, die wir lieben
+Ausland (nt)|foreign countries, abroad
+ausschlafen*|to sleep in, to have a lie-in
+Balkon (m)*|balcony
+Bärenpark (m)*|bear park
+bieten|to offer
+billig|cheap
+ehemalig|former
+ein paar|a few
+empfehlen|to recommend
+entfernt|distant, away
+Fahrrad (nt)|bike, bicycle
+Garten (m)|garden
+genug|enough
+Herz (nt)|heart
+japanisch*|Japanese
+kennenlernen|to get to know
+Kilometer (m)|kilometre
+Kurs (m)|course
+Meter (m)|metre
+Möglichkeit (f)|possibility
+noch|still, yet
+Ort (m)|place, town, location
+Reise (f)|journey, trip
+sicher|safe, secure, certain, sure
+solange|as long as
+sowohl|both … and
+stimmen|to be correct
+Tor (nt)|gate, gateway, goal
+Wasserpark (m)*|water park
+zweistündig*|two-hour
+#Theme 3 · 8.1F Soziale Medien – toll oder?
+Bett (nt)|bed
+Bibliothek (f)*|library
+Bild (nt)|picture
+chatten*|to chat
+Computer (m)|computer
+Gefahr (f)|danger, risk
+Gespräch (nt)|conversation
+hoch|high
+hochladen|to upload
+jedoch|however
+Kontakt (m)|contact
+Mobbing (nt)|bullying
+Nachricht (f)|news, message
+Note (f)|mark, grade
+reden|to talk
+Sicherheit (f)|safety, security
+simsen|to text
+sofort|immediately, straight away
+Streit (m)|argument, fight
+vorsichtig|careful
+Wand (m)|wall
+Zeitung (f)|newspaper
+#Theme 3 · 8.1H Eine Welt ohne Medien? Unmöglich!
+am|on the, at the, in the process of, during, while
+an|on, at
+ans|on(to) the, at the
+auf|on, onto, at, to
+Brief (m)|letter (mail)
+Daten (pl)|data
+davon|of it, of them
+dick|fat
+digital|digital
+sich erinnern|to remember
+Gelegenheit (f)|opportunity
+Gesicht (nt)|face
+gucken|to look, to watch
+hacken*|to hack
+Hand (f)|hand
+höchste (m, f, nt)|the highest
+am höchsten|(the) highest
+Internet (nt)|internet
+meinen|to mean
+meiste|most
+nach|to, towards, after, according to
+Netz (nt)|net, network
+neulich|recently
+persönlich|personal, personally
+Radio (nt)*|radio
+Sache (f)|thing, matter
+schreiben|to write
+süchtig|addicted
+süß|sweet
+Tablet (nt)*|tablet (computer)
+Tierheim (nt)*|animal refuge
+total|total, totally, completely
+um sich herum*|around themselves
+unmöglich*|impossible
+vergessen|to forget
+sich vorstellen|to imagine
+sich waschen*|to wash (oneself)
+Wohnzimmer (nt)|living room
+zu|to
+zu|too
+zum, zur|to the (m, nt), to the (f)
+#Theme 3 · 8.2F Wir streamen Sendungen
+ab|from (time)
+aus|from, out of
+außerdem|in addition, furthermore
+bei|at the house of, with
+bis|until, up to
+brauchen|to need
+darstellen|to portray
+durch|through
+für|for
+gegen|against
+halb|half
+ideal|ideal
+komisch|funny
+mit|with
+ohne|without
+Programm (nt)|program (IT), channel (TV)
+realistisch*|realistic, realistically*
+Seifenoper (f)|soap opera
+Sendung (f)|programme
+streamen|to stream
+Technologie (f)|technology
+Theater (nt)|theatre
+Thema (nt)|theme
+unter|under, below, among
+verlassen|to leave
+#Theme 3 · 8.2H Hier kommt die Zukunft
+ändern|to change
+anders|different
+Arbeitgeber (m)|employer
+Artikel (m)|article
+Aufgabe (f)|task
+aufsetzen*|to put on*
+Auto (nt)|car
+Bestandteil (m)*|component part, element
+bisher|until now, up to now, yet
+Brille (f)|glasses
+Bühne (f)|stage
+dominieren*|to dominate
+sich entwickeln|to develop
+Entwicklung (f)|development
+experimentieren*|to experiment
+Fähigkeit (f)|skill, capability
+Fenster (nt)|window
+fest|fixed
+Fortschritt (m)|progress
+Generation (f)|generation
+Gesellschaft (f)|society
+immer noch|still
+Kanal (m)*|channel (TV), canal
+kaum|hardly
+kommunizieren*|to communicate
+Maschine (f)|machine
+Potenzial (nt)*|potential
+schulen|to school, to train, to educate
+Stau (m)*|traffic jam
+System (nt)|system
+übernehmen*|to take over
+vermeiden|to avoid
+virtuell*|virtual
+wahrscheinlich|probable, probably
+zufrieden|happy, content
+Zukunft (f)|future
+#Theme 3 · 9.1F Was sollte man machen?
+bauen|to build
+dort|there
+Flasche (f)|bottle
+in der Nähe von|near to
+sich kümmern um|to take care of, to concern ourselves about
+Müll (m)|rubbish, waste
+Plastik (nt)*|plastic
+Platz (m)|space, room, square
+retten|to save, to rescue
+sauber|clean
+scheinen|to shine, to seem
+Sonne (f)|sun
+Sonnenenergie (f)*|solar power
+steigen|to rise, to increase, to climb
+Vergangenheit (f)|past
+#Theme 3 · 9.1H Unsere Umwelt
+achten auf|to pay attention to
+Ausstellung (f)|exhibition
+besitzen|to possess, to own
+eigentich*|actual, real, actually, really
+Einfluss (m)|influence
+ernst|serious, seriously
+etwas Gutes|something good
+Fabrik (f)|factory
+Folge (f)|consequence
+Grad (nt)|degree (temperature)
+Händewaschen (nt)*|handwashing
+Haushalt (m)|household
+im Vergleich zu|in comparison to
+Kilo (nt)*|kilo
+Klima (nt)|climate
+Klimawandel (m)|climate change
+Liter (m)*|litre
+Lösung (f)|solution
+nutzen|to use
+öffentliche Verkehrsmittel (nt)|public transport
+Organisation (f)|organisation
+produzieren|to produce
+Schutz (m)|protection
+Sekunde (f)|second
+statt|instead of
+sterben|to die
+Temperatur (f)|temperature
+Tiernährnung (f)*|animal feed
+tun|to do
+Tüte (f)*|bag
+überlegen|to consider
+unbedingt|absolutely
+Unternehmen (nt)|company
+Unterschied (m)|difference
+Verantwortung (f)|responsibility
+verschwenden*|to waste
+verschwinden|to disappear
+versprechen|to promise
+wegwerfen*|to throw away
+zeigen|to show
+#Theme 3 · 9.2F Wie ist deine Gegend?
+Bad (nt)|bath, bathroom
+Boden (m)|ground, floor, bottom
+einzig|only, single
+Imbiss (m)|snack, snack bar
+Keller (m)|cellar
+Küche (f)|kitchen
+laut|loud, noisy
+modern|modern
+Schwimmbad (nt)*|swimming baths
+Stadion (nt)|stadium
+Tisch (m)|table
+Toilette (f)|toilet
+#Theme 3 · 9.2H Hier wohne ich gern
+Arbeitslosigkeit (f)|unemployment
+betrunken|drunk
+Einwohner (m)|inhabitant
+endlich|finally
+fallen|to fall
+Flüchtling (m)|refugee
+Gewalt (f)|violence, force
+Heimat (f)*|home, native country
+kämpfen|to fight
+Krieg (m)|war
+Lärm (m)|noise
+Mehrheit (f)|majority
+sammeln|to collect
+Schulgebäude (nt)*|school building
+stören|to disturb
+Syrien*|Syria
+trotz|despite
+verändern|to change
+Veranstaltung (f)|event
+Verschmutzung (f)*|pollution
+verursachen|to cause
+viel|a lot
+viele|a lot, many
+wegen|beause of, due to
+Wirtschaft (f)|economy, economics
+#Theme 3 · Kultur
+Arktis (f)*|Arctic
+Druckpresse (f)*|printing press
+entdecken|to discover
+Entdecker (m), Entdeckerin (f)*|discoverer
+erfinden*|to invent
+Erfinder (m), Erfinderin (f)*|inventor
+erforschen*|to research
+Erforscher (m), Erforscherin (f)*|researcher
+Europa|Europe
+Gleitflieger (m), Gleitfliegerin (f)*|glider pilot
+Gummibärchen (nt)*|gummy bear
+handeln von|to be about
+Kaffeefilter (m)*|coffee filter
+Kontaktlinse (f)*|contact lens
+Leistung (f)|achievement
+Manuskript (nt)*|manuscript
+Meteorologie (f)*|meteorology
+Pandemie (f)*|pandemic
+Philosoph (m)*|philosopher
+Physiker (m), Physikerin (f)*|physicist
+plötzlich|suddenly
+profitabel*|profitable
+Revolution (f)*|revolution
+Teilnehmer (m), Teilnehmerin (f)|participant
+ungefähr|about, approximately
+Universität (f)|university
+unterwegs|on the way
+zugänglich*|available
+`;
+const RAW_C=`#Section One — General Stuff · Numbers
+die Nummer|number
+die Zahl|number
+null|zero
+eins|one
+zwei|two
+drei|three
+vier|four
+fünf|five
+sechs|six
+sieben|seven
+acht|eight
+neun|nine
+zehn|ten
+elf|eleven
+zwölf|twelve
+dreizehn|thirteen
+vierzehn|fourteen
+fünfzehn|fifteen
+sechzehn|sixteen
+siebzehn|seventeen
+achtzehn|eighteen
+neunzehn|nineteen
+zwanzig|twenty
+dreißig|thirty
+vierzig|forty
+fünfzig|fifty
+sechzig|sixty
+siebzig|seventy
+achtzig|eighty
+neunzig|ninety
+hundert|hundred
+tausend|thousand
+eine Million, Mio|million
+erste|first
+die Menge|quantity, amount
+die Hälfte|half
+der Teil|piece
+zuerst|first (of all)
+einzig|only, single
+ein bisschen|a little
+einige|a few, some
+viel|a lot
+viele|a lot, many
+ungefähr|approximately, about
+ganz|whole, all the
+das Meter, m|metre
+der Zentimeter, cm|centimetre, cm
+das Prozent|percent
+die Anzahl*|quantity, number (count, amount)
+der Rest*|rest, remainder
+zählen*|to count
+übrig*|remaining, left, leftover, spare
+weitere*|additional, further, another
+einzeln*|individual, single, separately
+insgesamt*|in all, in total, altogether, overall
+#Section One — General Stuff · Times
+die Zeit|time
+die Stunde|hour
+die Minute|minute
+die Sekunde|second
+Uhr|o’clock
+Viertel|quarter
+halb|half
+vor|before
+nach|after
+der Moment|moment, instant
+der Morgen|morning
+der Mittag|noon, midday
+der Nachmittag|afternoon
+der Abend|evening
+die Nacht|night
+dauern|to last, take (time)
+der Zeitpunkt*|moment, (point in) time
+geschehen*|to happen, occur, take place
+#Section One — General Stuff · Dates
+Montag|Monday
+Dienstag|Tuesday
+Mittwoch|Wednesday
+Donnerstag|Thursday
+Freitag|Friday
+Samstag|Saturday
+Sonntag|Sunday
+der Frühling|spring
+der Sommer|summer
+der Herbst|autumn
+der Winter|winter
+Januar|January
+Februar|February
+März|March
+April|April
+Mai|May
+Juni|June
+Juli|July
+August|August
+September|September
+Oktober|October
+November|November
+Dezember|December
+der Tag|day
+die Woche|week
+das Wochenende|weekend
+der Monat|month
+das Jahr|year
+das Mal|time (occurrence)
+der Anfang|beginning, start
+der Beginn|beginning, start
+das Ende|end, finish
+die Vergangenheit|past
+die Zukunft|future
+das Jahrhundert*|century
+die Gegenwart*|present
+#Section One — General Stuff · Time Phrases
+gestern|yesterday
+neulich|recently, lately, the other day
+früher|previously, in former times, in the past
+in letzter Zeit|recently, lately
+heute|today
+jetzt|now, currently
+gleich|straight away, right away, immediately
+sofort|immediately
+morgen|tomorrow
+endlich|finally, at last, eventually
+schließlich|finally, at last, eventually
+danach|afterwards
+immer|always
+oft|often, frequently
+täglich|daily, every day
+regelmäßig|regular, regularly
+bald|soon
+manchmal|sometimes
+nochmal|again
+noch|still, yet, else
+ab und zu|now and again, (every) now and then
+selten|rare, rarely
+einmal|once
+inzwischen|in the meantime, meanwhile
+dann|then
+damals|then, at that time, in those days
+diesmal|this time
+gerade*|just now, right now
+häufig*|frequent, frequently, often
+ständig*|constant, permanent, constantly, permanently
+jährlich*|annually
+#Section One — General Stuff · Questions
+die Frage|question, query
+ja|yes
+nein, nee, nö|no
+okay|okay
+ach|oh
+was?|what?
+wann?|when?
+wo?|where?
+warum?|why?
+wie?|how?
+wie viele?|how many?
+wohin?|where...to?
+woher?|where...from?
+wer / wem / wen?|who / whom?
+welche/r/s?|which (one)?
+was für?|what sort / type of…?
+wieso?*|why?
+#Section One — General Stuff · Being Polite
+hallo|hello, hi
+guten Morgen|good morning
+guten Tag|good afternoon
+guten Abend|good evening
+willkommen|welcome
+auf Wiedersehen|goodbye
+bis bald|bye for now, see you soon
+tschüss|bye
+es geht mir... gut / schlecht|I am... fine, well / not well
+bitte|please, you’re welcome
+danke|thanks
+das geht|that’s fine, that’s possible
+alles klar|all right, that’s fine, okay, understood
+es tut mir leid|I’m sorry
+die Entschuldigung|apology, excuse
+Entschuldigung|sorry, excuse me
+entschuldigen|to excuse
+sich entschuldigen (bei)|to apologise (to)
+Herr|Mr.
+Frau|Mrs.
+die Dame|lady
+die Vorstellung*|introduction, idea
+vorstellen*|to introduce
+danken*|to thank
+herzlich*|cordial, warm, warmly
+#Section One — General Stuff · Opinions — Giving Your Opinion
+die Meinung|opinion, view
+meiner Meinung nach|in my opinion
+meinen|to think, have an opinion
+denken (an)|to think (of)
+finden|to find
+erzählen (von)|to tell (about)
+diskutieren (über)|to discuss (+ noun)
+gern, gerne|gladly, like to (+ verb)
+mögen|to like
+genießen|to enjoy
+lieben|to love
+hassen|to hate, detest
+freuen|to please, make happy
+sich freuen|to be happy / pleased
+sich freuen auf|to look forward to
+sich interessieren (für)|to be interested (in)
+egal|(it’s all) the same, indifferent, doesn’t matter
+es ist mir egal|I don’t care
+es kommt darauf an, ob…|it depends whether...
+schade|(it’s a) pity, (it’s a) shame
+der Grund|reason, basis
+halten ... für*|to think of ... as
+von ... her*|as far as... is concerned
+der Gegensatz*|opposite, contrast
+das Gegenteil*|opposite
+#Section One — General Stuff · Opinions — Adjectives and Adverbs
+gut|good, well
+schlecht|bad, badly
+perfekt|perfect, perfectly
+fantastisch|fantastic, super, terrific
+toll|great, amazing
+interessant|interesting
+lustig|funny, enjoyable
+wichtig|important
+wunderbar|wonderful
+klar|clear, obvious
+ideal|ideal
+schrecklich|terrible, awful, dreadful, terribly, awfully, dreadfully
+blöd|stupid, dumb
+schlimm|bad, serious
+langweilig|boring
+einfach|easy, easily, simple, simply
+schwierig|difficult, hard, tough
+extrem|extreme, extremely
+wahr|true, real, genuine
+falsch|false, wrong
+schnell|quickly, fast
+langsam|slow, slowly
+voll|full, complete
+leer|empty
+kurz|short, brief
+notwendig*|necessary
+super*|super
+wert*|worth, worthy of
+zufrieden*|satisfied, happy, content
+ungewöhnlich*|unusual, unusually
+unglaublich*|unbelievable, incredible, unbelievably
+verrückt*|crazy, insane, mad
+#Section One — General Stuff · Opinions — Giving Reasons
+weil|because
+denn|because
+auch|also, too, as well
+also|so, therefore
+deshalb|therefore
+deswegen|for this reason, therefore
+zum Beispiel, z.B.|for example, e.g.
+und so weiter, usw.|and so on, etc.
+dagegen|on the other hand
+auf der einen / anderen Seite|on the one / other hand
+jedoch|however
+trotzdem|nevertheless
+insbesondere|especially, particularly
+offensichtlich|obvious, obviously
+selbstverständlich*|natural, self‑evident, obvious, naturally, obviously
+#Section One — General Stuff · Useful Nouns
+das Ding|thing, object
+die Sache|thing, matter
+die Art|type, kind, sort
+das Beispiel|example, instance
+das Mittel|means, average
+das Thema|topic, theme
+die Themen|topics, themes
+die Idee|idea
+die Lust|desire
+der Unterschied|difference
+der Vergleich|comparison
+die Sicherheit|certainty
+der Hintergrund|background
+der Punkt|dot, point, full stop
+die Tatsache*|fact
+die Wahrheit*|truth
+der Gedanke*|thought, idea
+das Konzept*|concept, idea, plan
+die Ahnung*|suspicion, idea
+der Eindruck*|impression, effect
+die Weise*|way, manner
+die Alternative*|alternative
+die Änderung*|change, modification, alteration
+der Vorschlag*|suggestion, proposal
+die Entscheidung*|decision
+der Ausdruck*|term, expression
+die Bedeutung*|meaning, significance
+der Sinn*|sense, meaning
+der Wert*|value, worth
+der Zweck*|purpose, aim
+die Beschreibung*|description
+der Schluss*|end, conclusion, finish, closure
+der Titel*|title
+die Liste*|list
+die Reihe*|row, line, queue
+die Hoffnung*|hope
+der Zweifel*|doubt
+das Gute*|the good thing
+etwas Nettes*|something nice
+#Section One — General Stuff · Useful Adjectives and Adverbs
+anders|different, differently
+besonders|particularly, especially
+bestimmt|certain, definite, certainly, definitely
+ehemalig|former
+einmal|once
+fast|almost, nearly
+fest|firm, solid, steady
+ganz|quite
+gar|at all
+genau|exact, exactly, precise, precisely
+genauso|just as
+genug|enough
+irgendwann|sometime, someday
+irgendwie|somehow
+irgendwo|somewhere
+los|rid of, going on
+meist|most, mostly, usually
+möglich|possible
+natürlich|of course, certainly
+nochmal|again
+normalerweise|normally, usually
+nur|only, just
+offenbar|apparent, obvious, apparently, obviously
+plötzlich|sudden, suddenly
+sicher|certain, sure, of course
+total|total, complete, totally, completely
+typisch|typical, typically
+vielleicht|perhaps, maybe, possibly
+wahrscheinlich|likely, probable, probably
+wieder|again
+wirklich|real, actual, really, actually, truly
+wohl|well, probably, arguably
+ziemlich|quite, fairly, pretty
+absolut*|absolute, complete, absolutely, completely
+allgemein*|general
+alles (Andere)*|everything (else)
+bereit*|ready
+deutlich*|clear, clearly
+eigentlich*|actual, real, actually, really
+entfernt*|distant, away
+gerade*|straight, just, just now, right now
+gering*|low, small
+hoffentlich*|hopefully
+individuell*|individual, individually
+künstlich*|artificial, artificially
+niedrig*|low
+relativ*|relative, relatively, comparatively
+sogenannt*|so-called
+tief*|deep, low
+unterschiedlich*|different, varied, variable, diverse
+verschieden*|different, various, diverse
+vollständig*|complete, completely, thoroughly
+völlig*|completely, absolutely
+#Section One — General Stuff · Useful Verbs
+beginnen|to begin, start
+enden|to end, finish
+brauchen|to need, use
+benutzen|to use
+sehen|to see, watch
+holen|to get, fetch
+bringen|to bring
+kriegen|to get, receive
+tun|to do, put
+stellen|to place, set, put
+sich stellen|to place oneself, stand
+ziehen|to pull, move
+zeigen|to show, point
+sprechen|to speak, talk
+bedeuten|to mean
+verändern|to change
+versuchen|to try
+hoffen (auf)|to hope (for)
+sich erinnern|to remember
+gehen|to go
+gehen um|to be about
+verdienen|to deserve
+scheinen|to seem, shine, appear
+vergessen|to forget
+erinnern (an)|to remind (about)
+bemerken*|to notice
+merken*|to notice
+sich [dat.] merken*|to remember
+denken (an)*|to think (of)
+sich [dat.] denken*|to imagine
+bestehen (auf [dat.])*|to insist (on)
+bestehen (aus)*|to consist (of)
+nachdenken*|to think about, reflect
+vergleichen (mit)*|to compare
+legen*|to lay, put
+überlegen*|to consider, think about, think of
+sich handeln um*|to be about
+sich drehen um*|to be about
+entstehen*|to originate, develop
+entwickeln*|to develop
+schaffen*|to create, manage, accomplish
+ändern*|to change, alter
+überzeugen*|to convince, persuade
+annehmen*|to accept, assume
+verlangen*|to request, demand
+bitten um*|to request, ask for
+rufen*|to call, shout
+beschließen*|to decide
+erfahren*|to experience, find out
+reichen*|to reach, be enough
+gehören*|to belong
+erwarten*|to expect
+aufmachen*|to open
+setzen*|to set, place, put
+#Section Two — Identity and Relationships with Others · About Yourself
+der Name|name
+heißen|to be called
+das Alter|age
+der Geburtstag|birthday
+geboren|born
+-jährig|years old
+wohnen|to live
+englisch|English
+deutsch|German
+europäisch|European
+französisch|French
+spanisch|Spanish
+hetero(sexuell)|straight
+bi(sexuell)|bi, bisexual
+gay|gay
+trans(gender)|transgender
+nicht binär, nichtbinär|non-binary
+die Religion|religion
+der / die Christ(in)|Christian
+der Muslim|Muslim (male)
+die Muslime|Muslim (female)
+der Jude|Jewish (male), Jewish person
+die Jüdin|Jewish (female)
+der / die Hindu|Hindu
+der Deutsche|the German (male)
+ein Deutscher|a German (male)
+die Deutsche|the German (female)
+eine Deutsche|a German (female)
+Deutsche|Germans
+die Deutschen|the Germans
+die Geburt*|birth
+britisch*|British
+österreichisch*|Austrian
+türkisch*|Turkish
+Schweizer*|Swiss
+berliner*|(of) Berlin
+vorstellen*|to introduce
+nennen*|to name, call
+sich nennen*|to be called
+stammen aus*|to come from
+#Section Two — Identity and Relationships with Others · My Family and Friends
+die Familie|family
+das Mitglied|member
+die Person|person
+der Mensch|human being, person
+die Eltern (pl)|parents
+die Geschwister (pl)|siblings
+das Kind|child
+das Einzelkind|only child
+der Vater|father
+die Mutter|mother
+der Sohn|son
+die Tochter|daughter
+der Bruder|brother
+die Brüder (pl)|brothers
+die Schwester|sister
+die Großeltern (pl)|grandparents
+der Opa|grandpa, grandad, grandfather
+die Oma|grandma, grandmother
+der Onkel|uncle
+die Tante|aunt
+der Cousin|cousin (male)
+die Cousine|cousin (female)
+Stief-|step-
+das Tier|animal
+der Hund|dog
+die Katze|cat
+der Vogel|bird
+das Pferd|horse
+der / die Erwachsene|adult, grown-up
+der Junge|boy
+das Mädchen|girl
+der Nachbar|neighbour
+der Betreuer|carer
+der / die Jugendliche|young person, adolescent
+der Typ|bloke, guy
+der Freund|male friend
+die Freundin|female friend
+beste|best
+eng|close
+sprechen|to speak, talk
+sagen|to say, tell
+kennen|to know
+kennenlernen, kennen lernen|to meet (for first time), get to know
+anrufen|to ring, phone
+treffen|to meet
+sich treffen|to meet up
+verbringen|to spend (time)
+lachen|to laugh
+lächeln|to smile
+verstehen|to understand
+gemeinsam|common, mutual, in common, joint
+ähnlich|similar, similarly
+gute / schlechte Laune haben|to be in a good / bad mood
+das Gespräch|conversation, talk
+die Generation*|generation
+die Jugend*|youth
+pflegen*|to care for, nurse, cultivate (e.g. a friendship)
+sich unterhalten*|to chat
+#Section Two — Identity and Relationships with Others · Appearances
+beschreiben|to describe
+aussehen|to appear, look
+das Gesicht|face
+das Haar|hair
+das Auge|eye
+die Größe|size, height
+groß|big, tall
+klein|small, little, short
+dick|fat
+schlank|slim, thin
+kurz|short
+lang|long
+rund|round
+jung|young
+alt|old
+die Farbe|colour
+rot|red
+gelb|yellow
+grün|green
+blau|blue
+braun|brown
+grau|grey
+schwarz|black
+weiß|white
+hell|light, bright
+dunkel|dark
+schön|lovely, beautiful
+schauen|to look
+dünn*|thin
+hässlich*|ugly, hideous
+hübsch*|pretty, cute, lovely
+die Brille*|(pair of) glasses
+die Tätowierung*|tattoo, tattooing
+der Ausdruck*|expression
+erkennen*|to recognise, admit, realise
+#Section Two — Identity and Relationships with Others · Personalities
+die Persönlichkeit|personality
+freundlich|kind, nice, friendly
+glücklich|happy, fortunate, happily
+froh|happy, glad
+nett|nice
+ehrlich|honest
+geduldig|patient
+positiv|positive
+lieb|dear, kind
+süß|sweet, cute
+hilfsbereit|helpful, cooperative
+witzig|funny, witty, comical
+höflich|polite
+ruhig|quiet, calm
+kreativ|creative, creatively
+sportlich|sporty, athletic
+negativ|negative
+traurig|sad
+böse|bad, mad, naughty, angry
+komisch|funny, comical, strange, odd, weird
+ernst|serious
+faul|lazy, idle
+streng|strict, severe
+unabhängig|independent
+gemein|mean, cruel, nasty
+peinlich|embarrassing, awkward
+ärgerlich|annoying, irritating
+sich verlieren|to get lost (in thought)
+großzügig*|generous
+hilfreich*|helpful
+stolz*|proud
+frech*|cheeky, naughty
+eifersüchtig*|jealous
+die Eigenschaft*|quality, characteristic, trait
+sich verhalten*|to behave, act
+#Section Two — Identity and Relationships with Others · Relationships and Partnerships
+die Beziehung|relation, relationship
+sich verstehen mit|to get on well with
+auskommen mit|to get on with
+der Streit|argument, fight, dispute
+streiten|to quarrel, argue, dispute
+helfen|to help
+hören auf|to hear, listen, to listen to, obey someone
+unterstützen|to support
+die Unterstützung|support
+versprechen|to promise
+jemandem auf die Nerven gehen|to get on someone’s nerves
+sorgen|to care, worry
+sich kümmern um|to take care of, concerned about
+fehlen|to be missing
+das Paar|pair, couple
+der Partner|partner
+das Gefühl|feeling
+die Liebe|love
+lieben|to love
+ledig|single, unmarried
+zusammen|together, altogether
+allein, alleine|alone
+miteinander|with each other
+getrennt|separated
+die Ehe|marriage
+heiraten|to marry
+verheiratet|married
+die Hochzeit|wedding, marriage
+die zivile Partnerschaft|civil partnership
+der Mann|husband, man
+die Frau|wife, woman
+geschieden|divorced
+vertrauen*|to trust
+halten ... für*|to think of ... as
+kritisieren*|to criticise
+enttäuschen*|to disappoint, frustrate
+stören*|to disturb, bother
+der Konflikt*|conflict, dispute
+gegenseitig*|mutual, each other
+sich trennen*|to separate
+das Verständnis*|understanding, sympathy
+die Erinnerung*|memory
+#Section Three — Healthy Living and Lifestyle · Food
+das Essen|food, meal
+essen|to eat
+trinken|to drink
+der Hunger|hunger
+der Durst|thirst
+kochen|to cook, boil
+das Gemüse|vegetables
+das Obst|fruit
+das Brot|bread
+der Käse|cheese
+das Ei|egg
+die Pommes (frites)|chips, fries
+das Fleisch|meat
+das Hähnchen|chicken
+die Wurst|sausage
+der Fisch|fish
+der Zucker|sugar
+der Kuchen|cake
+das Eis|ice, ice cream
+das Wasser|water
+die Cola|cola
+die Milch|milk
+der Kaffee|coffee
+der Wein|wine
+das Bier|beer
+lecker|tasty, delicious
+süß|sweet, sugary
+scharf|spicy, hot
+frisch|fresh, freshly
+das Frühstück|breakfast
+das Mittagessen|lunch
+das Abendessen|dinner
+nehmen|to have something to eat or drink
+der Imbiss|snack, refreshment
+der / die Veganer(in)|vegan
+der / die Vegetarier(in)|vegetarian
+das Restaurant|restaurant
+die Speisekarte, die Karte|menu
+das Stück|piece
+die Flasche|bottle
+das Glas|glass
+das Kilo(gramm), kg|kilo, kilogram
+bestellen|to order
+das Getränk*|drink
+das Gericht*|dish
+das Produkt*|product
+das Protein*|protein
+schmecken*|to taste
+#Section Three — Healthy Living and Lifestyle · Healthy Living
+die Gesundheit|health
+gesund|healthy, healthily
+das Leben|life
+die Energie|energy
+bewusst|conscious, aware
+aufstehen|to stand up, get up
+stehen|to stand
+schlafen|to sleep
+liegen|to lie, be lying down
+abnehmen|to lose weight
+zunehmen|to put on weight
+die Bewegung|exercise, movement
+der Sport|sport
+die Aktivität|activity
+die Fitness|fitness
+das Fitness‑Studio|gym
+bewegen|to move
+sich bewegen|to exercise
+Sport treiben|to do sport
+in Form sein|to be in form / good shape
+joggen|to jog
+laufen|to run, walk
+schwimmen|to swim
+spazieren|to (go for a) walk, stroll
+wandern|to (go on a) walk / hike, ramble (in the countryside)
+sportlich|sporty, athletic
+aktiv|active, energetic
+stark|strong
+schwach|weak
+schnell|quickly, fast
+die Ernährung*|food, diet, nutrition
+erhalten*|to preserve, maintain
+sich entspannen*|to relax
+einschlafen*|to fall asleep, doze off
+die Turnhalle*|gymnasium
+die Kraft*|strength, power
+die Übung*|exercise
+halten*|to stop, hold, keep
+aufbauen*|to build up
+führen*|to lead
+#Section Three — Healthy Living and Lifestyle · Unhealthy Living
+die Gefahr|danger, risk, threat
+gefährlich|dangerous, risky
+der Alkohol|alcohol
+die Droge|drug
+das Fastfood|fast food
+die Zigarette|cigarette
+rauchen|to smoke
+vermeiden|to avoid
+abhängen|to depend
+betrunken|drunk
+faul|lazy, idle
+die Krise*|crisis
+drohen*|to threaten
+aufgeben*|to give up, quit
+aufhören*|to stop
+übergewichtig*|overweight
+abhängig*|dependent, addicted
+süchtig (nach)*|addicted (to), hooked (on)
+verzichten auf*|to do without
+enthalten*|to contain
+#Section Three — Healthy Living and Lifestyle · Illnesses and Treatments
+die Krankheit|illness, disease
+krank|sick, ill
+die Schmerzen|pains, aches
+die Angst|fear, anxiety
+die Sorge|care, worry
+sorgen|to care
+sich sorgen (um)|to worry (about)
+müde|tired
+das Gefühl|feeling
+fühlen|to feel (+ noun)
+sich fühlen|to feel (+ adjective)
+sitzen|to sit
+verletzen|to injure, hurt
+leiden (an [dat.])|to suffer (from)
+leiden (unter [dat.])|to suffer (as a result of)
+weinen|to cry
+sterben (an [dat.])|to die (from)
+tot|dead
+der Körper|body
+der Kopf|head
+der Arm|arm
+die Hand|hand
+das Bein|leg
+der Fuß|foot
+der Rücken|back
+das Ohr|ear
+das Auge|eye
+der Mund|mouth
+der Muskel|muscle
+das Herz|heart
+der Arzt / die Ärztin|doctor
+das Krankenhaus|hospital
+retten|to save, rescue
+sich kümmern um|to take care of, be concerned about
+verbessern|to improve
+empfehlen|to recommend
+der Schmerz*|pain, ache
+der Unfall*|accident, crash
+körperlich*|physical, physically
+der Tod*|death
+töten*|to kill
+anstrengend*|exhausting, strenuous, tiring
+spüren*|to sense, notice, feel
+sich legen*|to lie down
+sich setzen*|to sit down
+sich [dat.] brechen*|to break (a bone)
+die Schulter*|shoulder
+der Bauch*|belly
+das Knie*|knee
+die Knie*|knees
+die Haut*|skin
+die Nase*|nose
+der Zahn*|tooth
+der Finger*|finger
+das Blut*|blood
+der / die Doktor(in), Dr.*|doctor
+der / die Patient(in)*|patient
+die Ursache*|reason, cause
+der Termin*|appointment
+das Medikament*|medicine
+medizinisch*|medical
+untersuchen*|to examine
+behandeln*|to treat
+pflegen*|to care, nurse
+verbinden*|to bandage
+verhindern*|to prevent
+warnen (vor [dat.])*|to warn (of / about)
+#Section Four — Education · School Subjects
+das Fach|subject
+das Lieblingsfach|favourite subject
+die Mathematik, die Mathe|mathematics, maths
+die Biologie|biology
+die Chemie|chemistry
+die Physik|physics
+die Wissenschaft|science
+die Technik|technology
+die Sprache|language
+das Englisch|English
+das Deutsch|German
+das Französisch|French
+das Spanisch|Spanish
+die Literatur|literature
+die Geschichte|history
+die Erdkunde|geography
+die Religion|religion
+die Kunst|art
+die Musik|music
+das Theater|drama
+der Sport|sport, PE
+das Kochen|cookery
+leicht|easy, simple
+einfach|simple, easy simply, easily
+schwer|difficult, hard
+schwierig|difficult, hard, tough
+hart|hard
+stark|strong
+schwach|weak
+wichtig|important
+praktisch|practical, useful
+nützlich|useful
+interessant|interesting
+langweilig|boring
+kreativ|creative, creatively
+musikalisch|musical
+wissenschaftlich*|scientific
+anstrengend*|exhausting, strenuous, tiring
+#Section Four — Education · School Life — School Routine and Lessons
+die Schule|school
+der Alltag|daily routine, everyday life
+spät|late
+früh|early
+pünktlich|punctual, in / on time, prompt
+anfangen|to start
+enden|to end, finish
+die Stunde|lesson, period (school timetable)
+die Ferien|holidays, school break
+der / die Schüler(in)|pupil, school student
+der / die Student(in)|student
+der / die Lehrer(in)|teacher
+der / die Direktor(in)|headteacher, principal
+der Unterricht|lessons, classes, teaching, tuition
+die Klasse|class
+das Klassenzimmer|classroom
+lernen|to learn, study
+erklären|to explain
+lesen|to read
+schreiben|to write
+wiederholen|to repeat
+übersetzen|to translate
+teilen|to divide
+die Hausaufgaben|homework
+die Aufgabe|task, exercise, assignment
+die Aktivität|activity
+die Tätigkeit|activity
+die Rechnung|calculation
+der Kurs|course
+das Papier|paper
+das Blatt|sheet
+die Grundschule*|primary school
+das Gymnasium*|grammar school
+die Übung*|practice, exercise
+unterrichten*|to teach, tutor
+die Erklärung*|explanation
+der Satz*|sentence, phrase
+bitten um*|to request (+ noun), ask for (+ noun)
+#Section Four — Education · School Life — During Break
+die Pause|break, pause
+der Club|club
+die Mannschaft|team
+der Sportplatz|sports pitch
+die Kantine|canteen, cafeteria
+die Information|information
+der / die Trainer(in)|coach
+reden|to talk
+spielen|to play
+dauern|to last, take (time)
+die Turnhalle*|gymnasium
+die Sportanlage*|sports facility
+die Anlage*|facility, complex
+#Section Four — Education · School Pressures and Difficulties
+die Ausbildung|training, education, development
+die Regel|rule
+streng|strict, severe
+sollen|to ought to, be supposed to, should
+müssen|to have to, must
+dürfen|to be allowed to,
+nötig|necessary, required
+erlauben|to allow, permit
+verboten|forbidden, banned
+die Uniform|uniform
+das Mobbing|bullying
+erfolgreich|successful
+der Erfolg|success
+das Studium|study, studies
+sich vorbereiten (auf)|to prepare oneself (for)
+die Prüfung|exam(ination), test
+die Klassenarbeit|school test
+die Antwort|answer, reply, response
+antworten (auf)|to answer, respond, reply
+beantworten|to answer
+das Zeugnis|report
+das Schulzeugnis|school report
+die Note|mark, grade
+die Leistung|performance, achievement
+erreichen|to achieve, reach
+sitzen bleiben / sitzenbleiben|to repeat a school year
+richtig|right, correct
+falsch|false, wrong
+der Fehler|mistake, error
+stimmen|to be correct
+verbessern|to improve, correct
+verstehen|to understand
+üben|to practise
+die Unterstützung|support
+unterstützen|to support
+hilfsbereit|helpful, co-operative
+die Hilfe|help, assistance
+fragen (nach)|to ask (about)
+sich fragen|to wonder
+die Arbeit|work
+arbeiten (an [dat.])|to work (on)
+der / die Jugendliche|(the) young person, adolescent
+ein Jugendlicher / eine Jugendliche|(a) young person, adolescent
+Jugendliche|young people
+die Jugendlichen|(the) young people
+jung|young
+die Erfahrung|experience
+das Interesse|interest
+die Bildung*|education, learning
+bilden*|to educate
+verbieten*|to forbid, prohibit, ban
+die Herausforderung*|challenge
+das Abitur*|school leaving exams, A levels
+untersuchen*|to examine, research
+prüfen*|to examine, check
+der Versuch*|attempt, experiment
+abgeben*|to give in, hand in, submit
+das Ergebnis*|result, outcome
+erhalten*|to receive
+die Fähigkeit*|ability, capability, skill
+die Kenntnis*|knowledge
+der Druck*|pressure, stress
+bestehen*|to pass (an exam)
+leisten*|to perform, achieve, do
+aufpassen*|to pay attention, take care
+konzentrieren (auf)*|to concentrate (on)
+sich konzentrieren (auf)*|to concentrate (on)
+die Entwicklung*|development
+die Verantwortung*|responsibility
+die Diskussion*|discussion, debate
+der Austausch*|exchange, replacement
+erfahren*|to experience, find out
+#Section Five — Future Study and Work · Education Post‑16
+die Ausbildung|training, education, development
+die Universität, die Uni|university
+das Studium|study, studies
+der / die Student(in)|student
+der Kurs|course
+studieren|to study (at university)
+lernen|to learn, study
+die Note|mark, grade
+verlassen|to leave
+entscheiden|to decide
+sich entscheiden (für)|to decide (on)
+wählen|to choose, select
+die Wahl|choice, selection
+die Chance|chance, opportunity
+die Möglichkeit|possibility, chance, opportunity
+praktisch|practical, useful
+träumen|to dream
+die Oberstufe*|sixth form
+das Abitur*|school leaving exam, A levels
+der Abschluss*|school leaving certificate, degree, diploma
+die Lehre*|apprenticeship
+die Gelegenheit*|opportunity, chance
+#Section Five — Future Study and Work · Career Choices and Ambitions
+arbeiten|to work
+die Arbeit|work, job, employment
+der Job|job
+der Beruf|occupation, job, profession
+die Stelle|job, position
+die Rolle|role
+die Karriere|career
+arbeitslos|unemployed
+der / die Verkäufer(in)|shop assistant, sales person
+der Arzt / die Ärztin|doctor
+der / die Trainer(in)|coach
+der / die Betreuer(in)|carer, care worker
+der / die Polizist(in)|police officer
+der / die Journalist(in)|journalist
+der / die Direktor(in)|director (of a company)
+der / die Sänger(in)|singer
+der / die Schauspieler(in)|actor
+der / die Künstler(in)|artist, performer
+der Traum|dream
+die Zukunft|future
+das Ziel|goal, aim, target
+suchen|to look for
+der / die Chef(in)|boss
+der Kollege / die Kollegin|colleague
+der / die Mitarbeiter(in)|employee, co‑worker, colleague
+der Kunde / die Kundin|customer, client
+der Arbeitsplatz|workplace, job, employment
+das Büro|office
+das Geschäft|business, shop
+die Firma|firm, company, business
+die Firmen|firms, companies, businesses
+die Erfahrung|experience
+die Aufgabe|job, duty, task
+verdienen|to earn
+die Arbeitslosigkeit*|unemployment
+der Bauer / die Bäuerin*|farmer
+der / die Wissenschaftler(in)*|scientist
+der Anwalt / die Anwältin*|lawyer, solicitor
+der / die Arbeitgeber(in)*|employer
+der / die Arbeitnehmer(in)*|employee, worker
+beschäftigen*|to employ
+die Industrie*|industry
+das Unternehmen*|company, firm
+die Organisation*|organisation
+die Gesellschaft*|company
+die Fabrik*|factory
+das Werk*|work, plant, factory
+die Maschine*|machine
+das Vorstellungsgespräch*|job interview
+die Zusammenarbeit*|cooperation, teamwork
+die Entwicklung*|development
+die Tätigkeit*|work, occupation
+der Lohn*|wage, pay, salary
+das Gehalt*|salary, pay, wages, earnings
+sich beschäftigen (mit)*|to be busy (with)
+besitzen*|to own
+gelingen*|to succeed
+handeln*|to deal, trade
+vorhaben*|to be planning, have in mind, intend
+#Section Six — Free-time Activities · Cinema and TV
+der Film|film, movie
+das Kino|cinema, movies, pictures
+das Ticket|ticket
+die Karte|ticket
+der Krimi|thriller, detective film, crime film
+die Komödie|comedy
+der Liebesfilm|romantic film
+spannend|exciting, thrilling
+aufregend|exciting, thrilling
+streamen|to stream
+sehen|to watch, see
+ansehen|to watch, look at
+sich [dat.] ansehen|to watch, look at
+das Fernsehen|television
+fernsehen|to watch television
+die Sendung|programme
+das Programm|(TV) channel
+die Nachrichten|the news
+die Seifenoper|soap opera / series
+anschauen*|to watch, look at
+gucken, kucken*|to watch, look
+der Inhalt*|content, plot
+die Werbung*|advert, advertisement
+die Spannung*|suspense, tension
+die Serie*|series
+die Folge*|(TV) episode
+darstellen*|to depict, portray, show, represent
+#Section Six — Free-time Activities · Music
+die Musik|music
+die Note|(musical) note
+singen|to sing
+das Lied|song
+hören|to listen
+herunterladen|to download
+der Rock|rock music
+klassisch|classical
+musikalisch|musical
+die Band|band, group
+die Gruppe|group, band
+spielen|to play
+lernen|to learn, study
+das Instrument|instrument
+das Konzert|concert
+klingen*|to sound
+leise*|quiet, soft, quietly
+#Section Six — Free-time Activities · Sport
+der Sport|sport
+sportlich|sporty, athletic
+aktiv|active, energetic
+die Bewegung|movement, motion, exercise
+die Fitness|fitness
+das Fitness-Studio|gym
+die Mannschaft|team
+das Team|team
+der Club|club
+der Verein|association, club, society
+das Training|training
+der Platz|(sport) pitch
+der / die Trainer(in)|trainer
+der / die Spieler(in)|player
+die Technik|technique
+der Ball|ball
+der Fußball|football, soccer
+das Tor|goal
+der Basketball|basketball
+das Tennis|tennis
+das Fahrrad|bicycle
+Sport treiben|to do sport
+treiben|to drive, pursue
+üben|to practise
+schlagen|to hit, beat
+werfen|to throw
+spazieren|to go for a walk, stroll
+wandern|to go on a walk / hike
+schwimmen|to swim
+tauchen|to dive
+joggen|to jog
+springen|to jump
+tanzen|to dance
+laufen|to run, walk
+der Lauf|run, race
+die Runde|round, lap
+der Wettbewerb|competition, contest
+das Spiel|game, match
+gewinnen|to win
+verlieren|to lose
+der / die Teilnehmer(in)|participant, entrant
+teilnehmen (an [+ dat.])|to take part (in)
+der / die Gegner(in)*|opponent, competitor, rival
+schießen (auf)*|to shoot (at), kick (ball)
+klettern*|to climb
+#Section Six — Free-time Activities · Going Out
+ausgehen|to go out
+treffen|to meet
+sich treffen|to meet up, get together
+einkaufen|to shop
+kaufen|to buy
+ausgeben|to spend (money)
+kosten|to cost
+die Kosten|costs, expenses
+Lust auf (+ noun) haben|to feel like (+ noun)
+das Geschäft|business, shop
+der Besuch|visit
+besuchen|to visit
+das Restaurant|restaurant
+die Speisekarte, die Karte|menu
+die Rechnung|bill
+das Museum|museum
+das Gericht*|dish
+das Getränk*|drink
+schmecken*|to taste
+probieren*|to try, sample
+die Ausstellung*|exhibition, show
+die Museen*|museums
+#Section Six — Free-time Activities · Art and Theatre
+die Kunst|art
+das Bild|picture, photo
+das Foto|photo, photograph
+die Kultur|culture
+das Theater|theatre, drama
+das Stück|play (theatre)
+die Rolle|role, part
+interessieren|to interest
+kreativ|creative, creatively
+sich interessieren für|to be interested in
+gefallen|to please
+die Veranstaltung*|event, performance
+der Charakter*|character
+die Bühne*|stage
+malen*|to paint
+zeichnen*|to draw
+#Section Six — Free-time Activities · Other Activities
+die Freizeit|spare time, free time, leisure time
+die Ferien|holidays, school break
+frei|free, available
+lesen|to read
+die Literatur|literature
+der Roman|novel
+das Buch|book
+der Text|text
+der Krimi|thriller, detective story, crime story
+die Geschichte|story
+der / die Autor(in)|author, writer
+die Zeitung|newspaper
+der Artikel|article
+die Nachricht|news, message
+das Videospiel|video game
+der Computer|computer
+der Spaß|fun, joke
+die Party|party
+kochen|to cook
+der Brief|letter
+schreiben (an)|to write (to)
+die Aktivität|activity
+freiwillig|voluntary, voluntarily
+eigen|own, private
+sich entspannen*|to relax, chill out
+amüsieren*|to enjoy
+sich amüsieren*|to enjoy oneself, have a good time
+unterhalten*|to entertain
+sich unterhalten*|to amuse oneself, chat
+sich melden*|to volunteer, enlist
+#Section Seven — Customs, Festivals and Celebrations · Celebrations
+die Feier|celebration, party, ceremony
+die Party|party
+feiern|to celebrate, party
+der Geburtstag|birthday
+Herzlichen Glückwunsch|congratulations
+Herzlichen Glückwunsch zum Geburtstag|Happy Birthday
+die Hochzeit|wedding, marriage
+Silvester (m / n)|New Year’s Eve
+das Geschenk|gift, present
+geben|to give
+die Karte|card
+heiraten|to marry
+einladen|to invite
+überraschen|to surprise
+wünschen|to want, wish, desire
+sich freuen auf|to look forward to
+schenken*|to give (as a present)
+das Feuerwerk*|fireworks
+das Feuer*|fire, bonfire
+die Freude*|joy, pleasure
+amüsieren*|to amuse
+sich amüsieren*|to have a good time, enjoy (oneself)
+#Section Seven — Customs, Festivals and Celebrations · Customs and Festivals
+das Weihnachten|Christmas
+die Weihnachten|Christmases
+der Heilige Abend|Christmas Eve
+der erste Weihnachtstag|Christmas Day
+das Lied|song
+bekommen|to get, receive
+Ostern (n)|Easter
+die Kultur|culture
+die Küche|cuisine
+die Tradition|tradition
+traditionell|traditional, traditionally
+kulturell|cultural
+historisch|historical
+national|national
+die Region|region, area
+besondere|special
+bunt|colourful, colourfully
+gemeinsam|common, in common, mutual, joint
+erleben|to experience
+passieren|to take place, happen, occur
+das Glück|luck, good luck, fortune, happiness
+Deutsche|Germans
+die Deutschen|the Germans
+die Religion|religion
+der Muslim|Muslim (male)
+die Muslime|Muslim (female)
+der Jude|Jewish (male), Jewish person
+die Jüdin|Jewish (female)
+der / die Christ(in)|Christian
+der / die Hindu|Hindu
+glauben (an)|to believe (in), think
+das Fest|festival, celebration
+Eid (-al-Fitr) (n)|Eid
+der Herr|Lord (addressing God)
+der Himmel|heaven
+das Licht|light
+bekannt|well-known, famous
+stattfinden|to take place, occur
+hängen*|to hang
+der König*|king
+der Karneval*|Carnival
+die Gesellschaft*|society
+das Ereignis*|event, occurrence
+die Stimmung*|mood, atmosphere
+der Lärm*|noise
+das Gericht*|dish
+speziell*|special
+verbinden, sich verbinden*|to connect, link, unite
+#Section Eight — Celebrity Culture · Favourite Celebrities
+der Star|celebrity, headliner
+die Persönlichkeit|personality, celebrity
+Lieblings‑ (+ noun)|favourite (+ noun)
+der / die Sänger(in)|singer
+die Gruppe|group, band
+der / die Schauspieler(in)|actor
+der / die Spieler(in)|player
+der / die Autor(in)|author, writer
+der / die Künstler(in)|artist, performer
+die Band|band, group (music)
+berühmt|famous
+bekannt|well‑known, famous
+folgen|to follow
+das Stück|play (theatre)
+Haupt‑ (+ noun)|main (+ noun)
+die Rolle|role, part
+der Roman|novel
+das Konzert|concert
+die Musik|music
+die Stimme|voice
+das Video|video
+das Foto|photo, photograph
+das Fernsehen|television
+die Sendung|programme
+die Mannschaft|team
+der Sport|sport
+der Wunsch|wish, desire
+aufregend|exciting, thrilling
+kreativ|creative, creatively
+wichtig|important
+schön|lovely, beautiful
+empfehlen|to recommend
+singen|to sing
+hören|to hear, listen
+ansehen|to look at, watch
+das Vorbild*|role model, example
+die Vorstellung*|performance, imagination
+die Veranstaltung*|event, performance
+der Eindruck*|impression, effect
+der Einfluss*|influence
+der Charakter*|character
+die Szene*|scene
+die Bühne*|stage
+die Serie*|series
+die Mode*|fashion
+unterhalten*|to entertain
+darstellen*|to depict, portray, show, represent
+auftreten*|to appear, occur, perform
+#Section Eight — Celebrity Culture · Celebrity Life
+die Karriere|career
+die Medien (pl)|media
+die Zeitung|newspaper
+das Interview|interview
+das Bild|picture, image, photo
+tragen|to wear
+positiv|positive
+negativ|negative
+der Vorteil|advantage, benefit
+der Nachteil|disadvantage
+das Geld|money, cash
+der Erfolg|success
+der Preis|prize, award
+der Fan|fan, supporter
+der / die Zuschauer(in)|viewer, spectator
+das Publikum|audience, public
+beliebt|popular
+reich|rich, wealthy, abundant
+verdienen|to earn, deserve
+scharfe Worte|sharp words
+sich verhalten|to behave, act
+öffentlich|public
+normal|normal
+die Wirklichkeit*|reality, truth
+die Rede*|speech, talk
+berichten*|to report
+das Gute*|the good thing
+die Reichen*|the rich (ones)
+wert*|worth, worthy of
+die Kritik*|criticism, review
+kritisieren*|to criticise
+die Öffentlichkeit*|public
+das Opfer*|sacrifice, victim, casualty
+anschauen*|to look at, watch
+beobachten*|to observe, watch
+sinnvoll*|sensible, wise
+#Section Nine — Travel and Tourism · Where to Go
+das Land|country, land, state, countryside
+die Welt|world
+die Region|region, area
+Deutschland (n)|Germany
+die Bundesrepublik, BRD|Federal Republic (of Germany)
+Österreich (n)|Austria
+das Bundesland|state, province (Germany, Austria)
+die Schweiz|Switzerland
+die Türkei|Turkey
+Großbritannien (n)|Great Britain
+England (n)|England
+Frankreich (n)|France
+Italien (n)|Italy
+Spanien (n)|Spain
+Griechenland (n)|Greece
+München|Munich
+Köln|Cologne
+Wien|Vienna
+der Rhein|the Rhine
+die Ostsee|the Baltic Sea
+Europa (n)|Europe
+die EU (Europäische Union)|EU (European Union)
+das Ausland|abroad, foreign countries
+das Klima|climate
+die Temperatur|temperature
+die Sonne|sun
+sonnig|sunny
+heiß|hot
+warm|warm
+kalt|cold
+der Urlaub|holiday
+der Besuch|visit
+fremd|foreign
+fahren|to go (by transport), drive
+reisen|to travel
+besuchen|to visit
+planen|to plan
+Amerika (n)*|America
+die USA (Vereinigte Staaten von Amerika)*|USA (United States of America)
+international*|international
+gelten*|to be valid
+#Section Nine — Travel and Tourism · Accommodation
+das Hotel|hotel
+die Wohnung|apartment, flat
+das Zimmer|room
+der Raum|room, space
+der Platz|place, room, square, seat
+das Bett|bed
+der Gast|guest, visitor (male)
+die Gästin|guest, visitor (female)
+der / die Besucher(in)|visitor, guest
+die Nähe|vicinity, proximity
+bleiben|to stay, remain
+wohnen|to stay (holidays)
+schlafen|to sleep
+organisieren|to organise
+teuer|expensive, dear, costly
+günstig|cheap, favourable, good, cheaply
+billig|cheap, cheaply
+sauber|clean
+schmutzig|dirty, filthy
+bequem|comfortable
+voll|full
+frei|free, available
+die Landschaft|landscape, countryside
+die Insel|island
+die Küste|coast, shore
+das Meer|sea, ocean
+der Berg|mountain, hill
+der Wald|forest, wood
+der Blick|view, look, glance
+willkommen|welcome
+der Aufenthalt*|stay, residence
+das Zelt*|tent
+#Section Nine — Travel and Tourism · Travel
+der Verkehr|transport, traffic
+das Mittel|means
+nehmen|to take
+das Auto|car
+das Fahrrad|bicycle
+der Bus|bus
+die Busse (pl)|buses
+der Zug|train
+die Bahn|train, railway
+der Bahnhof|(railway) station
+das Schiff|ship
+das Flugzeug|aeroplane, plane, aircraft
+der Flughafen|airport
+fliegen|to fly
+die Karte|ticket, card
+das Ticket|ticket
+die Reise|journey, trip, voyage
+die Fahrt|drive, trip
+der / die Fahrer(in)|driver
+das Ziel|destination
+der Kilometer|kilometre
+die Linie|line, route (e.g. bus)
+kommen|to come
+mitnehmen|to take along
+ankommen (in [dat.])|to arrive (at)
+verlassen|to leave
+zurückkommen|to return
+warten (auf)|to wait (for)
+pünktlich|in/on time, punctual, prompt
+spät|late
+weg|gone, vanished, away
+unterwegs|on the way
+direkt|direct, straight, directly, immediately
+vorne, vorn|at/to the front, ahead
+weiter|further
+zurück|back
+die Straßenbahn*|tram
+die U-Bahn*|metro, underground railway
+das Boot*|boat
+der Flug*|flight
+die Verbindung*|connection, link
+die Geschwindigkeit*|speed
+ziehen*|to move
+#Section Nine — Travel and Tourism · What to Do
+der Ort|place, town, location
+das Gebäude|building
+die Gebäude|buildings
+das Museum|museum
+das Schloss|castle
+der Markt|market
+der Strand|beach, shore
+der See|lake
+die See|sea
+die Quelle|spring
+das Restaurant|restaurant
+das Café|café, coffee shop
+historisch|historical
+bekannt|well-known, famous
+berühmt|famous
+der Plan|plan
+die Kultur|culture
+kulturell|cultural
+die Küche|cuisine
+der / die Tourist(in)|tourist
+nehmen|to have something to eat or drink
+verbringen|to spend (time)
+erleben|to experience
+die Erfahrung|experience
+finden|to find
+sich finden|to be found, find oneself
+bestellen|to reserve, order
+entspannend|relaxing
+ruhig|quiet, calm
+das Geld|money, cash
+der Euro|euro (unit of currency)
+kosten|to cost
+ausgeben|to spend (money)
+zahlen|to pay
+die Kamera|camera
+das Foto|photo, photograph
+die Sprache|language, speech
+die Hauptstadt*|capital city
+sich entspannen*|to relax, chill out
+entdecken*|to discover
+erfahren*|to experience, find out
+führen*|to lead, guide
+unterhalten*|to entertain
+anbieten*|to offer, serve something (with sth.)
+der Ausflug*|excursion, trip, outing
+#Section Ten — Media and Technology · Technology
+die Technologie|technology
+die Technik|technology
+das System|system
+das Programm|program
+der Computer|computer
+die Kamera|camera
+der/das Laptop|laptop
+das Handy|mobile phone
+das Telefon|telephone
+die SMS|text message
+die/das App|app
+der Ton|sound, tone
+anrufen|to phone, ring
+simsen|to text
+schicken|to send
+funktionieren|to function, work
+digital|digital, digitally
+modern|modern, up-to-date
+kompliziert|complicated, complex
+nützlich|useful
+schnell|quickly, fast
+kaputt|broken, ruined
+neu|new, recent
+teuer|expensive, dear, costly
+einfach|simple, easy
+das Gerät*|appliance, tool
+telefonieren*|to (make a telephone) call
+aufladen*|to charge
+klingen*|to sound, ring
+sich [dat.] vorstellen*|to imagine
+technisch*|technical
+speziell*|specific
+#Section Ten — Media and Technology · The Internet
+das Internet|internet
+die (Web)Seite|(web) page
+das WLAN|Wi-Fi
+die/das E-Mail|e-mail
+die Kommunikation|communication
+der Kontakt|contact
+die Nachricht|news, message
+online|online
+streamen|to stream
+einkaufen|to shop
+sich [dat.] ansehen|to look at, watch
+planen|to plan, design
+die Sicherheit|security, safety
+der Schutz|protection
+die Information|information
+die Quelle|source
+das Wort|word
+sicher|safe, secure
+fremd|strange
+das Netz*|net, network, web
+die Verbindung*|connection, link
+verbinden*|to connect, link
+der / die Leser(in)*|reader
+sich informieren (über + noun)*|to find out (about + noun)
+informieren*|to inform
+die Studie*|study, survey
+die Werbung*|advertising, advert(isement)
+die Daten*|data
+das Opfer*|victim, sacrifice, casualty
+verstecken*|to hide
+stehlen*|to steal
+#Section Ten — Media and Technology · Social Media
+Medien|media
+soziale Medien|social media
+der / die Influencer(in)|influencer
+das Video|video
+das/der Blog|blog
+der Post|(blog) post
+das Gespräch|conversation, talk
+hochladen|to upload
+herunterladen|to download
+teilen|to share
+folgen|to follow
+die Gefahr|danger, risk, threat
+das Risiko|risk, hazard, danger
+das Mobbing|bullying
+privat|private, personal
+persönlich|personal
+echt|genuine, real, genuinely, really
+aufnehmen*|to record
+drehen*|to film, turn
+reagieren (auf)*|to react (to)
+die Risiken*|risks, hazards, dangers
+vorsichtig*|cautious, careful, wary
+#Section Eleven — Where People Live · The Home
+wohnen|to live
+das Haus|house
+die Wohnung|apartment, flat
+der Raum|room, space
+das Zimmer|room
+das Wohnzimmer|living room, lounge, sitting room
+die Küche|kitchen
+das Badezimmer|bathroom
+das Bad|bath, bathroom, spa
+die Toilette|toilet
+das Büro|office
+der Keller|cellar, basement
+der Gang|corridor, hallway
+der Garten|garden
+das Bett|bed
+der Tisch|table
+der Stuhl|chair
+die Tür|door
+das Fenster|window
+die Wand|wall
+der Boden|floor, ground
+das Tor|gate
+das Blatt|leaf
+die Pflanze|plant
+der / die Nachbar(in)|neighbour
+groß|big, great
+klein|small, little
+hoch|high, tall
+schön|lovely, beautiful
+bequem|comfortable
+ruhig|quiet, calm
+laut|loud, noisy
+sauber|clean
+nutzlos|useless
+die Ordnung|order, tidiness
+die Ruhe|silence, peace, rest
+nach Hause|(to) home
+zu Hause|at home
+der Müll|rubbish, waste, litter
+aufstehen|to get up
+sich anziehen|to get dressed
+machen|to do, make
+helfen|to help
+kochen|to cook, boil
+essen|to eat
+sich kümmern um|to take care of
+verlassen|to leave
+schlafen|to sleep
+der Haushalt*|household, budget
+der Schlüssel*|key
+das Dach*|roof
+der Hof*|yard
+die Mauer*|wall
+besitzen*|to own, have
+einschlafen*|to fall asleep, doze off
+angenehm*|pleasant
+#Section Eleven — Where People Live · The Local Area — Places
+das Dorf|village
+die Stadt|town, city
+der Ort|place, town, location
+die Region|region, area
+die Gegend|area, region
+das Gebiet|region, area, territory
+das Zentrum|centre, middle
+die Mitte|middle, centre
+die Straße|street, road
+die Hauptstraße|main street
+die Umgebung|surroundings, neighbourhood
+das Gebäude|building
+die Gebäude|buildings
+der Bahnhof|railway station
+das Krankenhaus|hospital
+die Polizei|police
+der Supermarkt|supermarket
+die Post|post office, post, mail
+das Café|café, coffee shop
+der Imbiss|take away, diner, snack bar, snack, refreshment
+der Markt|market
+die Kirche|church
+die Moschee|mosque
+die Synagoge|synagogue
+der Tempel|temple
+das Kino|cinema
+das Theater|theatre
+die Bank|bank, bench
+der Park|park
+das Feld|field, pitch, court (sport)
+der Platz|place, room, square, seat, pitch (sport)
+der Strand|beach, shore
+der Wald|forest, wood
+das Stadion|stadium
+das Hotel|hotel
+die Brücke|bridge
+die Stelle|place, position
+bauen|to build, construct
+liegen|to be situated
+fehlen|to lack, be absent, be missing
+es gibt|there is, there are
+es gab|there was, there were, there used to be
+der Bereich*|area, region, district
+die Bevölkerung*|population, people, members of the public
+der / die Bürger(in)*|citizen
+der / die Bürgermeister(in)*|mayor
+der / die Einwohner(in)*|resident, inhabitant
+die Fabrik*|factory
+das Werk*|work, plant, factory
+die Industrie*|industry
+die Anlage*|facility, complex
+der Bau*|construction, building
+aufbauen*|to build up, construct
+existieren*|to exist
+#Section Eleven — Where People Live · The Local Area — Shopping
+einkaufen|to shop
+bezahlen|to pay
+akzeptieren|to accept
+ausgeben|to spend (money)
+verkaufen|to sell
+das Geschäft|business, shop
+die Kleidung|clothes, outfit
+das Hemd|shirt
+das T-shirt|T-shirt
+die Jacke|jacket
+die Hose (sing.)|trousers
+der Rock|skirt
+das Kleid|dress
+der Schuh|shoe
+Schuhe (m)|shoes
+das Paar|pair, couple
+die Tasche|pocket, bag
+die Uhr|clock, watch
+der Preis|price
+die Rechnung|bill, invoice
+der Kunde|customer (male)
+die Kundin|customer (female)
+passen|to fit, suit
+tragen|to carry, wear
+abholen|to get, fetch, pick up
+öffnen|to open
+schließen|to close, shut
+offen|open
+geschlossen|closed, shut
+der Laden*|shop
+wechseln*|to change, exchange (money)
+liefern*|to deliver, supply
+sich [dat.] anziehen (+ noun)*|to put on (+ noun)
+hübsch*|pretty, cute, lovely
+hässlich*|ugly, hideous
+#Section Eleven — Where People Live · Directions and Weather
+die Richtung|direction, way
+der Weg|path, way, method
+linke|left (adj.)
+rechte|right (adj.)
+links|on / to the left
+rechts|on / to the right
+hier|here
+da|there
+dort|there
+weiter|further, (carry) on
+oben|upstairs, above, up there
+unten|downstairs, below, down
+hinter|behind
+hinten|at / in the back
+neben|next to, beside
+gegenüber|opposite, across from
+weg|gone, vanished, away
+die Nähe|vicinity, proximity
+der Kilometer|kilometre
+nahe, nah|near(by), close
+weit|far
+eng|narrow, close, tight
+der Norden, Nord-|north
+der Osten, Ost-|east
+der Süden, Süd-|south
+der Westen, West-|west
+das Wetter|weather
+das Klima|climate
+die Temperatur|temperature
+der / das Grad|degree (temperature)
+regnen|to rain
+schneien|to snow
+sonnig|sunny
+heiß|hot
+warm|warm
+kalt|cold
+dunkel|dark, gloomy
+die Sonne|sun
+der Schnee|snow
+der Wind|wind
+der Himmel|sky
+die Höhe|height, altitude
+der Frühling|spring
+der Sommer|summer
+der Herbst|autumn
+der Winter|winter
+die Lage*|situation, location, position
+die Ecke*|corner
+der Rand*|edge
+fern*|far, distant
+entfernt*|distant, away
+drinnen*|inside, indoors
+heraus*|out, outside
+hinaus*|out, beyond
+der Stern*|star
+mir ist...*|I feel...
+#Section Twelve — Environmental and Social Issues · Environmental Problems
+die Umwelt|environment
+die Natur|nature
+die Erde|earth, ground, soil, world
+die Welt|world
+das Problem|problem
+verschmutzen|to pollute, contaminate
+zerstören|to destroy, ruin
+schmutzig|dirty, filthy
+der Müll|litter, rubbish, waste
+werfen|to throw
+weg|away, gone, vanished
+wegwerfen|to throw away
+die Menge|quantity, amount, a lot of, crowd (people)
+das Fahrzeug|vehicle
+natürlich|natural, naturally
+draußen|outside, outdoors
+überall|everywhere
+das Klima*|climate
+der Faktor*|factor
+menschlich*|human (adj.)
+der Stoff*|material, substance, fabric
+brennen*|to burn
+produzieren*|to produce
+die Risiken*|risks, hazards, dangers
+riesig*|huge, great, tremendous, giant, massive, enormous
+erschrecken*|to frighten, be startled
+aktuell*|current, up-to-date, topical
+die Fabrik*|factory
+#Section Twelve — Environmental and Social Issues · Environmental Impacts
+die Konsequenz|consequence
+die Sorge|worry, care
+sorgen|to worry, care
+die Temperatur|temperature
+der / das Grad|degree (temperature)
+steigen|to increase, go up, climb
+verschwinden|to disappear
+das Wetter|weather
+die Luft|air
+das Meer|sea, ocean
+der Fluss|river
+der Lauf|course
+der Wald|forest, wood
+der Baum|tree
+die Pflanze|plant
+der Himmel|sky
+der Klimawandel*|climate change
+die Veränderung*|change
+der Zustand*|condition, state
+die Folge*|result, consequence
+der Effekt*|effect
+das Ereignis*|event, occurrence, incident
+die Ursache*|cause
+verursachen*|to cause
+das Feuer*|fire
+wachsen*|to grow, increase
+der / die Wissenschaftler(in)*|scientist
+warnen (vor [dat.])*|to warn (of / about)
+#Section Twelve — Environmental and Social Issues · Protecting the Environment — Actions
+der Schutz|protection, conservation
+schützen (vor [dat.])|to protect (from)
+umweltfreundlich|environmentally friendly
+das Recycling|recycling
+recyceln|to recycle
+sammeln|to collect, gather
+verboten|forbidden, banned
+öffentlich|public
+der Verkehr|traffic, transport
+das Mittel|means
+das Ziel|goal, aim, target
+sauber|clean
+praktisch|practical, useful
+die Lösung*|solution, answer
+lösen*|to solve, loosen
+die Verantwortung*|responsibility
+erhalten*|to preserve, maintain
+trennen*|to separate
+reduzieren*|to reduce, decrease
+verbieten*|to forbid, prohibit, ban
+sich [dat.] lassen*|to have sth done
+das Elektroauto*|electric car, electric vehicle
+vorsichtig*|cautious, careful, wary
+die Suche*|search
+die Methode*|method, technique
+die Gegenwart*|present
+künftig*|future, from now on
+langfristig*|long-term, in the long run
+rein*|pure, clear, clean, total(ly)
+#Section Twelve — Environmental and Social Issues · Protecting the Environment — Energy Sources
+grün|green
+die Energie|energy
+sparen|to save
+die Quelle|source
+das Licht|light
+die Sonne*|sun
+der Wind*|wind
+die Kraft*|power
+der Haushalt*|household
+verwenden*|to use
+das Angebot*|offer, supply
+bieten*|to offer, provide
+das Gerät*|tool, appliance, piece of equipment
+das Projekt*|project
+#Section Twelve — Environmental and Social Issues · Social Issues
+die Schwierigkeit|difficulty
+der Nachteil|disadvantage
+der Vorteil|advantage, benefit
+arbeitslos|unemployed
+der Unterschied|difference
+reich|rich, wealthy, abundant
+arm|poor
+die Kosten|costs, expenses
+kosten|to cost
+gleich|equal
+frei|free
+der Hunger|hunger
+leiden (an [dat.])|to suffer (from)
+leiden (unter [dat.])|to suffer (as a result of)
+fehlen|to lack, be missing
+der Krieg|war
+die Gewalt|violence, force
+die Gefahr|danger, risk, threat
+gefährlich|dangerous, risky
+die Situation|situation
+treiben|to drive
+brechen|to break
+die Freiheit|freedom
+das Recht|right, law
+die Stimme|vote
+die Wahl|choice, election, selection
+die Mehrheit|majority
+der Aspekt|aspect
+stimmen (für)|to vote (for)
+sich erklären|to declare oneself
+wählen|to choose, elect, vote, select
+die Leute (pl)|people
+die Hilfe|help, assistance
+freiwillig|voluntary, voluntarily
+retten|to save, rescue
+verbessern|to improve
+fallen|to fall, decrease
+abnehmen|to decrease, reduce
+breit|wide, broad
+weit|far, wide, widely
+die Gesellschaft*|society
+die Wirtschaft*|economy, commerce
+die Arbeitslosigkeit*|unemployment
+sich [dat.] leisten*|to afford
+die Bedingung*|condition, stipulation, requirement
+die Krise*|crisis
+die Schuld*|guilt, blame, debt
+knapp*|scarce, slim
+der Kampf*|fight, struggle, battle
+kämpfen*|to fight, struggle, battle
+der Konflikt*|conflict, dispute
+der Schaden*|damage, harm
+der Flüchtling*|refugee
+das Opfer*|victim, casualty
+der Gegner*|enemy
+zwingen*|to force, compel
+verhalten*|to control
+die Tat*|deed, action
+stehlen*|to steal
+das Gesetz*|law
+gerecht*|just, fair
+die Einführung*|introduction
+gründen*|to establish, found
+feststellen*|to establish, detect, determine, realise
+die Bundesregierung*|federal government
+die Regierung*|rule, government
+das Volk*|people
+der Bürger*|citizen
+der Fortschritt*|progress
+das Zeichen*|sign, symbol
+die Bildung*|education, learning creation, formation
+bilden*|to educate, form
+melden*|to report, register
+sich (freiwillig) melden*|to volunteer, enlist
+erhöhen*|to raise, increase
+die Organisation*|organisation
+der Fall*|fall, case
+der Bericht*|report, record
+die Umfrage*|survey
+untersuchen*|to examine, investigate, research
+fordern*|to demand, claim
+drohen*|to threaten
+beweisen*|to prove, demonstrate
+aufnehmen*|to take in
+lassen*|to let, allow
+sich beschäftigen mit*|to deal with
+die Erinnerung*|memory, reminder
+sinnvoll*|sensible, meaningful
+verantwortlich*|responsible, in charge
+`;
+let RAW=RAW_S,DK='';
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let words=[],topics=[];
+function build(){words=[];topics=[];let t='';
+RAW.split('\n').forEach(l=>{if(l[0]=='#'){t=l.slice(1).trim();topics.push(t)}else if(l.includes('|')){const pi=l.indexOf('|');let d=l.slice(0,pi).trim(),e=l.slice(pi+1);const x=/\*/.test(d);d=d.replace(/\*/g,'').trim();words.push({d,e:e.trim(),t,x})}});
+const my=ls.get(DK+'my',[]);if(my.length){topics.push('My words');my.forEach(w=>words.push({...w,t:'My words'}))}
+const s=document.getElementById('topic');let o='<option value="all">All sections ('+words.length+' words)</option>',g='';topics.forEach(x=>{const th=x.includes(' · ')?x.split(' · ')[0]:'Other';if(th!=g){if(g)o+='</optgroup>';o+='<optgroup label="'+th+'">';g=th}o+='<option value="'+x+'">'+(x.split(' · ')[1]||x)+'</option>'});s.innerHTML=o+'</optgroup>'}
+let st={mode:ls.get('mode','cards'),dir:ls.get('dir','de'),hide:ls.get('hide',false),exam:ls.get('exam',false),topic:'all',deck:[],i:0,flip:false,done:false};
+const kkey=()=>DK+(st.dir=='de'?'known':'known_en');
+let known=new Set(ls.get(kkey(),[]));
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function mkDeck(){let p=words.filter(w=>(st.topic=='all'||w.t==st.topic)&&!(st.exam&&w.x));if(st.hide){const f=p.filter(w=>!known.has(w.d));if(f.length)p=f}st.deck=shuffle(p);st.i=0;st.flip=false;render()}
+const q=w=>st.dir=='de'?w.d:w.e,a=w=>st.dir=='de'?w.e:w.d;
+function render(){
+document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.m==st.mode));
+$('dir').textContent=st.dir=='de'?'German → English':'English → German';
+$('rsec').textContent=st.topic=='all'?'Reset all progress':'Reset this section';$('exam').textContent=st.exam?(DK?'Foundation words only ✓':'Exam words only ✓'):(DK?'Include Higher (*) words':'Include * extras');$('hide').textContent=st.hide?'Hiding known ✓':'Hide known words';
+const inT=words.filter(w=>(st.topic=='all'||w.t==st.topic)&&!(st.exam&&w.x)),k=inT.filter(w=>known.has(w.d)).length;
+$('prog').textContent=k+' / '+inT.length+' learned';$('cnt').textContent=Math.min(st.i+1,st.deck.length)+' of '+st.deck.length;
+$('barf').style.width=(inT.length?k/inT.length*100:0)+'%';
+let sh='',g='';topics.forEach(t=>{const th=t.includes(' · ')?t.split(' · ')[0]:'Other';if(th!=g){sh+='<h3>'+th+'</h3>';g=th}const ws=words.filter(x=>x.t==t&&!(st.exam&&x.x)),kn=ws.filter(x=>known.has(x.d)).length;sh+='<button data-t="'+t+'" class="'+(st.topic==t?'on':'')+'">'+(t.split(' · ')[1]||t)+' <small>· '+kn+'/'+ws.length+'</small><div class="bar"><i style="width:'+(ws.length?kn/ws.length*100:0)+'%"></i></div></button>'});
+$('secs').innerHTML=sh;$('secs').querySelectorAll('button').forEach(b=>b.onclick=()=>{st.topic=b.dataset.t;$('topic').value=st.topic;mkDeck();window.scrollTo({top:0,behavior:'smooth'})});
+const v=$('view'),w=st.deck[st.i];const an=st.fl?'flipin':'slidein';st.fl=false;if(k>lastK&&k%10==0)toast('🔥 '+k+' words learned!');lastK=k;
+if(!w){boom();v.innerHTML='<div class="card slidein">🎉 Deck finished!<small>Tap to go again</small></div>';v.firstChild.onclick=mkDeck;return}
+if(st.mode=='cards'){
+v.innerHTML='<div class="card '+an+'" id="c">'+(st.flip?a(w):q(w))+'<small>'+(st.flip?'answer':'tap to flip')+'</small></div><div class="row"><button class="btn" id="no">Again</button><button class="btn ok" id="yes">Got it ✓</button></div>';
+$('c').onclick=()=>{$('c').classList.add('fl');setTimeout(()=>{st.flip=!st.flip;st.fl=true;render()},140)};$('no').onclick=()=>{known.delete(w.d);save();next()};$('yes').onclick=()=>{known.add(w.d);save();next()}}
+else if(st.mode=='quiz'){
+const pool=shuffle(words.filter(x=>a(x)!=a(w)&&x.d!=w.d)).slice(0,3),opts=shuffle([w,...pool]);
+v.innerHTML='<div class="card '+an+'" style="cursor:default">'+q(w)+'</div>'+opts.map((o,i)=>'<button class="opt" data-i="'+i+'">'+a(o)+'</button>').join('');
+v.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const o=opts[b.dataset.i],ok=o===w;
+v.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(opts[x.dataset.i]===w)x.classList.add('right')});
+if(!ok)b.classList.add('wrong');ok?known.add(w.d):known.delete(w.d);save();setTimeout(next,ok?500:1400)})}
+else{
+v.innerHTML='<div class="card '+an+'" style="cursor:default">'+q(w)+'</div><input id="ans" autocomplete="off" autocapitalize="off" placeholder="Type the '+(st.dir=='de'?'English':'German')+'…"><div class="msg" id="msg"></div><div class="row"><button class="btn" id="skip">Skip</button><button class="btn ok" id="chk">Check</button></div>';
+const inp=$('ans');inp.focus();let checked=false;
+const norm=s=>s.toLowerCase().replace(/\([^)]*\)/g,'').replace(/^(to|the|a|der|die|das|ein|eine)\s+/,'').replace(/[.!?]/g,'').trim();
+const go=()=>{if(checked){next();return}checked=true;const alts=a(w).split(/[,;/]/).map(norm),ok=alts.includes(norm(inp.value));
+$('msg').style.color=ok?'var(--ok)':'var(--ac)';$('msg').className='msg '+(ok?'pop':'shk');$('msg').textContent=ok?'✓ Correct! '+a(w):'✗ Answer: '+a(w);ok?known.add(w.d):known.delete(w.d);save();$('chk').textContent='Next'};
+$('chk').onclick=go;inp.onkeydown=e=>{if(e.key=='Enter')go()};$('skip').onclick=()=>{known.delete(w.d);save();next()}}}
+function save(){ls.set(kkey(),[...known])}
+function next(){st.i++;st.flip=false;render()}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{st.mode=b.dataset.m;ls.set('mode',st.mode);render()});
+$('dir').onclick=()=>{st.dir=st.dir=='de'?'en':'de';ls.set('dir',st.dir);known=new Set(ls.get(kkey(),[]));lastK=Infinity;mkDeck()};
+$('hide').onclick=()=>{st.hide=!st.hide;ls.set('hide',st.hide);mkDeck()};
+$('restart').onclick=mkDeck;
+$('rsec').onclick=()=>{const all=st.topic=='all';if(confirm(all?'Reset '+(st.dir=='de'?'German → English':'English → German')+' progress on ALL words?':'Reset '+(st.dir=='de'?'German → English':'English → German')+' progress for this section?')){words.filter(w=>all||w.t==st.topic).forEach(w=>known.delete(w.d));save();mkDeck()}};
+$('exam').onclick=()=>{st.exam=!st.exam;ls.set(DK+'exam',st.exam);mkDeck()};
+$('topic').onchange=e=>{st.topic=e.target.value;mkDeck()};
+$('reset').onclick=()=>{if(confirm('Reset '+(st.dir=='de'?'German → English':'English → German')+' progress?')){known=new Set();save();mkDeck()}};
+$('addb').onclick=()=>{const my=ls.get(DK+'my',[]);$('add').value.split('\n').forEach(l=>{const m=l.split(/\s[-–|]\s/);if(m.length>1)my.push({d:m[0].trim(),e:m.slice(1).join(' - ').trim()})});ls.set(DK+'my',my);$('add').value='';build();$('topic').value='My words';st.topic='My words';mkDeck()};
+const views={menu:$('menu'),fc:$('fc'),gm:$('gm'),wr:$('wr'),ex:$('ex')};
+function go(v){for(const k in views)views[k].hidden=k!=v;window.scrollTo(0,0)}
+function openFc(c){RAW=c?RAW_C:RAW_S;DK=c?'c_':'';st.exam=ls.get(DK+'exam',false);st.topic='all';known=new Set(ls.get(kkey(),[]));lastK=Infinity;$('fch').textContent=c?'📇 Flashcards · CGP':'🏫 Flashcards · School';build();$('topic').value='all';mkDeck();go('fc')}
+$('goFcS').onclick=()=>openFc(0);$('goFcC').onclick=()=>openFc(1);$('goGm').onclick=()=>go('gm');
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const G=`@Foundation
+#Noun phrases
+##Compound nouns
+?German loves sticking words together like Lego bricks! *Arbeit* (work) + *Stunde* (hour) = *Arbeitsstunde* (working hour). Sometimes a tiny "glue" letter like *-s* goes in the middle. The LAST brick decides if it's der, die or das.
+- Take the gender of the **final word**.
+- Many add linking letters: *-e*, *-s/-es*, *-n/-en*, *-ens*, *-er* (*Arbeitsstunden*).
+- Some drop -e/-en from the first word (*Schulbuch*, *Wohnzimmer*).
+- Can be adjectives (*dunkelgrün*) or verbs (*ausgehen*).
+- Omitting or wrongly adding linking letters is not credit-bearing.
+~Arbeit=word 1 | s=link | Stunde=word 2 (die)
+~~The last word decides the gender: **die** Arbeitsstunde
+> Meine Arbeitsstunden sind lang. | My working hours are long.
+> Das Wohnzimmer ist groß. | The living room is big.
+##Feminine person nouns
+?If a girl or woman does a job, stick *-in* on the end. *Lehrer* = a male teacher, *Lehrerin* = a female teacher. Easy!
+- Add *-in* to the male noun: *Freund → Freundin*, *Lehrer → Lehrerin*, *Amerikaner → Amerikanerin*.
+- Frequent irregulars are in the vocab list (*Anwalt / Anwältin*).
+- Person nouns that decline like adjectives are only used in the nominative.
+> Meine Lehrerin ist sehr nett. | My (female) teacher is very nice.
+> Er ist Lehrer, sie ist Lehrerin. | He is a teacher, she is a teacher.
+##Plural nouns
+?Plural just means "more than one". English mostly adds -s. German has lots of ways: *-e, -n, -en, -er, -s*, or sometimes nothing at all. The trick is to learn each noun together with its plural, like *das Buch, die Bücher*.
+- Most masculine and neuter nouns add *-e* (with or without umlaut ä/ö/ü).
+- Many nouns ending *-el/-en/-er*: only the article changes.
+- Most feminine nouns add *-n* or *-en*; feminine occupation nouns ending *-in* add *-nen*.
+- Some masculine and neuter nouns add *-er* (and umlaut ä/ö/ü).
+- Some (typically borrowed) nouns add *-s*.
+- Some mostly one-syllable feminine nouns add *-e* (with or without umlaut).
+- Feminine and neuter nouns ending *-nis* add *-se*.
+- Some neuter nouns add *-(e)n*.
+- Irregulars are in the vocab list (*Busse*, *Firmen*). Umlaut mistakes are not credit-bearing.
+- Some nouns have no plural (*Obst*, *Eis*); wrongly pluralising them is not credit-bearing.
+~der Tag=singular | die Tage=+e
+~das Buch=singular | die Bücher=+¨er
+~die Frau=singular | die Frauen=+en
+~das Auto=singular | die Autos=+s
+~die Kenntnis=singular | die Kenntnisse=-nis → -nisse
+~der Lehrer=singular | die Lehrer=article only
+> Ich habe zwei Brüder und drei Schwestern. | I have two brothers and three sisters.
+> Die Kinder haben viele Bücher. | The children have lots of books.
+##Nominalising infinitives
+?You can turn an action word into a thing word. Give it a capital letter and put *das* in front: *schwimmen* (to swim) becomes *das Schwimmen* (swimming).
+- *schwimmen → das Schwimmen*, *wandern → das Wandern*.
+- Uninflected language adjectives too: *englisch → das Englisch*.
+> Schwimmen macht mir Spaß. | Swimming is fun for me.
+> Englisch ist mein Lieblingsfach. | English is my favourite subject.
+##Articles
+?Articles are the tiny words in front of nouns: *der/die/das* = "the", *ein/eine* = "a". They change depending on the noun's job: the DOER (nominative), the thing the action happens TO (accusative), or the one who RECEIVES something (dative). "The teacher gives the pupil a pen": teacher = doer, pen = thing, pupil = receiver.
+- Agree with the noun for gender and number: *der, die, das, ein, eine*.
+- Definite and indefinite articles mark subject (**nominative**), direct object (**accusative**) and indirect object (**dative**).
+- Negate noun phrases with *kein* (nominative, accusative).
+~Der Lehrer=nominative: subject | gibt=verb | dem Schüler=dative: indirect object | einen Stift=accusative: direct object
+> Der Lehrer gibt dem Schüler einen Stift. | The teacher gives the pupil a pen.
+> Ich habe keinen Bruder. | I have no brother.
+> Das ist kein Problem. | That is not a problem.
+##Other determiners
+?These are pointing and owning words that go before a noun: "this", "which", "my", "every", "many". Like *der/die/das*, they change their endings to match the noun.
+- Used in singular (and plural where applicable) in nominative, accusative and dative.
+- Demonstrative: *dies-(er, e, es)*.
+- Indefinite: *jed-*, *letzt-*, *nächst-* (-er, e, es).
+- Interrogative: *welch-(er, e, es)*.
+- Possessive: *mein, dein, sein, ihr, unser, euer, Ihr, ihr*.
+- Quantifiers: uncountable singular *viel, wenig*; plural *viele, wenige, alle, einige*.
+> Dieses Buch ist spannend. | This book is exciting.
+> Welche Jacke gefällt dir? | Which jacket do you like?
+> Nächste Woche fahren wir nach Berlin. | Next week we are going to Berlin.
+> Viele Schüler haben ein Handy. | Many pupils have a mobile phone.
+##Pronouns
+?Pronouns are stand-in words so you don't keep repeating names. Instead of "Tom likes the dog", you say "He likes it". German pronouns change shape depending on their job: *ich* (I, doing it), *mich* (me, it happens to me), *mir* (to me, I receive it).
+- Subject: *ich, du, er, sie, es, man, wir, ihr, Sie, sie* (agreement and position).
+- Singular direct (accusative) object: *mich, dich, ihn, sie, es, Sie, einen*.
+- Singular indirect (dative) object: *mir, dir, ihm, ihr, ihm, Ihnen, einem*.
+- Indefinite *jemand, niemand* as subject and direct object.
+- Relative *der, die, das, die* in subject relative clauses.
+- Accusative reflexive (singular and plural): *mich, dich, sich, uns, euch, sich*, with reflexive and reciprocal verbs.
+- Interrogative *wer*, including accusative and dative questions.
+> Ich sehe ihn jeden Tag. | I see him every day.
+> Er gibt mir ein Geschenk. | He gives me a present.
+> Niemand hilft mir. | Nobody helps me.
+> Der Mann, der dort wohnt, ist nett. | The man who lives there is nice.
+> Ich wasche mich. | I wash (myself).
+> Wer hilft dir? | Who is helping you?
+> Wen siehst du? | Whom do you see?
+#Verb phrases
+##Questions
+?Start with a question word like *Wo?* (where) or *Warum?* (why). Then the verb jumps in right after it, before the person: *Wo wohnst du?*
+- Formed with SV word order, or a question word (*was, wann, wie, wer, wo, wohin, woher, warum*) followed by SV word order.
+~Wann=question word | fährst=verb | du=subject | nach Hause=rest
+~Spielst=verb | du=subject | Fußball=rest
+~~In real German questions the verb comes before the subject.
+> Spielst du Fußball? | Do you play football?
+> Wohin fährst du? | Where are you going?
+> Warum bist du müde? | Why are you tired?
+##Present tense
+?Present tense says what is happening now or happens often. Take the verb, chop off *-en*, and add an ending that matches who is doing it: ich *-e*, du *-st*, er *-t*, wir *-en*.
+- Weak (regular) and strong (semi-regular) verbs, 1st/2nd/3rd person singular and plural.
+- Meanings: simple (I walk), ongoing (I am walking), future (with time adverbs), past (in written texts).
+- *haben, sein, werden, wissen* irregular forms are in the vocab list.
+- *haben* + noun where English is "be + adjective": *Hunger, Durst, Angst, Lust, Schmerzen*.
+- Small stem changes (*wartest, zeichnet, tanzt, heißt, sammle*) are not credit-bearing.
+~spiele=ich | spielst=du | spielt=er/sie/es/man
+~spielen=wir | spielt=ihr | spielen=sie/Sie
+> Ich spiele jeden Tag Tennis. | I play tennis every day.
+> Ich lerne gerade für die Prüfung. | I am revising for the exam right now.
+> Morgen gehe ich ins Kino. | Tomorrow I am going to the cinema.
+> Er hat Angst. | He is scared.
+##Perfect tense
+?This is for things that already happened. You need TWO parts, like a sandwich: a helper (*haben* or *sein*) in 2nd place, and the "done" word (past participle) at the very end. *Ich habe Fußball gespielt.*
+- Covers English simple past (I walked, he went) and present perfect (I have walked, he has gone).
+- Perfect + *früher* = habitual "used to".
+- Weak participles: *ge-…-t* (*gemacht*); *-ieren* (*studiert*); inseparable prefixes *be-* (*besucht*), *ent-* (*entdeckt*), *er-* (*erzählt*), *über-* (*übersetzt*), *ver-* (*versucht*).
+- Strong participles: *ge-* + infinitive (*gegeben, gefahren*); inseparable *be-* (*bekommen*), *ent-* (*enthalten*), *er-* (*erfahren*), *ge-* (*gefallen*), *ver-* (*vergessen*); some participles equal the infinitive.
+- Vowel changes: *ei → ie* (*geblieben*), *i → u* (*gefunden*), *e → o* (*gesprochen*), *ie → o* (*geflogen*).
+- Other irregular participles are in the vocab list.
+~Ich=subject | habe=haben (2nd) | gestern Fußball=rest | gespielt=past participle (end)
+~Wir=subject | sind=sein (2nd) | nach Spanien=rest | geflogen=past participle (end)
+~~Helper verb in 2nd place, past participle at the very end.
+> Ich habe gestern Fußball gespielt. | I played football yesterday.
+> Wir sind nach Spanien geflogen. | We flew to Spain.
+> Früher habe ich viel gelesen. | I used to read a lot.
+> Sie hat mit ihrem Freund gesprochen. | She spoke to her friend.
+> Er hat die Hausaufgaben vergessen. | He forgot the homework.
+##Future tense
+?To say what WILL happen, use *werden* (will) as a helper, and send the other verb to the end: *Ich werde spielen* = I will play.
+- *werden* + infinitive = both "will" + verb and "be going to".
+~Ich=subject | werde=werden (2nd) | morgen=time | joggen=infinitive (end)
+> Nächstes Jahr werde ich in Berlin studieren. | Next year I will study in Berlin.
+> Es wird morgen regnen. | It is going to rain tomorrow.
+##Imperfect (Foundation)
+?This is another way to talk about the past, but at this level you only need it for *war* (was), *hatte* (had) and *es gab* (there was/were).
+- Only *haben* and *sein*.
+- *Es gibt* (there is/are) and *es gab* (there was/were) are listed as phrases.
+> Ich war gestern krank. | I was ill yesterday.
+> Wir hatten Hunger. | We were hungry.
+> Es gibt einen Park in der Stadt. | There is a park in the town.
+> Es gab viele Leute. | There were lots of people.
+##Modals
+?Modal verbs are helper verbs: can, must, want, may, should. They sit in 2nd place and the other verb goes to the end in its plain form: *Ich kann schwimmen.*
+- Present *dürfen, können, mögen, müssen, sollen, wollen* + infinitive, all persons.
+- Conditional *möcht-* in all persons + noun or + infinitive.
+- Imperfect modals: 1st, 2nd, 3rd person **singular** only.
+~Ich=subject | muss=modal (2nd) | heute=time | Hausaufgaben machen=infinitive (end)
+> Ich muss meine Hausaufgaben machen. | I have to do my homework.
+> Darf ich ins Kino gehen? | May I go to the cinema?
+> Ich möchte ein Eis essen. | I would like to eat an ice cream.
+> Als Kind konnte ich nicht schwimmen. | As a child I could not swim.
+##Reflexive verbs
+?Some verbs need a little "mirror word" (*mich, dich, sich…*) because you do the action to yourself. *Ich wasche mich* = I wash myself.
+- All persons with accusative reflexive pronouns (*sich waschen*).
+- Reflexive forms with a different meaning from the base verb are listed together (*verstehen; sich verstehen*); unlisted ones are not tested.
+> Ich interessiere mich für Musik. | I am interested in music.
+> Wir treffen uns am Wochenende. | We meet (each other) at the weekend.
+> Ich verstehe mich gut mit meiner Schwester. | I get on well with my sister.
+##Word order
+?German has three big rules. Rule 1: the verb is always the SECOND idea. Rule 2: if there are two verbs, the second one runs to the END. Rule 3: after words like *weil* (because), the verb gets kicked to the very end of the little sentence.
+- Main clause, including **word order 2** (inversion) and the **2-verb rule** (2nd verb goes to the end of the main clause).
+- **Word order 3** (subordinate clauses, incl. subject relative clauses) in single-verb structures.
+- Negation with *nie, nichts, nicht*: main clauses (one or two verbs), subordinate clauses with single verbs, and with postnominal adjectives.
+- Separable verbs in present-tense main clauses.
+~Ich=subject | gehe=verb (2nd) | heute=time | ins Kino=place
+~Heute=time (1st) | gehe=verb (2nd) | ich=subject | ins Kino=place
+~~Inversion: the verb stays in 2nd place, the subject moves after it.
+~Ich=subject | muss=verb 1 (2nd) | heute=time | arbeiten=verb 2 (end)
+~~2-verb rule: the second verb goes to the end.
+~Ich bleibe zu Hause=main clause | , weil=conjunction | ich=subject | krank=adjective | bin=verb (end)
+~~Word order 3: the verb goes to the end of the subordinate clause.
+> Heute gehe ich ins Kino. | Today I am going to the cinema.
+> Ich kann heute nicht kommen. | I cannot come today.
+> Ich bleibe zu Hause, weil ich krank bin. | I am staying at home because I am ill.
+> Er geht nie ins Theater. | He never goes to the theatre.
+> Ich stehe um sieben Uhr auf. | I get up at seven o'clock.
+#Adjectives
+##Adjective endings
+?Describing words get an ending when they come BEFORE a noun (*ein gutes Buch*), but no ending after *sein* (*Das Buch ist gut*). The ending depends on the noun's gender, its job in the sentence, and the little word before it.
+- Singular and plural prenominal adjectives after definite and indefinite articles; plural without an article.
+- In nominative, accusative and dative.
+- Postnominal adjectives are uninflected (verbal complement).
+- Where the adverb is identical, one English line covers both (*billig* – cheap, cheaply).
+~der gute Freund=nominative m | den guten Freund=accusative m | dem guten Freund=dative m
+~ein guter Freund=nominative m | einen guten Freund=accusative m | einem guten Freund=dative m
+~die kleine Katze=nominative/accusative f | der kleinen Katze=dative f
+~gute Freunde=plural, no article
+> Ich habe einen neuen Freund. | I have a new friend.
+> Meine kleine Schwester ist lustig. | My little sister is funny.
+> Das Essen ist gut. | The food is good.
+> Ich wohne in einem kleinen Haus. | I live in a small house.
+##Comparatives
+?To compare two things, add *-er* (*älter* = older), then *als* (than). To say "as … as", use *so … wie*.
+- With *als* and *so … wie*.
+- Common irregulars: *besser, höher, mehr*.
+- Spelling changes (*teuer → teurer*, *dunkel → dunkler*, *groß → größer*) are not credit-bearing at Foundation.
+> Mein Bruder ist älter als ich. | My brother is older than me.
+> Fußball ist so spannend wie Tennis. | Football is as exciting as tennis.
+> Hier ist es besser. | It is better here.
+#Adverbs
+##Adverbs
+?Adverbs tell you WHEN, HOW or WHERE. Remember TMP: Time, Manner (how), Place. *Ich fahre morgen mit dem Bus in die Stadt.*
+- Position of adverbs of time, manner, place.
+- Verb + *gern* = like; verb + *lieber* = prefer.
+- Comparative adverbs, incl. irregulars *besser, höher, lieber, mehr*.
+~Ich=subject | fahre=verb | morgen=time | mit dem Bus=manner | in die Stadt=place
+~~Order: time, manner, place.
+> Ich fahre morgen mit dem Bus in die Stadt. | I am going into town by bus tomorrow.
+> Ich spiele gern Fußball, aber ich schwimme lieber. | I like playing football, but I prefer swimming.
+> Mein Bruder spricht besser Deutsch als ich. | My brother speaks German better than I do.
+#Prepositions
+##Prepositions
+?Small words like "with", "for", "in" that show how things connect. Each one makes the noun after it change shape: some always use accusative, some always dative, and *in/an/auf* depend on whether you're moving (accusative) or staying put (dative).
+- Some change a verb's meaning: *warten* → *warten auf*.
+- **Accusative:** *bis, durch, für, ohne*.
+- **Dative:** *aus, bei, mit, nach, von, zu*.
+- **Dual case:** *an, auf, in*.
+- Contractions: *ans, am, beim, ins, im, vom, zum, zur*.
+- *Da-* compounds (*darauf, damit, dafür, davon*) are in the vocab list.
+~bis · durch · für · ohne=accusative
+~aus · bei · mit · nach · von · zu=dative
+~an · auf · in=dual: accusative = movement, dative = location
+> Ich gehe ohne meinen Bruder ins Kino. | I am going to the cinema without my brother.
+> Ich fahre mit dem Bus zur Schule. | I go to school by bus.
+> Wir warten auf den Bus. | We are waiting for the bus.
+> Ich gehe in den Park. Ich bin im Park. | I am going into the park. I am in the park.
+> Wir sind am Strand. | We are at the beach.
+#Word-building (Reading only)
+##Prefixes and suffixes
+?You can build new words by adding bits to the front or end. *un-* flips the meaning (*möglich* → *unmöglich*), *Lieblings-* means favourite, *-ung* turns a verb into a noun.
+- *Lieblings-* = favourite; *Haupt-* = main.
+- *un-* = opposite (*unmöglich, unglücklich*).
+- *-te* (1–19) / *-ste* (20+) make ordinals (*zweite, zwanzigste*).
+- *-ung* verb → noun (*lösen → die Lösung*).
+- *-er* verb → male agent (*besuchen → der Besucher*).
+- *-s* on days/times → adverbs (*Montag → montags*, *Nachmittag → nachmittags*).
+> Mein Lieblingsfach ist Mathe. | My favourite subject is maths.
+> Das ist unmöglich! | That is impossible!
+> Mein Geburtstag ist am zwanzigsten Mai. | My birthday is on the twentieth of May.
+> Montags habe ich Sport. | I have PE on Mondays.
+> Die Lösung ist einfach. | The solution is simple.
+@Higher
+#Noun phrases
+##Nouns
+?After words like *mit*, if the noun is plural, it usually gets an extra *-n* (*mit meinen Freunden*). Describing words can also become "people" or "things": *die Reichen* = the rich people.
+- Add *-n* to dative plural nouns.
+- Add *-(e)n* to pluralise some masculine people nouns and weak masculine nouns.
+- Adjectival nouns (nominative and accusative): plural (*die Reichen*); abstract neuter with definite article (*das Gute*); after *viel, wenig, etwas, alles* (*etwas Nettes*).
+> Ich spreche mit meinen Freunden. | I am talking to my friends.
+> Die Reichen haben viel Geld. | The rich have a lot of money.
+> Ich wünsche dir alles Gute. | I wish you all the best.
+> Hast du etwas Neues? | Do you have something new?
+##Genitive
+?The genitive shows who owns something, like 's in English. *das Auto meines Vaters* = my father's car. A few words like *trotz* (despite) use it too.
+- For possession and after certain prepositions (*trotz*).
+- Listening and Reading only.
+> Das ist das Auto meines Vaters. | That is my father's car.
+> Trotz des Regens spielen wir draußen. | Despite the rain we play outside.
+##Pronouns
+?More stand-in words for "us", "you all" and "them". If you give "it" to someone, the short word "it" goes first. With two nouns, the person who receives goes first.
+- Plural accusative: *uns, euch, Sie, sie*, and reflexive *sich*.
+- Plural dative: *uns, euch, Ihnen, ihnen*.
+- Dative reflexive (singular and plural): *mir, dir, sich, uns, euch, sich*.
+- Position of indirect and direct objects (not juxtaposed): two nouns, or one pronoun and one noun.
+- Subject and object relative clauses (word order 3) with *wo* and *was*.
+~Ich=subject | gebe=verb | dem Mädchen=dative noun | das Buch=accusative noun
+~~Two nouns: dative first.
+~Ich=subject | gebe=verb | es=accusative pronoun | dem Mädchen=dative noun
+~~Pronoun before noun.
+> Sie besuchen uns jeden Sommer. | They visit us every summer.
+> Ich gebe ihnen ein Geschenk. | I give them a present.
+> Ich gebe es meinem Bruder. | I give it to my brother.
+> Ich kaufe mir ein Eis. | I am buying myself an ice cream.
+> Alles, was du sagst, ist wahr. | Everything you say is true.
+#Verb phrases
+##Tenses
+?Four extras. *seit* + present = how long something has been going on. Imperfect = the story-telling past. *wäre / hätte / würde* = "would" and "if" for dreams and wishes.
+- *seit* + present = "have been …ing" for "x time".
+- Imperfect/simple past for written narrative: 1st/2nd/3rd person, singular and plural, weak and highly frequent strong verbs.
+- Imperfect modals in all persons + infinitive.
+- Imperfect subjunctive in conditionals: *hätte, wäre, würde, sollte* + infinitive.
+~Wenn=conjunction | ich=subject | reich=adjective | wäre=verb (end) | , würde=würde (1st) | ich=subject | reisen=infinitive (end)
+~~Conditional: wenn + wäre/hätte at the end, then würde + infinitive.
+> Ich wohne seit zwei Jahren in Leeds. | I have been living in Leeds for two years.
+> Letztes Jahr fuhren wir nach Italien. | Last year we went to Italy.
+> Wenn ich reich wäre, würde ich reisen. | If I were rich, I would travel.
+> Wenn ich mehr Zeit hätte, würde ich mehr lesen. | If I had more time, I would read more.
+> Du solltest mehr schlafen. | You should sleep more.
+> Wir wollten ins Kino gehen. | We wanted to go to the cinema.
+##Imperative
+?Commands! Use the verb on its own: *Mach!* There's a different version for one friend (du), several friends (ihr) and a grown-up (Sie).
+- 2nd person singular and plural, formal and informal, weak and strong verbs and *sein*.
+- Omitting or adding the 'e' in 2nd person singular is not credit-bearing.
+~Mach!=du | Macht!=ihr | Machen Sie!=Sie | Sei!=du (sein)
+> Mach deine Hausaufgaben! | Do your homework!
+> Öffnen Sie bitte das Fenster! | Please open the window.
+> Sei bitte leise! | Please be quiet!
+##Infinitive constructions
+?"To do something" phrases: put *zu* in front of the plain verb at the end. *um … zu* = in order to, *ohne … zu* = without doing.
+- *ohne / statt … zu …*; *um … zu …*.
+- Verbs with *zu*: *beginnen, hoffen, versuchen*.
+~Ich gehe in die Stadt=main clause | , um=um | Kleidung=object | zu kaufen=zu + infinitive (end)
+> Ich gehe in die Stadt, um Kleidung zu kaufen. | I am going into town to buy clothes.
+> Er geht, ohne Tschüss zu sagen. | He leaves without saying goodbye.
+> Statt zu lernen, spielt sie Computer. | Instead of studying, she plays on the computer.
+> Ich hoffe, dich bald zu sehen. | I hope to see you soon.
+##Passive avoidance
+?Instead of the tricky "German is spoken here", just say *Man spricht hier Deutsch*, which means "one speaks German here".
+- *man* + active verb.
+> Man spricht hier Deutsch. | German is spoken here.
+> Man darf hier nicht rauchen. | You may not smoke here.
+##Reflexive verbs
+?Sometimes the mirror word means "to myself" (dative): *Ich wasche mir die Hände* = I wash my hands.
+- All persons with **dative** reflexive pronouns.
+> Ich putze mir die Zähne. | I am brushing my teeth.
+> Ich wasche mir die Hände. | I wash my hands.
+##Word order
+?The "verb to the end" rule after *weil* and *dass* still works with two verbs. The doing-word that changes goes last. *nicht … sondern* means "not … but".
+- Word order 3 in two-verb structures.
+- Word order 3 with separable verbs, in single- and two-verb structures.
+- Sentence and element negation with *nicht*, including *sondern*.
+~Er sagt=main clause | , dass=conjunction | er=subject | mich=object | anrufen=verb 2 | will=verb 1 (end)
+~~Word order 3 with two verbs: the conjugated verb is last.
+> Ich bleibe zu Hause, weil ich arbeiten muss. | I am staying at home because I have to work.
+> Ich weiß, dass er morgen ankommt. | I know that he arrives tomorrow.
+> Ich spiele nicht gern Tennis. | I do not like playing tennis.
+> Er ist nicht Lehrer, sondern Arzt. | He is not a teacher but a doctor.
+#Adjectives and adverbs
+##Superlatives
+?Superlative means "the most". Add *-st* or use *am … -sten*: *am schnellsten* = fastest. Three steps: *gut → besser → am besten* (good, better, best).
+- Regular pre- and postnominal structures.
+- Irregulars: *der/die/das beste, am besten, höchste, am höchsten, am liebsten, meiste, am meisten, nächste, am nächsten*.
+- Adverbs: regular superlatives (irregulars in the vocab list).
+- Superlative spelling changes (adding -e after -d, -t, -s, -ß, -sch, -x, -z) are not credit-bearing.
+- At Higher, comparative spelling changes (*teuer → teurer*, *dunkel → dunkler*, *groß → größer*) **are** credit-bearing.
+~gut=positive | besser=comparative | am besten=superlative
+~gern=positive | lieber=comparative | am liebsten=superlative
+~viel=positive | mehr=comparative | am meisten=superlative
+~hoch=positive | höher=comparative | am höchsten=superlative
+> Das ist der beste Film. | That is the best film.
+> Er läuft am schnellsten. | He runs fastest.
+> Am liebsten esse ich Pizza. | Best of all I like eating pizza.
+#Prepositions
+##Prepositions
+?A few more small words with fixed cases, plus a handy trick: *worauf?* means "what … for?" and *darauf* means "for it".
+- **Accusative:** *gegen, um*. **Dative:** *laut, seit*.
+- **Dual case:** *zwischen, über, unter, hinter, vor, neben*.
+- *bei* / *am* + nominalised infinitive = "while doing" (*Beim Essen trinke ich nie*).
+- *Da(r)-* and *wo(r)-* compounds in main clauses (*Sie steht daneben*; *Worauf wartest du?*).
+> Wir fahren um acht Uhr los. | We set off at eight o'clock.
+> Seit einer Woche regnet es. | It has been raining for a week.
+> Das Auto steht vor dem Haus. | The car is in front of the house.
+> Beim Essen trinke ich nie Cola. | When eating I never drink cola.
+> Worauf wartest du? | What are you waiting for?
+> Ich warte darauf. | I am waiting for it.
+#Word-building (Reading only)
+##Suffixes
+?*-chen* makes something little and cute, *-heit/-keit* turn describing words into things, *-los* means "without".
+- *-chen, -lein* = "little" or endearment (*Häuschen, Kätzchen, Brüderchen*).
+- *-heit / -keit* on adjectives/adverbs = "-ty" / "-ness" (*Krankheit, Notwendigkeit*).
+- *-los* on nouns = "-less" / "without".
+> Das Kätzchen ist süß. | The kitten is cute.
+> Seine Krankheit dauert lange. | His illness lasts a long time.
+> Mein Onkel ist arbeitslos. | My uncle is unemployed.
+@Sounds
+#Sound–symbol correspondences
+##Sounds to learn
+?German letters can sound different from English ones. *z* says "ts", *w* says "v", *v* often says "f", and *sch* says "sh".
+- Key German/English differences needed for reading aloud and transcribing.
+- Vowels: long and short *a, e, i, o, u, ü/y, ä, ö*; *ei/ai*; *ie*; *au*; *äu*; *eu*.
+- Consonants: *z*, *w*, *v*, *j*, *qu*, *th*, hard and soft *ch*, *sch*, *sp-*, *st-*, *s-/-s-*, *ß / ss / -s*.
+- *r*: consonantal, vocalic, *er*, unstressed *-er*.
+- Endings: unvoiced *-b, -d, -g*; *-ig*; *-tion*.
+- Examples are in AQA Appendix 1.
+~Zeit=z = ts | Wasser=w = v | viel=v = f | Schule=sch = sh
+~Spaß=sp- = shp | Straße=st- = sht | Sonne=s = z | Jahr=j = y
+~Biene=ie = ee | Haus=au = ow | Eule=eu = oy | Qual=qu = kv
+~Ich=soft ch | Buch=hard ch | König=-ig = -ich | Tag=-g = k
+~~Approximate English hints; Appendix 1 has the official examples.
+> Zwei Wochen Ferien in Wien! | Two weeks of holiday in Vienna!`;
+const md=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+const tiers=[];G.split('\n').forEach(l=>{if(l[0]=='@')tiers.push({n:l.slice(1),g:[]});else if(l.startsWith('##'))tiers.at(-1).g.at(-1).t.push({h:l.slice(2),b:[],e:[],d:[],k:[]});else if(l[0]=='?')tiers.at(-1).g.at(-1).t.at(-1).k.push(l.slice(1));else if(l[0]=='>')tiers.at(-1).g.at(-1).t.at(-1).e.push(l.slice(1).trim());else if(l[0]=='~')tiers.at(-1).g.at(-1).t.at(-1).d.push(l.slice(1));else if(l[0]=='#')tiers.at(-1).g.push({h:l.slice(1),t:[]});else if(l.startsWith('- '))tiers.at(-1).g.at(-1).t.at(-1).b.push(l.slice(2))});
+const hue=s=>Math.abs([...s].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7))%360;
+function gT(t){let o='<details><summary>'+t.h+'</summary>'+(t.k.length?'<div class="kid"><b>🧒 Explained simply</b><br>'+md(t.k.join(' '))+'</div>':'')+'<ul>'+t.b.map(x=>'<li>'+md(x)+'</li>').join('')+'</ul>';
+if(t.d.length)o+='<div class="dg">'+t.d.map(r=>r[0]=='~'?'<div class="cap">'+md(r.slice(1).trim())+'</div>':'<div class="drow">'+r.split(' | ').map(c=>{const i=c.indexOf('='),w=i<0?c:c.slice(0,i),l=i<0?'':c.slice(i+1);return '<span class="chip" style="--h:'+hue(l.trim())+'"><b>'+w.trim()+'</b><i>'+l.trim()+'</i></span>'}).join('')+'</div>').join('')+'</div>';
+if(t.e.length)o+='<div class="cap" style="margin-top:12px">Examples</div>'+t.e.map(x=>{const [g,e]=x.split(' | ');return '<div class="ex"><b>'+g+'</b><span>'+e+'</span></div>'}).join('');
+return o+'</details>'}
+let gt=0;
+function gRender(){$('gtabs').innerHTML=tiers.map((t,i)=>'<button class="tab'+(i==gt?' on':'')+'" data-i="'+i+'">'+t.n+'</button>').join('');
+$('gtabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{gt=+b.dataset.i;gRender()});
+$('gbody').innerHTML=(gt==1?'<p class="src" style="margin:0">Higher = everything in Foundation <b>plus</b> the notes below.</p>':'')+tiers[gt].g.map(g=>'<h3>'+g.h+'</h3>'+g.t.map(t=>gT(t)).join('')).join('')}
+$('gall').onclick=()=>{const d=[...document.querySelectorAll('#gbody details')],o=d.some(x=>!x.open);d.forEach(x=>x.open=o)};
+gRender();
+const W=`@Theme 1: People and lifestyle
+#Identity and relationships with others
+?Describe your family and friends, something you did together, and your plans.
+>90|Ich möchte, comparative, weil, wenn, perfect, inversion, reflexive|Ich heiße Anna und ich bin fünfzehn Jahre alt. Meine Familie ist nicht groß: Ich habe einen Bruder und eine Schwester. Mein Bruder ist älter als ich und er ist sehr hilfsbereit. Meine Schwester ist jünger als ich, aber sie ist manchmal frech. Ich verstehe mich gut mit meinen Eltern, weil sie geduldig sind. Letztes Wochenende habe ich mit meiner besten Freundin Pizza gegessen. Wir haben viel gelacht. Nächstes Jahr möchte ich mit ihr nach Spanien fahren, wenn wir genug Geld haben. Ich liebe meine Familie und ich bin glücklich.
+>150|rel clause, sowohl…als auch, obwohl, dass, superlative, sondern, imperfect, perfect, um…zu, future, conditional, subjunctive|Ich heiße Anna, und ich komme aus England, aber meine Oma stammt aus Österreich. In meiner Familie gibt es fünf Personen. Mein Vater, der Lehrer ist, arbeitet in einer Schule in der Stadt. Meine Mutter ist Ärztin und sie ist sehr ehrlich. Ich verstehe mich sowohl mit meinem Bruder als auch mit meiner Schwester gut, obwohl mein kleiner Bruder manchmal frech ist. Ich finde, dass Vertrauen in einer Freundschaft am wichtigsten ist. Meine beste Freundin ist nicht nur lustig, sondern auch großzügig. Als wir jünger waren, spielten wir jeden Tag zusammen. Gestern sind wir ins Kino gegangen, um einen Film zu sehen. Nächstes Jahr werde ich mit ihr nach Spanien fahren. Wir sprechen über alles, und sie hilft mir bei meinen Hausaufgaben, wenn ich ein Problem habe. Ich glaube, dass wir noch lange Freundinnen bleiben, weil wir uns so gut verstehen. Wenn ich reich wäre, würde ich die ganze Welt sehen.
+#Healthy living and lifestyle
+?Talk about how you keep healthy and what you could do better.
+>90|zu + inf, weil, modal, perfect, comparative, inversion, wenn, Ich möchte|Ich versuche, gesund zu leben. Jeden Tag esse ich Obst und Gemüse, aber ich trinke nie Cola. Zum Frühstück esse ich Brot mit Käse, weil das lecker ist. Ich spiele dreimal pro Woche Fußball und gestern bin ich zwei Stunden spazieren gegangen. Meiner Meinung nach ist Schlaf sehr wichtig, deshalb gehe ich früh ins Bett. Mein Bruder isst mehr Fastfood als ich. Nächstes Jahr möchte ich ins Fitness-Studio gehen. Wenn ich Zeit habe, treibe ich auch Sport mit meinen Freunden. Ich fühle mich dann viel besser und habe mehr Energie.
+>150|weil, obwohl, rel clause, dass, um…zu, separable, reflexive, perfect, superlative, conditional, modal|Gesundheit ist für mich sehr wichtig, weil man nur ein Leben hat. Ich esse jeden Tag frisches Obst, und ich versuche, weniger Süßigkeiten zu essen. Früher habe ich oft Fastfood gegessen, aber jetzt koche ich lieber selbst. Obwohl ich nicht gern früh aufstehe, jogge ich dreimal pro Woche. Am liebsten schwimme ich im Meer, wenn das Wetter warm ist. Mein Vater, der ein Fanatiker ist, fährt jeden Morgen Rad. Ich finde, dass Stress ein großes Problem für Jugendliche ist. Man sollte mindestens acht Stunden schlafen, um in Form zu bleiben. Letzte Woche habe ich mich im Park entspannt und ein Buch gelesen. Meine Freundin, die Vegetarierin ist, isst kein Fleisch, aber sie isst viel Käse und Eier. Ich finde das interessant, und vielleicht probiere ich es einmal aus, weil es gesund sein kann. Außerdem trinke ich viel Wasser. Wenn ich mehr Zeit hätte, würde ich öfter wandern.
+#Education and work
+?Describe your school, a job experience and your future plans.
+>90|weil, denn, perfect, imperfect, modal, dass, wenn, future, Ich möchte|Ich gehe in die zehnte Klasse und ich besuche ein Gymnasium in der Stadt. Mein Lieblingsfach ist Geschichte, weil der Lehrer sehr lustig ist. Ich mag Mathe nicht, denn es ist schwierig. Gestern hatten wir eine Prüfung in Biologie. Die Schule beginnt um acht Uhr und endet um halb vier. Nach der Schule mache ich meine Hausaufgaben. Später möchte ich Journalistin werden, weil ich gern schreibe. Ich glaube, dass der Beruf kreativ und interessant ist. Wenn ich gute Noten bekomme, werde ich studieren. Das ist mein Traum, und ich arbeite dafür hart.
+>150|rel clause, weil, obwohl, um…zu, perfect, imperfect, dass, future, conditional, subjunctive, denn|Ich besuche seit drei Jahren ein Gymnasium, das ziemlich groß ist. Mein Stundenplan ist voll, weil wir viele Fächer haben, zum Beispiel Englisch, Physik und Geschichte. Obwohl Mathe schwierig ist, finde ich es wichtig. In der Pause essen wir in der Kantine, und danach haben wir zwei Stunden Unterricht. Letzten Sommer habe ich in einem Café gearbeitet, um Geld zu verdienen. Die Arbeit war ermüdend, aber meine Kollegen waren sehr freundlich. Später möchte ich Ärztin werden, denn ich helfe gern Menschen. Ich weiß, dass der Druck groß sein wird. Wenn ich gute Noten bekomme, werde ich an der Uni studieren. In der Zukunft möchte ich auch im Ausland arbeiten, weil ich gern Fremdsprachen lerne. Ich spreche schon Englisch und Französisch, und nächstes Jahr werde ich Spanisch lernen. Das ist nützlich, wenn man international arbeiten will. Das ist mein Ziel. Wenn ich Ärztin wäre, würde ich im Krankenhaus arbeiten.
+@Theme 2: Popular culture
+#Free-time activities
+?Say what you do in your free time, a recent event, and your plans.
+>90|weil, denn, perfect, comparative, wenn, Ich möchte, modal|In meiner Freizeit spiele ich gern Fußball, aber am liebsten höre ich Musik. Ich bin Mitglied in einem Verein und wir trainieren zweimal pro Woche. Letztes Wochenende habe ich ein Konzert besucht, weil meine Lieblingsband in der Stadt gespielt hat. Das Publikum war laut und die Musik war toll. Ich sehe auch gern Filme, besonders Krimis, denn sie sind spannend. Mein Freund findet Horrorfilme besser als Komödien. Nächsten Samstag möchte ich mit ihm ins Kino gehen, wenn wir Karten bekommen. Das Wochenende ist für mich die beste Zeit der Woche.
+>150|rel clause, obwohl, weil, dass, superlative, comparative, um…zu, imperfect, perfect, future, conditional, subjunctive|In meiner Freizeit mache ich viel Sport. Ich spiele seit vier Jahren Basketball in einem Verein, der sehr erfolgreich ist. Wir trainieren dreimal pro Woche, und am Wochenende haben wir oft ein Spiel. Letzten Monat haben wir gegen eine Mannschaft aus Berlin gewonnen, obwohl wir nervös waren. Das war ein unvergesslicher Tag! Wenn ich nicht trainiere, höre ich Musik oder sehe einen Film. Meiner Meinung nach sind Krimis am spannendsten, weil man bis zum Ende nicht weiß, wer es war. Mein Bruder findet Konzerte besser als Filme. Er sagt, dass die Atmosphäre toll ist. Nächstes Jahr werden wir zusammen ein Konzert besuchen, um unsere Lieblingsband zu sehen. Außerdem lese ich gern Romane, besonders wenn das Wetter schlecht ist. Gestern habe ich ein spannendes Buch zu Ende gelesen, das mir meine Freundin empfohlen hat. Ich möchte mehr lesen, denn das ist entspannend. Wenn ich mehr Geld hätte, würde ich öfter ins Fitness-Studio gehen.
+#Customs, festivals and celebrations
+?Describe a festival or tradition and how you celebrate it.
+>90|weil, inversion, perfect, wenn, aber, comparative, modal|Weihnachten ist mein Lieblingsfest, weil die ganze Familie zusammen ist. Wir dekorieren das Haus und am Abend essen wir Gans mit Kartoffeln und Rotkohl. Danach gibt es einen Nachtisch. Letztes Jahr habe ich viele Geschenke bekommen und wir sind in die Kirche gegangen. Es hat auch geschneit, deshalb war es sehr schön. Mein Bruder möchte nächstes Jahr in Österreich feiern, aber ich bleibe lieber zu Hause. Silvester feiern wir mit einem Feuerwerk, wenn das Wetter gut ist. Meine Oma schenkt mir immer etwas Schönes, und ich freue mich sehr darauf.
+>150|rel clause, dass, um…zu, obwohl, weil, perfect, future, conditional, subjunctive, superlative|In Deutschland gibt es viele schöne Traditionen. Meine Lieblingstradition ist der Weihnachtsmarkt, der im Dezember in jeder Stadt stattfindet. Dort kaufe ich Geschenke und Süßigkeiten, und ich trinke etwas Warmes. Ich finde, dass die Atmosphäre sehr weihnachtlich ist. Letztes Jahr bin ich mit meiner Familie nach Wien gefahren, um den Weihnachtsmarkt zu besuchen. Zu Hause feiern wir Weihnachten traditionell mit Gans und Rotkohl. Obwohl ich Gans nicht gern mag, esse ich sie, weil meine Oma sie kocht. Silvester feiern wir mit einem Feuerwerk um Mitternacht. Nächstes Jahr werde ich meinen sechzehnten Geburtstag mit einer Party feiern. Meine Mutter, die gern kocht, bereitet das Essen schon am Morgen vor. Unsere Gäste bringen oft Geschenke mit, und wir tanzen und lachen stundenlang. Ich finde, dass Traditionen wichtig sind, weil sie die Familie verbinden. Das macht mich glücklich. Wenn ich reich wäre, würde ich eine große Party organisieren.
+#Celebrity culture
+?Talk about a famous person you admire, and the good and bad sides of fame.
+>90|rel clause, weil, denn, perfect, conditional, subjunctive, modal, comparative|Mein Vorbild ist eine berühmte Sportlerin, die bei der Olympiade eine Medaille gewonnen hat. Sie ist sehr erfolgreich, weil sie hart trainiert. Ich bewundere sie, denn sie ist mutig und großzügig. Sie spendet viel Geld für arme Kinder. Ich finde Ruhm nicht immer gut, weil man kein Privatleben hat. Mein Freund möchte Schauspieler werden, aber ich bleibe lieber unbekannt. Gestern habe ich ein Foto von ihr gesehen. Wenn ich sie treffen könnte, würde ich um ein Autogramm bitten. Sie ist für viele Jugendliche ein gutes Vorbild, und ich möchte so sein wie sie.
+>150|rel clause, sondern, dass, obwohl, imperfect, perfect, superlative, conditional, subjunctive, reflexive|Ich bewundere viele berühmte Menschen, aber mein größtes Vorbild ist eine Sängerin, die aus Österreich stammt. Als sie jung war, war sie arm, doch sie hat nie aufgegeben. Heute ist sie sehr erfolgreich und spendet viel Geld für Tiere und die Umwelt. Ich finde, dass sie nicht nur talentiert, sondern auch sympathisch ist. Letzten Sommer habe ich ihr Konzert besucht, das unglaublich war. Das Publikum hat laut mitgesungen. Obwohl Ruhm viele Vorteile hat, gibt es auch Nachteile. Berühmte Menschen haben kaum ein Privatleben, und Fotografen machen überall Fotos von ihnen. Ich glaube, dass das sehr stressig ist. Meine Freunde sagen, dass ich verrückt bin, aber ich bewundere sie wirklich. Ihr Leben ist nicht perfekt, und sie hatte auch viele Probleme in der Schule. Das zeigt, dass jeder Erfolg haben kann, wenn man hart arbeitet. Wenn ich berühmt wäre, würde ich mich für den Umweltschutz einsetzen.
+@Theme 3: Communication and the world around us
+#Travel and tourism, including places of interest
+?Describe a past holiday and plan a future trip.
+>90|perfect, weil, um…zu, wenn, Ich möchte, inversion, comparative|Letzten Sommer bin ich mit meiner Familie nach Spanien geflogen. Wir haben in einem Hotel in der Nähe vom Strand übernachtet. Das Wetter war heiß und sonnig, deshalb sind wir jeden Tag geschwommen. Am zweiten Tag haben wir einen Ausflug in die Altstadt gemacht, weil man dort viele Sehenswürdigkeiten sieht. Das Essen war lecker, aber ein bisschen scharf. Nächstes Jahr möchte ich nach Österreich fahren, um in den Bergen zu wandern, wenn wir genug Geld haben. Ich habe viele Fotos gemacht und sie meinen Freunden gezeigt. Es war einfach toll!
+>150|perfect, imperfect, obwohl, sowohl…als auch, superlative, rel clause, dass, comparative, future, um…zu, conditional, subjunctive|Ich reise sehr gern, besonders im Sommer. Letztes Jahr bin ich mit meinen Eltern nach Italien gefahren. Wir haben in einer kleinen Pension an der Küste übernachtet, die einen schönen Blick auf das Meer hatte. Obwohl es manchmal geregnet hat, war der Urlaub wunderbar. Wir haben sowohl die Altstadt als auch den Strand besucht. Das Essen war am besten in einem kleinen Lokal, wo wir Pizza gegessen haben. Leider hat mein Bruder seinen Schlüssel verloren, und wir mussten lange warten. Ich finde, dass Urlaub im Ausland besser ist als zu Hause. Nächstes Jahr werden wir nach Spanien fliegen, um die Hauptstadt zu sehen. Außerdem haben wir einen Ausflug mit dem Schiff gemacht, der drei Stunden gedauert hat. Das Wetter war sonnig, und die Landschaft war unvergesslich schön. Ich möchte unbedingt wieder dorthin fahren. Es war wirklich ein toller Urlaub. Wenn ich reich wäre, würde ich um die Welt reisen.
+#Media and technology
+?Say how you use technology, and its advantages and dangers.
+>90|weil, separable, perfect, dass, comparative, sondern, wenn|Ich benutze jeden Tag mein Handy, weil ich gern mit meinen Freunden chatte. Wir schicken Nachrichten und laden Bilder hoch. Gestern habe ich zwei Stunden lang ein Video gesehen. Meine Mutter findet, dass ich zu viel Zeit im Internet verbringe. Sie sagt, dass das gefährlich sein kann. Ich sehe auch gern Sendungen im Fernsehen, aber ich streame lieber Filme. Mein Bruder liest keine Zeitung, sondern er sucht Nachrichten online. Wenn ich ein Problem habe, rufe ich meine Freundin an. Ohne mein Handy fühle ich mich ein bisschen allein. Das ist ein Problem.
+>150|rel clause, sowohl…als auch, dass, obwohl, perfect, imperfect, future, separable, conditional, subjunctive, wenn|Ohne Technologie ist das Leben heute kaum möglich. Ich habe ein Handy und einen Laptop, den ich jeden Tag benutze. Ich finde, dass soziale Medien sowohl Vorteile als auch Nachteile haben. Man kann schnell mit Freunden sprechen, aber es gibt auch Gefahren, zum Beispiel Mobbing. Letztes Jahr hat ein Freund von mir eine schlimme Nachricht bekommen, deshalb war er sehr traurig. Ich bin vorsichtig, wenn ich Bilder hochlade. Meine Eltern glauben, dass ich süchtig bin, obwohl ich nur drei Stunden pro Tag online bin. In der Zukunft werden Maschinen viele Aufgaben übernehmen. Ich hoffe, dass die Menschen nicht den ganzen Tag am Computer sitzen. Auf der anderen Seite lerne ich online viel, zum Beispiel Sprachen und Mathe. Mein Lehrer schickt uns Videos, die wirklich nützlich sind. Ich glaube, dass die Technologie unser Leben verbessern kann, wenn man sie richtig benutzt. Wenn ich keine Medien hätte, würde ich mehr Bücher lesen.
+#The environment and where people live
+?Describe where you live and how people can protect the environment.
+>90|rel clause, weil, um…zu, comparative, perfect, modal, wenn, denn|Ich wohne in einer Stadt, die ziemlich laut ist, weil es viel Verkehr gibt. In der Nähe gibt es ein Stadion, ein Kino und einen Supermarkt. Ich finde, dass die Luft schmutzig ist. Man sollte mehr Rad fahren und weniger Auto fahren, um die Umwelt zu schützen. Gestern habe ich Müll im Park gesammelt. Meine Familie recycelt Papier und Plastik, weil das wichtig ist. Wenn ich älter bin, möchte ich auf dem Land wohnen, denn dort ist es ruhiger. Ich hoffe, dass die Zukunft besser wird, und ich möchte helfen.
+>150|obwohl, weil, superlative, dass, um…zu, perfect, future, conditional, subjunctive, modal|Ich wohne gern in meiner Gegend, obwohl sie manchmal sehr laut ist. In meiner Stadt gibt es ein Schwimmbad, ein Stadion und viele Geschäfte, aber die Luft ist schmutzig, weil es zu viel Verkehr gibt. Meiner Meinung nach ist der Klimawandel das größte Problem unserer Zeit. Die Temperatur steigt und viele Tiere verschwinden. Man sollte öffentliche Verkehrsmittel benutzen, um die Umwelt zu schützen. Letzte Woche habe ich mit meiner Klasse Müll am Fluss gesammelt. Ich glaube, dass jeder etwas tun kann. In der Zukunft werden wir mehr Sonnenenergie nutzen. Außerdem finde ich, dass Politiker mehr für den Umweltschutz tun sollten. Ich habe gelesen, dass viele Fabriken die Luft verschmutzen. Meine Eltern fahren zur Arbeit mit dem Bus, um Geld und Energie zu sparen. Das ist ein guter Anfang, aber wir müssen mehr machen. Jeder von uns trägt Verantwortung. Wenn ich Bürgermeister wäre, würde ich einen großen Park bauen.
+`;
+const wd=[];W.split('\n').forEach(l=>{if(l[0]=='@')wd.push({n:l.slice(1),t:[]});else if(l[0]=='#')wd.at(-1).t.push({h:l.slice(1),p:'',x:{}});else if(l[0]=='?')wd.at(-1).t.at(-1).p=l.slice(1);else if(l[0]=='>'){const [n,tg,tx]=[l.slice(1).split('|')[0],l.slice(1).split('|')[1],l.slice(1).split('|').slice(2).join('|')];wd.at(-1).t.at(-1).x[n]={tg:tg.split(', '),tx}}});
+let wl='90',vm=null;
+const SKIP=new Set('und aber oder denn weil dass wenn als ist sind war hat habe haben mit für auf in an zu von dem den der die das ein eine einen ich er sie es wir'.split(' '));
+function allW(){const o=[];[RAW_S,RAW_C].forEach(r=>r.split('\n').forEach(l=>{const p=l.indexOf('|');if(l[0]!='#'&&p>0)o.push({d:l.slice(0,p).replace(/\*/g,'').trim(),e:l.slice(p+1).trim()})}));return o}
+function mkVm(){vm={};allW().forEach(w=>{w.d.replace(/\s*\((?:m|f|nt|pl)[^)]*\)\*?/g,'').split(',').forEach(p=>{p=p.replace(/^(sich|der|die|das)\s+/,'').trim().toLowerCase();if(p&&!p.includes(' ')&&!vm[p])vm[p]=w.e})})}
+function vfind(t){t=t.toLowerCase();if(SKIP.has(t))return null;if(/^(mein|dein|sein|ihr|unser)(e|en|em|er|es)?$/.test(t))return t[0]=='m'?'my':t[0]=='d'?'your':t[0]=='u'?'our':'his / her';if(vm[t])return vm[t];if(t.length<4)return null;for(const c of [t.slice(0,-1)+'en',t.slice(0,-2)+'en',t.slice(0,-1),t.slice(0,-2),t.slice(0,-3)])if(c.length>3&&vm[c]&&!SKIP.has(c))return vm[c];return null}
+function hl(tx){return tx.split(' ').map(w=>{const m=w.match(/^([^\p{L}]*)([\p{L}-]+)(.*)$/u);if(!m)return w;const e=vfind(m[2]);return e?m[1]+'<span class="vw" data-e="'+e.replace(/"/g,'&quot;')+'" data-w="'+m[2]+'">'+m[2]+'</span>'+m[3]:w}).join(' ')}
+function wRender(){if(!vm)mkVm();
+$('wtabs').innerHTML=['90','150'].map(n=>'<button class="tab'+(n==wl?' on':'')+'" data-n="'+n+'">'+n+' words</button>').join('');
+$('wtabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{wl=b.dataset.n;wRender()});
+$('wbody').innerHTML=wd.map(th=>'<h3 style="font-size:.8rem;color:var(--ac);margin:18px 0 4px;text-transform:uppercase;letter-spacing:.05em">'+th.n+'</h3>'+th.t.map(t=>{const x=t.x[wl];return '<details><summary>'+t.h+'</summary><div class="cap" style="margin-top:8px">Task: '+t.p+'</div><div class="wt">'+hl(x.tx)+'</div><div class="cap">'+x.tx.split(/\s+/).length+' words</div><div style="margin-top:6px">'+x.tg.map(g=>'<span class="tag" style="--h:'+hue(g)+'">'+g+'</span>').join('')+'</div></details>'}).join('')).join('');
+$('wbody').querySelectorAll('.vw').forEach(s=>s.onclick=()=>{document.querySelectorAll('.vw.on').forEach(x=>x.classList.remove('on'));s.classList.add('on');$('wtip').innerHTML='<b>'+s.dataset.w+'</b> = '+s.dataset.e})}
+$('goWr').onclick=()=>{go('wr');wRender()};
+
+let lastK=0;
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2500)}
+function boom(){const c=['#c8102e','#f5c518','#1f8a4c','#2f6fed','#ff8a3d'];for(let i=0;i<46;i++){const e=document.createElement('i');e.className='cf';e.style.cssText='left:'+Math.random()*100+'vw;background:'+c[i%5]+';--dx:'+(Math.random()*160-80)+'px;--r:'+(Math.random()*720)+'deg;animation-delay:'+Math.random()*.5+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),3000)}}
+const LD=['5 min reading time before the recording and 2 min at the end to check your work.','The recording has built-in repeats and pauses.','Dictation: you write short sentences you hear. A few words come from outside the vocab list.'];
+const SD='Teacher-conducted, plus 15 min supervised prep time.';
+const EX={F:{g:'Foundation · grades 1–5',p:[
+{i:'🎧',n:'Paper 1 · Listening',t:'35 min',m:40,s:[['A: understand, answer in English',32],['B: dictation',8]],d:LD},
+{i:'🗣️',n:'Paper 2 · Speaking',t:'7–9 min',m:50,s:[['Role-play',10],['Read aloud + chat',15],['Photo card',25]],d:[SD,'Role-play ~1–1.5 min. Reading aloud (min 35 words) then a short unprepared chat, 2–2.5 min.','Photo card: ~1 min on the photos, then 3–4 min unprepared conversation.']},
+{i:'📖',n:'Paper 3 · Reading',t:'45 min',m:50,s:[['A: comprehension (English)',40],['B: translate DE→EN',10]],d:['Section A questions are in English and answered in English or non-verbally.','Section B: translate German into English, at least 35 words.'],pace:1},
+{i:'✍️',n:'Paper 4 · Writing',t:'1 h 10',m:50,s:[['Q1',10],['Q2',10],['Q3',5],['Q4',10],['Q5',15]],d:['Q1: five short sentences about a photo (10).','Q2: ~50 words on five bullet points (10).','Q3: five short grammar tasks (5).','Q4: translate English into German, min 35 words (10).','Q5: ~90 words on three bullet points, choice of two questions (15).'],pace:1}]},
+H:{g:'Higher · grades 4–9',p:[
+{i:'🎧',n:'Paper 1 · Listening',t:'45 min',m:50,s:[['A: understand, answer in English',40],['B: dictation',10]],d:LD},
+{i:'🗣️',n:'Paper 2 · Speaking',t:'10–12 min',m:50,s:[['Role-play',10],['Read aloud + chat',15],['Photo card',25]],d:[SD,'Role-play ~1–1.5 min. Reading aloud (min 50 words) then a short unprepared chat, 3–3.5 min.','Photo card: ~1.5 min on the photos, then 4.5–5.5 min unprepared conversation.']},
+{i:'📖',n:'Paper 3 · Reading',t:'1 hour',m:50,s:[['A: comprehension (English)',40],['B: translate DE→EN',10]],d:['Section A questions are in English and answered in English or non-verbally.','Section B: translate German into English, at least 50 words.'],pace:1},
+{i:'✍️',n:'Paper 4 · Writing',t:'1 h 15',m:50,s:[['Q1 translate EN→DE',10],['Q2 ~90 words',15],['Q3 ~150 words',25]],d:['Q1: translate English into German, min 50 words (10).','Q2: ~90 words on three bullet points, choice of two questions (15).','Q3: open-ended, ~150 words on two bullets, choice of two questions (25).'],pace:1}]}};
+const TIPS=['Use the 5 minutes of reading time to underline key words in each question.','Use the 15 minutes of prep time to plan the photo card and rehearse the role-play.','Never leave a translation blank: a rough meaning of each chunk still earns marks.','Plan your bullets first, then use your 90- and 150-word model answers as a template.'];
+let et='F';
+const mins=t=>t.includes('hour')?60:t.includes('h ')?(+t.split(' h')[0]*60+(+t.split('h ')[1])):parseInt(t);
+function eRender(){const T=EX[et];
+$('etabs').innerHTML=['F','H'].map(k=>'<button class="tab'+(k==et?' on':'')+'" data-k="'+k+'">'+EX[k].g+'</button>').join('');
+$('etabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{et=b.dataset.k;eRender()});
+$('emap').innerHTML=T.p.map(x=>'<div class="mk"><span>'+x.i+' '+x.n.split('· ')[1]+'</span><div><i style="width:'+x.m*2+'%"></i></div><b>'+x.m+'</b></div>').join('');
+$('ebody').innerHTML=T.p.map((x,j)=>{const tot=x.s.reduce((a,b)=>a+b[1],0);
+return '<details class="pc"><summary><span style="font-size:1.4rem">'+x.i+'</span><b>'+x.n+'</b><span class="pill">'+x.t+' · '+x.m+' marks</span></summary>'
++'<div class="seg">'+x.s.map(q=>'<i style="--h:'+hue(q[0])+';width:'+q[1]/tot*100+'%">'+q[1]+'</i>').join('')+'</div>'
++'<div>'+x.s.map(q=>'<span class="tag" style="--h:'+hue(q[0])+'">'+q[0]+' · '+q[1]+'</span>').join('')+'</div>'
++'<ul>'+x.d.map(l=>'<li>'+l+'</li>').join('')+'</ul>'
++(x.pace?'<div class="kid">⏱️ About <b>'+(mins(x.t)/x.m).toFixed(1)+' min per mark</b> on average.</div>':'')
++'<div class="kid">💡 '+TIPS[j]+'</div></details>'}).join('')}
+$('goEx').onclick=()=>{go('ex');eRender()};
+const TH=[['auto','Classic · Auto','#f6f4ef','#16161a'],['light','Light','#f6f4ef','#c8102e'],['dark','Dark','#16161a','#ff5a6e'],['ocean','Ocean · Tiles','#eaf4fb','#0a74c9'],['forest','Forest · Notebook','#eef5ee','#1f7a45'],['sunset','Sunset · Bold','#fff3ea','#e8590c'],['grape','Grape · Soft','#f4effb','#7b3fe4'],['midnight','Midnight · App','#0b1020','#5b8def'],['rose','Rose · Blush','#fdeef2','#d6336c'],['mint','Mint · Fresh','#e9faf5','#0ca678'],['sand','Sand · Coffee','#f5ede0','#9c6b30'],['lemon','Lemon · Bright','#fffbe0','#b07d00'],['slate','Slate · Calm','#eceff3','#475569'],['dracula','Dracula · Dark','#282a36','#bd93f9'],['nord','Nord · Dark','#2e3440','#5e81ac'],['amoled','Black · AMOLED','#000000','#ff3b5c'],['cyber','Neon · Cyber','#0d0221','#ff2e97'],['candy','Candy · Pop','#fff0fb','#00a8cc']];
+function applyTh(t){const r=document.documentElement;t=='auto'?r.removeAttribute('data-theme'):r.setAttribute('data-theme',t);ls.set('theme',t);document.querySelectorAll('.sw').forEach(b=>b.classList.toggle('on',b.dataset.t==t))}
+$('setp').innerHTML='<b>🎨 Theme &amp; layout</b><div class="swg">'+TH.map(t=>'<button class="sw" data-t="'+t[0]+'" style="--a:'+t[2]+';--b:'+t[3]+'"><i></i>'+t[1]+'</button>').join('')+'</div>';
+document.querySelectorAll('.sw').forEach(b=>b.onclick=()=>applyTh(b.dataset.t));
+$('gear').onclick=()=>{$('setp').hidden=!$('setp').hidden;$('gear').classList.toggle('on',!$('setp').hidden)};
+applyTh(ls.get('theme','auto'));
+build();mkDeck();
+</script></body></html>
